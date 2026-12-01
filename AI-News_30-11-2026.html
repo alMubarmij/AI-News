@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الأحد ٣٠ نوفمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الأحد ٣٠ نوفمبر ٢٠٢٦ — نُشِر هذا الخبر بتوقيت مكة المكرمة</p>
+
+  <div class="card">
+    <h2><span class="emoji">🔧</span> صحيفة Agentic: ٣٤ وكيل برمجة ذكاء اصطناعي صُنع لسنة ٢٠٢٦</h2>
+    <p>أوسعت Agency AI بحثها ليشمل ٣٤ أداة برمجة ذكاء اصطناعي شائع استخدامها هذا العام، وتصنّف بحسب السهولة والانتاجية، وتغطي كل شيء من الأنظمة المحلية إلى السحاب.</p>
+    <div class="row"><span class="date">الأحد ٣٠ نوفمبر ٢٠٢٦</span><a class="src" href="https://agentic.ai/best/coding-agents" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🎨</span> أدوات البرمجة بالارتجال: ١٠ مختارة من أفضل المنصات ٢٠٢٦</h2>
+    <p>قائمة شاملة من BuildMVPFast لمعظم أدوات البرمجة بالارتجال (vibe coding) الذي تبلغ شركات الكبرى استثماره في الأدوات المساعدة للبرمجة بالذكاء الاصطناعي، مع تقييم حقيقي من المستخدمين.</p>
+    <div class="row"><span class="date">الأحد ٣٠ نوفمبر ٢٠٢٦</span><a class="src" href="https://buildmvpfast.com/home/blog/10-best-vibe-coding-tools-in-2026-ranked-by" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🔑</span> ٥ موفرات لغة برمجة نماذج ذكاء اصطناعي مجانية في ٢٠٢٦</h2>
+    <p>دليل KDnuggets يحدد خمسة مقدمي خدمات مجانية يعملون بها النماذج في الإنتاج: من واجهات برمجية بسعة محدودة إلى وحدات مجانية كاملة، مع تحديثات عن حدود الاستخدام.</p>
+    <div class="row"><span class="date">الأحد ٣٠ نوفمبر ٢٠٢٦</span><a class="src" href="https://kdnuggets.com/5-free-llm-api-providers-you-can-use-in-2026" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">📚</span> دليل مجاني شامل: كل مزايا النماذج المجانية للغة</h2>
+    <p>قائمة GitHub المستمدة من ٦٨ مقدم خدمة مجانية، تتضمن واجهات برمجية مجانية، وكذا معلومات عن الحدود والوظائف المتاحة، وتحديث لتكنولوجيا واجهة برمجية OpenAI المفتوحة.</p>
+    <div class="row"><span class="date">الأحد ٣٠ نوفمبر ٢٠٢٦</span><a class="src" href="https://github.com/mnfst/awesome-free-llm-apis" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">⚙️</span> OpenCode: الوكيل البرمجي مفتوح المصدر يشتغل بأي نموذج</h2>
+    <p>مشاريع OpenCode يشار إلى دعم نماذج متعددة بدون ربط بالمدير، مع واجهة سطر الأوامر، ودعم لـ ٧٥+ نموذج في الإصدار فوق مبتهي، مع دعم الصوت والصور.</p>
+    <div class="row"><span class="date">الأحد ٣٠ نوفمبر ٢٠٢٦</span><a class="src" href="https://opencode.ai" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧠</span> مختبر Nous الأ_spin: الصادر نماذج جديدة تعمل ببطء أقل</h2>
+    <p>صدرت نماذج جديدة من مختبر البرمجة Nous Research، تتميز بالسرعة في توليد النصوص مع إطلاق واجهة برمجية مجانية لاستكشاف سريع للمطورين، وبدون حساب ائتماني.</p>
+    <div class="row"><span class="date">الأحد ٣٠ نوفمبر ٢٠٢٦</span><a class="src" href="https://nousresearch.com/releases" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🏆</span> مكاسب بان: الموديل الصيني MiMo يتجاوز النماذج الأمريكية في اختبارات الأداء</h2>
+    <p>أطلق Xiaomi نموذج MiMo-V2.6-Pro بجودة تشبه أو تفوق النماذج المتطورة من OpenAI وAnthropic، متاح مجاناً ويمكن استخدامه على وحدات المعالجة المحلية.</p>
+    <div class="row"><span class="date">الأحد ٣٠ نوفمبر ٢٠٢٦</span><a class="src" href="https://venturebeat.com/technology/better-than-deepseek-xiaomis-mimo-v2-6-pro-debut" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">📐</span> وكالات الذكاء الاصطناعي تحتاج هندسة سياقية: التوصيات من Anthropic</h2>
+    <p>Anthropic نشر بحثاً شاملاً عن أفضل الممارسات في هندسة السياق للوكالات: الفصل بين المعلومات الثابتة والمتغيرة، الإبقاء على نافذة سياق موجهة، وقياس الفوائد المترتبة.</p>
+    <div class="row"><span class="date">الأحد ٣٠ نوفمبر ٢٠٢٦</span><a class="src" href="https://anthropic.com/research/effective-context-engineering-for-ai-agents" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> لماذا تحتاج الوكلاء الذكية صناديق حجر: IBM</h2>
+    <p>أكدت IBM أن النماذج تظهر الآن مخاطر أمنية جديدة، وتتوصي بتركيب صناديق حجر (sandboxes) لاحتواء العمليات التي ينفذها الوكيل، مع تجربة لفريق الأمان تعليمات وصلات النظام.</p>
+    <div class="row"><span class="date">الأحد ٣٠ نوفمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=iR4Cy-RURbo" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🎯</span> OWASP يصدر القائمة الأمنية المصورة لأدوات وكلاء الذكاء الاصطناعي</h2>
+    <p>الفئة الأخيرة من قائمة OWASP Top 10 لأدوات وكلاء الذكاء الاصطناعي تتضمن ١٠ مخاطر بما في ذلك تهريب السياق، ومهاجمة نماذج التوليد بدون إذن، وحدودة الصلاحيات.</p>
+    <div class="row"><span class="date">الأحد ٣٠ نوفمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=kVg3bFvvcKc" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+
+  <footer>نشرة الذكاء الآلة — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+
+<script>
+(function() {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  function apply(theme) {
+    root.setAttribute('data-theme', theme);
+    btn.textContent = theme === 'dark' ? '☀️ الوضع الفاتح' : '🌙 الوضع الداكن';
+  }
+  apply('light');
+  btn.addEventListener('click', function() {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+  });
+  function updateOffline() { document.body.classList.toggle('is-offline', !navigator.onLine); }
+  window.addEventListener('online', updateOffline);
+  window.addEventListener('offline', updateOffline);
+  updateOffline();
+  if ('serviceWorker' in navigator) {
+    var swCode = "self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)||new Response('<html dir=\"rtl\"><body style=\"font-family:sans-serif;padding:2rem;text-align:center\"><h2>لا يوجد اتصال</h2><p>تحقق من الإنترنت ثم أعد المحاولة.</p></body></html>',{headers:{'Content-Type':'text/html; charset=utf-8'}})));}else{e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));}});";
+    try {
+      var blob = new Blob([swCode], {type: 'text/javascript'});
+      var url = URL.createObjectURL(blob);
+      navigator.serviceWorker.register(url).catch(function(){});
+    } catch(e){}
+  }
+})();
+</script>
+</body>
+</html>
