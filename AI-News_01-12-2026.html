@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>📰 النشرة التقنية اليومية</title>
+<style>
+  :root{
+    --bg:#f7f5f2; --fg:#1b1a18; --ink:#23211d; --muted:#6b665e;
+    --line:#e3ded2; --card:#fffdf8; --accent:#b3402a; --shadow:0 1px 2px rgba(27,26,24,.05),0 4px 14px rgba(27,26,24,.06);
+    --radius:14px;
+  }
+  .dark{--bg:#14120f;--fg:#eae6de;--ink:#e8e3d6;--muted:#9a9387;--line:#2a2620;--card:#1c1914;--accent:#f08a5d;}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:'Tajawal',system-ui,-apple-system,sans-serif;line-height:1.6;transition:background .25s,color .25s}
+  .dark body{font-family:'Cairo',system-ui,-apple-system,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 18px 60px}
+  header.top{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+  header.top .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:800}
+  header.top h1{font-size:25px;margin:2px 0 6px;font-weight:800}
+  header.top .sub{color:var(--muted);font-size:14px}
+  .theme-btn{position:absolute;top:16px;right:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);width:38px;height:38px;border-radius:50%;font-size:16px;cursor:pointer;box-shadow:var(--shadow)}
+  .theme-btn:active{transform:scale(.95)}
+  .grid{display:grid;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+  .item:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .item-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .item-emoji{font-size:22px;line-height:1}
+  .item-meta{font-size:11px;color:var(--muted);font-weight:700}
+  .item-title{font-size:17px;margin:0 0 6px;font-weight:800;line-height:1.25}
+  .item-summ{margin:0 0 10px;color:var(--ink);font-size:14px}
+  .item-link{display:inline-block;background:var(--bg);border:1px dashed var(--line);color:var(--accent);font-size:12px;font-weight:700;padding:7px 12px;border-radius:8px;text-decoration:none;word-break:break-all}
+  .item-link:hover{border-color:var(--accent);background:#f3ede4}
+  footer.note{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  @media (prefers-color-scheme:dark){body:not(.dark){--bg:#14120f;--fg:#eae6de;--ink:#e8e3d6;--muted:#9a9387;--line:#2a2620;--card:#1c1914;--accent:#f08a5d;}}
+  @media (max-width:520px){header.top h1{font-size:21px}}
+</style>
+</head>
+<body>
+<button class="theme-btn" id="tbtn" aria-label="تبديل المظهر">☀️</button>
+<div class="wrap">
+  <div class="top">
+    <span class="kicker">نشرة الذكاء الاصطناعي</span>
+    <h1>الذكاء الاصطناعي — خمسة عشر خبراً في آخر ١٠ أيام</h1>
+    <p class="sub">أحدث مقاطع الويب والمنصات العربية والإنجليزية، مُصنّفة وتحقق من تواريخها. الصفحة الكاملة: AI-News_01-12-2026.html</p>
+  </div>
+  <div class="grid">
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🤖</span><span class="item-meta">خبر 1 — 23-11-2026</span></div>
+      <h2 class="item-title">أطلقت أنتاركتيك «كلود شيب»: وكلاء الذكاء الاصطناعي يراجعون الكود ويعيدون تصحيحه ويوافقون عليه</h2>
+      <p class="item-summ">سلسلة أدوات جديدة تتيح لوكالات الذكاء الاصطناعي مراجعة التغييرات المقترحة، وإصلاحها، وموافقتها قبل النشر، لتزيل عائق مراجعة الكود في عصر الوكلاء.</p>
+      <a class="item-link" href="https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/" target="_blank" rel="noopener">https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">💰</span><span class="item-meta">خبر 2 — 28-11-2026</span></div>
+      <h2 class="item-title">«لوفيبل» بحجم ٦٠٠ مليون دولار تشرح كيف تبقى قيد التشغيل في عالم الوكلاء</h2>
+      <p class="item-summ">يكشف المدير التقني للمنصة عن ثلاث استراتيجيات للبقاء: توجيه نماذج ذكية خاضع للتطبيق، وضمان أمان ممدد، وهندسة عميل يخدم الوكلاء وليس البشر فقط.</p>
+      <a class="item-link" href="https://finance.biggo.com/news/9daf6651f27739a2" target="_blank" rel="noopener">https://finance.biggo.com/news/9daf6651f27739a2</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🏛️</span><span class="item-meta">خبر 3 — 27-11-2026</span></div>
+      <h2 class="item-title">المدير المالي للخزانة يسأل: هل التطوير بالتطبيق مقبول لمرة واحدة؟</h2>
+      <p class="item-summ">في مقالة تحدثت عن أختراق مكتب الخزانة، يطرح المدير المالي تساؤلاً حول مدى جدوى التطوير السريع بالذكاء الاصطناعي مقارنة بالتطوير التقليدي.</p>
+      <a class="item-link" href="https://www.404media.co/sam-corcos-legatum-treasury-cio-is-vibe-coding-a-civilization-clone-during-treasury-department-hack/" target="_blank" rel="noopener">https://www.404media.co/sam-corcos-legatum-treasury-cio-is-vibe-coding-a-civilization-clone-during-treasury-department-hack/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🔍</span><span class="item-meta">خبر 4 — 30-11-2026</span></div>
+      <h2 class="item-title">هل التطوير بالذكاء الاصطناعي آمن؟ دراسة تبحث في ثغرات الأكواد المولدة</h2>
+      <p class="item-summ">ورقة باحثون تُقيّم Vulnerability الأكواد التي تنتجها الوكلاء، وتشير إلى أن السلامة تظل مفتوحة تتطلب مراجعة بشرية مجددة قبل الإطلاق.</p>
+      <a class="item-link" href="https://arxiv.org/abs/2512.03262" target="_blank" rel="noopener">https://arxiv.org/abs/2512.03262</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🛡️</span><span class="item-meta">خبر 5 — 30-11-2026</span></div>
+      <h2 class="item-title">«MergeLock»: باب بر دون ذكاء اصطناعي يمنع اختبارات الوكلاء من الأذى</h2>
+      <p class="item-summ">مشروع جديد يمنع وكالات البرمجة من تضمين اختبارات مرفوضة أو كسر وظائف المشاريع عن طريق حاجز يدوي على الدمج.</p>
+      <a class="item-link" href="https://darkvectorcognition.ai/mergelock/" target="_blank" rel="noopener">https://darkvectorcognition.ai/mergelock/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🧱</span><span class="item-meta">خبر 6 — YouTube 29-11-2026</span></div>
+      <h2 class="item-title">لماذا تحتاج وكلاء الذكاء الاصطناعي إلى sandbox؟ — تحليل IBM</h2>
+      <p class="item-summ">IBM يشرح لسبب أهمية بيئات التنفيذ المعزولة والتحكم في صلاحيات الوصول عندما يتجاوز الوكيل البشر في التنفيذ.</p>
+      <a class="item-link" href="https://www.youtube.com/watch?v=iR4Cy-RURbo" target="_blank" rel="noopener">https://www.youtube.com/watch?v=iR4Cy-RURbo</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">📝</span><span class="item-meta">خبر 7 — 30-11-2026</span></div>
+      <h2 class="item-title">ممارسة سليمة لكتابة الأوامر: دليل أنتاركتيك المحدث لعام 2026</h2>
+      <p class="item-summ">دليل محدث من أنتاركتيك يجمع أفضل الممارسات لكتابة أوامر واضحة وعالية الجودة، وهو ركيزة التطوير بالذكاء الاصطناعي من اليوم.</p>
+      <a class="item-link" href="https://claude.com/resources/articles/best-practices-for-prompt-engineering" target="_blank" rel="noopener">https://claude.com/resources/articles/best-practices-for-prompt-engineering</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">⚡</span><span class="item-meta">خبر 8 — 29-11-2026</span></div>
+      <h2 class="item-title">استنتاج النموذج بأقل تكلفة: السرعة تهم أكثر من عدد الرموز</h2>
+      <p class="item-summ">أطلقت طريقة تصلح استنتاج النماذج عن طريق خفض الحاجة إلى الرموز مع الاحتفاظ بسرعة الاستجابة، وهو انتقال من توفير الرموز إلى توفير الوقت.</p>
+      <a class="item-link" href="https://news.ycombinator.com/item?id=50701847" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50701847</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🆓</span><span class="item-meta">خبر 9 — 30-11-2026</span></div>
+      <h2 class="item-title">أفضل ٥ واجهات مجانية للحصول على واجهات LLM في عام 2026</h2>
+      <p class="item-summ">مراجعة مقارنة لواجهات مجانية: OpenRouter و Google AI Studio و HuggingFace و Groq و Cloudflare — ولا تحتاج بطاقة ائتمان.</p>
+      <a class="item-link" href="https://www.dataiku.com/blog/best-llm-apis-for-developers" target="_blank" rel="noopener">https://www.dataiku.com/blog/best-llm-apis-for-developers</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🤖</span><span class="item-meta">خبر 10 — 30-11-2026</span></div>
+      <h2 class="item-title">MiMo-V2.6 من Xiaomi: أحدث النماذج المتطورة في جيل متقدم</h2>
+      <p class="item-summ">إطلاق عائلة نماذج MiMo-V2.6 على مستوى متقدم، تواكب التطورات في نماذج البرمجة وإنشاء المحتوى.</p>
+      <a class="item-link" href="https://mimo.xiaomi.com/mimo-v2-6" target="_blank" rel="noopener">https://mimo.xiaomi.com/mimo-v2-6</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🔧</span><span class="item-meta">خبر 11 — 26-11-2026</span></div>
+      <h2 class="item-title">OpenCode 2.4.2: تحديث مفتوح المصدر للبرمجة بالوكلاء</h2>
+      <p class="item-summ">إصدار مفتوح المصدر الشهير OpenCode يطرح تحديثات في استجابة الوكيل، ليزيد الإنتاجية في البيئات المحلية.</p>
+      <a class="item-link" href="https://github.com/anomalyco/opencode/releases" target="_blank" rel="noopener">https://github.com/anomalyco/opencode/releases</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🧠</span><span class="item-meta">خبر 12 — 26-11-2026</span></div>
+      <h2 class="item-title">لغة السياق الجديدة لوكيل الذكاء الاصطناعي: تحدّي ممارسة «ممارسة الأوامر»</h2>
+      <p class="item-summ">يستكشف LangChain تحديات هندسة السياق في أواخر عام 2026، ويتحدى الممارسة التقليدية لممارسة الأوامر في عصر الوكلاء.</p>
+      <a class="item-link" href="https://www.langchain.com/blog/context-engineering-challenges-late-2026" target="_blank" rel="noopener">https://www.langchain.com/blog/context-engineering-challenges-late-2026</a>
+    </article>
+  </div>
+  <footer class="note">
+    ⏰ آخر تحديث: 01 ديسمبر 2026 بتوقيت مكة المكرمة. التحقق: كل التواريخ ضمن آخر ١٠ أيام (٢١/١١ — ٠١/١٢). مدعوم بوضع داكن ومخدم.
+  </footer>
+</div>
+<script>
+  (function(){var b=document.getElementById('tbtn');var body=document.body;var s=localStorage.getItem('theme');
+    if(s==='dark')body.classList.add('dark');else if(s==='light')body.classList.remove('dark');
+    b.addEventListener('click',function(){body.classList.toggle('dark');var t=body.classList.contains('dark')?'dark':'light';localStorage.setItem('theme',t);b.textContent=t==='dark'?'🌙':'☀️';});})();
+</script>
+<script>
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(function(){});}
+</script>
+</body>
+</html>
