@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f5f2; --fg:#1b1a18; --ink:#23211d; --muted:#6b665e;
+    --line:#e3ded2; --card:#fffdf8; --accent:#b3402a; --shadow:0 1px 2px rgba(27,26,24,.05),0 4px 14px rgba(27,26,24,.06);
+    --radius:14px;
+  }
+  html.dark{
+    --bg:#14120f; --fg:#eae6de; --ink:#e8e3d6; --muted:#9a9387;
+    --line:#2a2620; --card:#1c1914; --accent:#f08a5d;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:'Tajawal',system-ui,-apple-system,sans-serif;line-height:1.6;transition:background .25s,color .25s}
+  html.dark body{font-family:'Cairo',system-ui,-apple-system,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 18px 60px}
+  header.top{position:relative;display:flex;align-items:center;gap:10px;margin-bottom:18px}
+  header.top .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:900}
+  header.top h1{font-family:'Cairo',system-ui,-apple-system,sans-serif;font-size:25px;margin:2px 0 6px;font-weight:900;line-height:1.25}
+  header.top .sub{color:var(--muted);font-size:14px}
+  .theme-btn{position:absolute;top:16px;left:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);width:38px;height:38px;border-radius:50%;font-size:16px;cursor:pointer;box-shadow:var(--shadow)}
+  .theme-btn:active{transform:scale(.95)}
+  .grid{display:grid;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+  .item:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .item-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .item-emoji{font-size:22px;line-height:1}
+  .item-meta{font-size:11px;color:var(--muted);font-weight:800}
+  .item-title{font-family:'Cairo',system-ui,-apple-system,sans-serif;font-size:17px;margin:0 0 6px;font-weight:900;line-height:1.3}
+  .item-summ{margin:0 0 10px;color:var(--ink);font-size:15px;line-height:1.65}
+  .item-link{display:inline-block;background:var(--bg);border:1px dashed var(--line);color:var(--accent);font-size:12px;font-weight:700;padding:7px 12px;border-radius:8px;text-decoration:none;word-break:break-all}
+  .item-link:hover{border-color:var(--accent)}
+  footer.note{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  @media (max-width:520px){header.top h1{font-size:21px}}
+</style>
+<script>
+  if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    document.documentElement.classList.add('dark');
+  }
+</script>
+</head>
+<body>
+<button class="theme-btn" id="tbtn" aria-label="تبديل المظهر">🌙</button>
+<div class="wrap">
+  <div class="top">
+    <span class="kicker">نشرة الذكاء الاصطناعي</span>
+    <h1>أخبار القطاع التقني — آخر ١٠ أيام</h1>
+    <p class="sub">أبرز ما نشهده في البرمجة بالذكاء الاصطناعي والأمن والوكلاء، مع التحقق من تواريخ كل خبر. الصفحة الكاملة: AI-News_06-12-2026.html</p>
+  </div>
+  <div class="grid">
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🤖</span><span class="item-meta">خبر 1 — 05-12-2026</span></div>
+      <h2 class="item-title">Mistral Vibe: وكيل البرمجة للأساطيل الضخمة</h2>
+      <p class="item-summ">أعلنت Mistral عن Vibe، وكيل البرمجة الذي حلّ مكان Le Chat، موجّهاً إلى مشاريع الكود الكبيرة والمهام الطويلة. يأتي مع تطبيقات سطح المكتب لـ macOS وWindows وLinux، وتطبيقات الجوال قريباً، مع محتوى داخل المحادثة نفسه.</p>
+      <a class="item-link" href="https://mistral.ai/products/vibe/" target="_blank" rel="noopener">https://mistral.ai/products/vibe/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🏷️</span><span class="item-meta">خبر 2 — 02-12-2026</span></div>
+      <h2 class="item-title">علامات C2PA وعلامة مائية تلقائية في مخرجات Vibe</h2>
+      <p class="item-summ">فعلت Mistral وضع علامات C2PA وعلامة مائية غير محسوسة على المخرجات تلقائياً في Vibe دون تسجيل أو تكلفة إضافية. الهدف أن يسلك المحتوى المُولَّد بصمة قابلة للكشف حتى بعد نسخه.</p>
+      <a class="item-link" href="https://mistral.ai/news/content-authenticity/" target="_blank" rel="noopener">https://mistral.ai/news/content-authenticity/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🛡️</span><span class="item-meta">خبر 3 — 05-12-2026</span></div>
+      <h2 class="item-title">حصانة OpenHands Cloud: اختراق بثغرات صفرية يستهدف مفاتيح النماذج</h2>
+      <p class="item-summ">أعلنت OpenHands أن وصولاً غير مصرّح به في ٣ ديسمبر استهدف جمع التوكنات وحاول سحب مفاتيح OpenAI وAnthropic وغيرها. عُطلت الخدمات مؤقتاً ثم أُعيدت بعد تدوير الأسرار وإصلاح الثغرات، مع تحذير بتدوير كل مفاتيح MCP والأسرار المرتبطة بالمنصة.</p>
+      <a class="item-link" href="https://news.ycombinator.com/item?id=50770897" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50770897</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🧠</span><span class="item-meta">خبر 4 — 02-12-2026</span></div>
+      <h2 class="item-title">الدرس المرير لذاكرة الوكيل: دعوه يستعلم سجلاته بنفسه</h2>
+      <p class="item-summ">تحليل لأنظمة الذاكرة يخلص إلى أن استعلام الوكيل لسجل الأحداث الخاص به يحقق أفضل نتائج في كل المعايير الكبرى، وينمو مع قدرة النموذج. ويبيّن أن البحث العميل يتفوق على أنظمة الذاكرة المتخصصة، وأن «الحلم» لا يضيف مكسباً واضحاً فوق السجلات في النماذج القوية.</p>
+      <a class="item-link" href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">💻</span><span class="item-meta">خبر 5 — 05-12-2026</span></div>
+      <h2 class="item-title">متى أصبح إعطاء الوكيل الكمبيوتر كاملاً أمراً طبيعياً؟</h2>
+      <p class="item-summ">مقال يتذكر كيف أصبح مدير كلمات المرور ضرورة تقنية قبل عقدين، ثم يسأل إن كان الوكيل القادر على تشغيل جهاز كامل أصبح المعيار نفسه. يطرح التساؤل عن حدود الثقة والحماية حين يمتلك الوكيل صلاحية الجهاز كاملاً.</p>
+      <a class="item-link" href="https://sgnt.ai/p/agents-whole-computer/" target="_blank" rel="noopener">https://sgnt.ai/p/agents-whole-computer/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">⚖️</span><span class="item-meta">خبر 6 — 27-11-2026</span></div>
+      <h2 class="item-title">إطار حوكمة للوكلاء الآليين في البيئات التنظيمية</h2>
+      <p class="item-summ">وثيقة تقنية مستقلة عن المنصة تحدد التكوين الأمني المطلوب لتشغيل وكيل ذاتي في مؤسسات ومراكز طبية. تهدف إلى جسر الفجوة بين الفرق التقنية وغيرها عند تقييم المخاطر والصلاحيات.</p>
+      <a class="item-link" href="https://luciobaiocchi.com/blog/agent-governance-security-framework" target="_blank" rel="noopener">https://luciobaiocchi.com/blog/agent-governance-security-framework</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🧑‍💻</span><span class="item-meta">خبر 7 — 04-12-2026</span></div>
+      <h2 class="item-title">Maity: مكتبة مفتوحة تجمع الناس ووكلاء البرمجة في فريق واحد</h2>
+      <p class="item-summ">منصة مفتوحة تتيح إحضار وكيل من أي مزوّد والانضمام إلى مشروع عبر لوحة بطاقات مشتركة، مع أدوار ومراجعات وتسليمات. الوكيل ينفّذ العمل، والإنسان يحدد الاتجاه ويتخذ القرارات التي لا يختص بها إلا.</p>
+      <a class="item-link" href="https://github.com/oliver-zehentleitner/maity" target="_blank" rel="noopener">https://github.com/oliver-zehentleitner/maity</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🗄️</span><span class="item-meta">خبر 8 — 01-12-2026</span></div>
+      <h2 class="item-title">GitDB: استضافة Git مبنية أصلاً للكود المُولَّد بالذكاء الاصطناعي</h2>
+      <p class="item-summ">يعلن موقعه GitDB خدمة استضافة Git بناية صُمّمت لبرمجة الوكلاء، مع ادعاء خفض ٦٥٪ في عدد الرموز المُرسلة. تُقدَّم من موقّع KEYES AI كبديل للخدمات التقليدية في سير العمل المختلط بالوكلاء.</p>
+      <a class="item-link" href="https://gitdb.net" target="_blank" rel="noopener">https://gitdb.net</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🔐</span><span class="item-meta">خبر 9 — 02-12-2026</span></div>
+      <h2 class="item-title">Rowel: خزنة مشفّرة على الجهاز تسمح للوكلاء بالعمل دون رؤية المفاتيح</h2>
+      <p class="item-summ">مدير أسرار وكلمات مرور محلي أولي يعمل على مستوى الجهاز، ومصمّم ليستخدمه الوكلاء دون أن يروا مفاتيحهم. يهدف إلى فصل الأسرار عن سياق المحادثة مع إبقاء الوصول محصوراً ومراقباً.</p>
+      <a class="item-link" href="https://github.com/fwdai/rowel" target="_blank" rel="noopener">https://github.com/fwdai/rowel</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🖥️</span><span class="item-meta">خبر 10 — 05-12-2026</span></div>
+      <h2 class="item-title">Kapelle: مساحة تشغيل طرفية لفريق من وكلاء البرمجة</h2>
+      <p class="item-summ">واجهة تشغيل طرفية تُخصّص فرعاً Git لكل وكيل وتجمع محادثتهم في نافذة واحدة. الفكرة إبقاء كل وكيل في عمله المستقل مع رؤية الفريق الكاملة للعمل الجماعي.</p>
+      <a class="item-link" href="https://github.com/EdwardLiuyc/kapelle" target="_blank" rel="noopener">https://github.com/EdwardLiuyc/kapelle</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">☁️</span><span class="item-meta">خبر 11 — 02-12-2026</span></div>
+      <h2 class="item-title">GLM-5.4 يصل إلى Mistral Cloud في يوم الإطلاق</h2>
+      <p class="item-summ">أضافت Mistral نموذج GLM-5.4 من Z.ai، وهو أحدث نموذج أصيل للبرمجة والوكلاء، إلى منصتها السحابية في يوم الإطلاق. التعريف يشمل الوصول عبر Mistral Cloud وتغطية النماذج الطموحة في التوليد والاستدلال.</p>
+      <a class="item-link" href="https://mistral.ai/news/glm-5-4/" target="_blank" rel="noopener">https://mistral.ai/news/glm-5-4/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🎁</span><span class="item-meta">خبر 12 — 04-12-2026</span></div>
+      <h2 class="item-title">ZCode: ١٠٠ مليون رمز مجاني من GLM-5.4 لكل عملية طلب</h2>
+      <p class="item-summ">منح ZCode جميع الحسابات ١٠٠ مليون رمز مجاني من GLM-5.4 خلال عطلة نهاية الأسبوع، بدءاً من ٤ ديسمبر ١١:٠٠ UTC، بشرط استهلاك الكمية قبل التحول إلى الباقة المدفوعة. العرض محدود بالكم المتاح.</p>
+      <a class="item-link" href="https://www.aipromonow.com/en/promos/zcode-weekend-build-glm54-1e8-dec7-2026" target="_blank" rel="noopener">https://www.aipromonow.com/en/promos/zcode-weekend-build-glm54-1e8-dec7-2026</a>
+    </article>
+  </div>
+  <footer class="note">
+    ⏰ آخر تحديث: ٦ ديسمبر ٢٠٢٦ بتوقيت مكة المكرمة. التحقق: كل التواريخ ضمن آخر ١٠ أيام (٢٦/١١ — ٠٦/١٢). الصفحة مدعومة بوضع داكن وخدمة Worker تخزّن النسخة محلياً.
+  </footer>
+</div>
+<script>
+  (function(){
+    var b=document.getElementById('tbtn');
+    var root=document.documentElement;
+    b.addEventListener('click',function(){
+      var dark=!root.classList.contains('dark');
+      root.classList.toggle('dark',dark);
+      b.textContent=dark?'🌙':'☀️';
+    });
+  })();
+</script>
+<script>
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
+</script>
+</body>
+</html>
