@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f5f2; --fg:#1b1a18; --ink:#23211d; --muted:#6b665e;
+    --line:#e3ded2; --card:#fffdf8; --accent:#b3402a; --shadow:0 1px 2px rgba(27,26,24,.05),0 4px 14px rgba(27,26,24,.06);
+    --radius:14px;
+  }
+  html.dark{
+    --bg:#14120f; --fg:#eae6de; --ink:#e8e3d6; --muted:#9a9387;
+    --line:#2a2620; --card:#1c1914; --accent:#f08a5d;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:'Tajawal',system-ui,-apple-system,sans-serif;line-height:1.6;transition:background .25s,color .25s}
+  html.dark body{font-family:'Cairo',system-ui,-apple-system,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 18px 60px}
+  header.top{position:relative;display:flex;align-items:center;gap:10px;margin-bottom:18px}
+  header.top .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:900}
+  header.top h1{font-family:'Cairo',system-ui,-apple-system,sans-serif;font-size:25px;margin:2px 0 6px;font-weight:900;line-height:1.25}
+  header.top .sub{color:var(--muted);font-size:14px}
+  .theme-btn{position:absolute;top:16px;left:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);width:38px;height:38px;border-radius:50%;font-size:16px;cursor:pointer;box-shadow:var(--shadow)}
+  .theme-btn:active{transform:scale(.95)}
+  .grid{display:grid;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+  .item:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .item-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .item-emoji{font-size:22px;line-height:1}
+  .item-meta{font-size:11px;color:var(--muted);font-weight:800}
+  .item-title{font-family:'Cairo',system-ui,-apple-system,sans-serif;font-size:17px;margin:0 0 6px;font-weight:900;line-height:1.3}
+  .item-summ{margin:0 0 10px;color:var(--ink);font-size:15px;line-height:1.65}
+  .item-link{display:inline-block;background:var(--bg);border:1px dashed var(--line);color:var(--accent);font-size:12px;font-weight:700;padding:7px 12px;border-radius:8px;text-decoration:none;word-break:break-all}
+  .item-link:hover{border-color:var(--accent)}
+  footer.note{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  @media (max-width:520px){header.top h1{font-size:21px}}
+</style>
+<script>
+  document.documentElement.classList.remove('dark');
+</script>
+</head>
+<body>
+<button class="theme-btn" id="tbtn" aria-label="تبديل المظهر">🌙</button>
+<div class="wrap">
+  <div class="top">
+    <span class="kicker">نشرة الذكاء الاصطناعي</span>
+    <h1>أخبار القطاع التقني — آخر ١٠ أيام</h1>
+    <p class="sub">أبرز ما نشهده في البرمجة بالذكاء الاصطناعي والوكلاء والأمن، مع التحقق من تواريخ كل خبر. النسخة الكاملة: AI-News_07-12-2026.html</p>
+  </div>
+  <div class="grid">
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🤖</span><span class="item-meta">خبر 1 — 01-12-2026</span></div>
+      <h2 class="item-title">Amazon Ergo: نموذج مفتوح الوزن يتقدّم في اختبارات الترميز</h2>
+      <p class="item-summ">أعلنت Amazon عن Ergo، نموذج استدلالي مفتوح الوزن مصمّم للهندسة البرمجية وسير العمل الوكيل، وصدر على منصتها Amazon Bedrock في يوم الإطلاق. وحلّ في المرتبة الأولى بين النماذج المفتوحة الأمريكية في سبعة معايير ترميز يعلنها، وثّب في DeepSWE بالمرتبة الثانية بعد Kimi K3.1 Pro.</p>
+      <a class="item-link" href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener">https://www.aboutamazon.com/amazon-ergo</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🧠</span><span class="item-meta">خبر 2 — 03-12-2026</span></div>
+      <h2 class="item-title">MiniMax M4: ٢.٧ تريليون مُعامِل على شرائح محلية</h2>
+      <p class="item-summ">أطلقت MiniMax M4 في ٣ ديسمبر، نموذجاً خليطاً متعدّد الوجوه بلغة ٢.٧ تريليون مُعامِل و٦٦ ملياراً نشطة في كل رمز، ويُعالج النص والصور والصوت في نموذج واحد. ووصفت الشركة أنه مصمّم للعمل بكفاءة على شرائح صينية محلية دون الاعتماد على NVIDIA، ليكون أول نموذج ببليوناً من الصين منذ قيود الشرائح الأخيرة.</p>
+      <a class="item-link" href="https://www.briefs.co/news/minimax-rolls-out-2-7-trillion-parameter-model-m4/" target="_blank" rel="noopener">https://www.briefs.co/news/minimax-rolls-out-2-7-trillion-parameter-model-m4/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">⚖️</span><span class="item-meta">خبر 3 — 30-11-2026</span></div>
+      <h2 class="item-title">Anthropic تأجيل تدريب النموذج الأحدث ستة أسابيع على الأقل</h2>
+      <p class="item-summ">أجلبت Anthropic بدء تدريب نموذجها الأحدث ستة أسابيع على الأقل إلى يناير ٢٠٢٧، وقالت إن الهدف تعزيز الأمان والحماية. وإن التأجيل يمنحها وقتاً أطول لضمان استحقاق النموذج لمعايير أمان صارمة قبل الإطلاق.</p>
+      <a class="item-link" href="https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/" target="_blank" rel="noopener">https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">💾</span><span class="item-meta">خبر 4 — 06-12-2026</span></div>
+      <h2 class="item-title">Anthropic: ٣٠٬٤٠١ تغيير كود في يوم، واستبدلت Git بنظام Scion</h2>
+      <p class="item-summ">أعلنت Anthropic أن مستودعها الرئيسي استقبل ٣٠٬٤٠١ تغييراً مدمجاً في يوم واحد، بعد أن بلغ متوسطه نحو ٢٬٥٠٠ يومياً في مايو. ولأن الإنتاج يتقدّم أسرع من Git، بنّا نظاماً داخلياً اسمه Scion على يد سبعة أشخاص في خمسة أشهر، يدّعي أن استهلاك المعالج والذاكرة انخفض ٢٠٠ ضعف وأن الشيك أوت يستغرق ثوانٍ لا دقائق.</p>
+      <a class="item-link" href="https://www.anthropic.com/engineering/redesigning-source-control" target="_blank" rel="noopener">https://www.anthropic.com/engineering/redesigning-source-control</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🪟</span><span class="item-meta">خبر 5 — 07-12-2026</span></div>
+      <h2 class="item-title">SplitNest: مساحة عمل طرفية على ويندوز لكلاء البرمجة</h2>
+      <p class="item-summ">أطلق فريق SplitNest نسخة مسبقة مجانية ومفتوحة المصدر من مساحة عمل طرفية على ويندوز ١١، تفتح المشاريع كأعمال تصلح للقصّ، وتشغّل أطوار PowerShell وWSL حقيقية في نوافذ منقّطة، وترى ما يفعله Claude Code أو Codex أو Gemini CLI في كل تبويب. وترسل تنبيهاً عندما يحتاج وكيل إلى انتباهك، وتعيد المحادثة بعد إعادة التشغيل.</p>
+      <a class="item-link" href="https://splitnest.dev/" target="_blank" rel="noopener">https://splitnest.dev/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">📊</span><span class="item-meta">خبر 6 — 05-12-2026</span></div>
+      <h2 class="item-title">Status Pane: خطة الوكيل الظاهرة في نافذة طرفية</h2>
+      <p class="item-summ">أطلقت أداة Status Pane المفتوحة المصدر خطة Markdown قصيرة لجلسة وكيل برمجة: الهدف، ما ينتظرك، وقائمة خطوات، تُعيد رسمها نافذة طرفية مجاورة كلما تغيّرت. ويمكنك كتابة طلب فيها ليُسلَّم إلى الوكيل في نهاية جولته أو فوراً إن كانت خاملة، مع حاجز يمنع انتهاء الجولة بخطة متقاطعة.</p>
+      <a class="item-link" href="https://github.com/naorlov/status-pane" target="_blank" rel="noopener">https://github.com/naorlov/status-pane</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🗜️</span><span class="item-meta">خبر 7 — 05-12-2026</span></div>
+      <h2 class="item-title">Pithio: ضغط محلي للسياق يقلّل الرموز مع الحفاظ على التفاصيل</h2>
+      <p class="item-summ">أطلق مفتوح المصدر Pithio ضغطاً محلياً لما تقرأه وكالات البرمجة من الطرفية والواجهات والصفحات والأدوات، قبل أن يقرأه النموذج. وكل مخرج مختصر يوضّح ما حُذف، والنسخة الأصلية تبقى على جهازك ليعود الوكيل إليها حين يحتاج تفصيلاً.</p>
+      <a class="item-link" href="https://github.com/allenjoseph05/pithio" target="_blank" rel="noopener">https://github.com/allenjoseph05/pithio</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🔌</span><span class="item-meta">خبر 8 — 03-12-2026</span></div>
+      <h2 class="item-title">Nogt: تحكّم عن بُعد في جلسات Claude Code من هاتفك</h2>
+      <p class="item-summ">أطلق مستخدم مفتوح المصدر Nogt أداة ثنائية تجدّد جلسات Claude Code على كل أجهزتك، وتنشرها على الشبكة المحلية أو Tailscale أو WireGuard، وتتيح لك مراجعتها والتفاعل معها من الهاتف أو أي متصفح. وتنبهك عندما يعلق الوكيل على طلب صلاحية، وبدون تيار وسطي أو خادم سحابي.</p>
+      <a class="item-link" href="https://github.com/ncuria/nogt" target="_blank" rel="noopener">https://github.com/ncuria/nogt</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🛡️</span><span class="item-meta">خبر 9 — 06-12-2026</span></div>
+      <h2 class="item-title">Revere: تحذير مبكر من إصلاحات الأمان الصامتة في حزم npm</h2>
+      <p class="item-summ">أطلقت Revere مراقبة تقرأ أين تظهر أولى التهديدات على مكتبة برمجياتك، فتلتقط إصلاحاً أماناً يُدمَج بصمت في مستودع حزمة قبل أن تنشره لجنة الأمان، وتخبرك بالنسخة المحددة التي يجب الترقية إليها. والهدف تقليل الفجوة بين لحظة وصول الإصلاح وموعد علم فريقك به.</p>
+      <a class="item-link" href="https://revereintel.com/" target="_blank" rel="noopener">https://revereintel.com/</a>
+    </article>
+  </div>
+  <footer class="note">
+    ⏰ آخر تحديث: ٧ ديسمبر ٢٠٢٦ بتوقيت مكة المكرمة. التحقق: كل التواريخ ضمن آخر ١٠ أيام (٢٧/١١ — ٠٧/١٢). الوضع الفاتح هو الافتراضي، والزر يبدّل إلى الداكن خلال الجلسة.
+  </footer>
+</div>
+<script>
+  (function(){
+    var b=document.getElementById('tbtn');
+    var root=document.documentElement;
+    b.addEventListener('click',function(){
+      var dark=!root.classList.contains('dark');
+      root.classList.toggle('dark',dark);
+      b.textContent=dark?'🌙':'☀️';
+    });
+  })();
+</script>
+<script>
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
+</script>
+</body>
+</html>
