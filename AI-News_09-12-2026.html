@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f5f2; --fg:#1b1a18; --ink:#23211d; --muted:#6b665e;
+    --line:#e3ded2; --card:#fffdf8; --accent:#b3402a; --shadow:0 1px 2px rgba(27,26,24,.05),0 4px 14px rgba(27,26,24,.06);
+    --radius:14px;
+  }
+  html.dark{
+    --bg:#14120f; --fg:#eae6de; --ink:#e8e3d6; --muted:#9a9387;
+    --line:#2a2620; --card:#1c1914; --accent:#f08a5d;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:'Tajawal',system-ui,-apple-system,sans-serif;line-height:1.6;transition:background .25s,color .25s}
+  html.dark body{font-family:'Cairo',system-ui,-apple-system,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 18px 60px}
+  header.top{position:relative;display:flex;align-items:center;gap:10px;margin-bottom:18px}
+  header.top .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:900}
+  header.top h1{font-family:'Cairo',system-ui,-apple-system,sans-serif;font-size:25px;margin:2px 0 6px;font-weight:900;line-height:1.25}
+  header.top .sub{color:var(--muted);font-size:14px}
+  .theme-btn{position:absolute;top:16px;left:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);width:38px;height:38px;border-radius:50%;font-size:16px;cursor:pointer;box-shadow:var(--shadow)}
+  .theme-btn:active{transform:scale(.95)}
+  .grid{display:grid;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+  .item:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .item-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .item-emoji{font-size:22px;line-height:1}
+  .item-meta{font-size:11px;color:var(--muted);font-weight:800}
+  .item-title{font-family:'Cairo',system-ui,-apple-system,sans-serif;font-size:17px;margin:0 0 6px;font-weight:900;line-height:1.3}
+  .item-summ{margin:0 0 10px;color:var(--ink);font-size:15px;line-height:1.65}
+  .item-link{display:inline-block;background:var(--bg);border:1px dashed var(--line);color:var(--accent);font-size:12px;font-weight:700;padding:7px 12px;border-radius:8px;text-decoration:none;word-break:break-all}
+  .item-link:hover{border-color:var(--accent)}
+  .offline{display:none;margin:0 0 14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--muted);font-size:13px}
+  .offline.show{display:block}
+  footer.note{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  @media (max-width:520px){header.top h1{font-size:21px}}
+</style>
+<script>
+  document.documentElement.classList.remove('dark');
+  window.addEventListener('online',function(){var o=document.getElementById('offline');if(o){o.classList.remove('show');}});
+  window.addEventListener('offline',function(){var o=document.getElementById('offline');if(o){o.classList.add('show');}});
+</script>
+</head>
+<body>
+<div class="offline" id="offline">📴 لا يوجد اتصال بالإنترنت. تابع القراءة من المتصفح، وأعد المحاولة عندما تعود الشبكة.</div>
+<button class="theme-btn" id="tbtn" aria-label="تبديل المظهر">🌙</button>
+<div class="wrap">
+  <div class="top">
+    <span class="kicker">نشرة الذكاء الاصطناعي</span>
+    <h1>أخبار القطاع التقني — آخر ١٠ أيام</h1>
+    <p class="sub">أبرز ما نشهده في البرمجة بالذكاء الاصطناعي والوكلاء والأمن، مع التحقق من تواريخ كل خبر. النسخة الكاملة: AI-News_09-12-2026.html</p>
+  </div>
+  <div class="grid">
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">📉</span><span class="item-meta">خبر 1 — ٠٦-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Anything تسدّ بيتها وتوجّه عملاءها إلى Replit بعد سنة من تقييم ١٠٠ مليون دولار</h2>
+      <p class="item-summ">أعلنت منصة Anything التي تبني تطبيقات بالذكاء الاصطناعي أنها توقف أداة بناء التطبيقات، وتنصح عملاءها بالانتقال إلى منافسها Replit. والحدث يضع سؤالاً حقيقياً: هل الإنتاج السريع بالأمر يترك مستثمراً يحتاج منتجاً يعمل بعد سنة؟</p>
+      <a class="item-link" href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank" rel="noopener">https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🧠</span><span class="item-meta">خبر 2 — ٠٨-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Anthropic: عدد طلبات الدمج تضاعف كل ٤٥ يوماً، ومراجعة الكود تلاى الضغط</h2>
+      <p class="item-summ">اكتبت Anthropic في بيانها كيف تضاعفت طلبات الدمج في مستودعاتها كل ٤٥ يوماً مع وكلاء البرمجة، وكيف ظلّت مراجعة الكود قادرة على اللحاق بذلك معدل. والدرس عملي: سرعة الإنتاج تحتاج عمليات مراجعة مصممة قبل أن تصبح ميزة.</p>
+      <a class="item-link" href="https://claude.dev/blog/our-prs-doubled-every-45-days/" target="_blank" rel="noopener">https://claude.dev/blog/our-prs-doubled-every-45-days/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">⚡</span><span class="item-meta">خبر 3 — ٠٨-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Copilot Fusion: وكيل برمجة بسعر ثلث تكلفة منافسيه في موازينه المتساوية</h2>
+      <p class="item-summ">أعلنت GitHub عن نموذج Copilot Fusion الذي يُجمع بين نماذج متعددة داخل جلسات البرمجة، ويدّع أن يقدّم أداء الوكلاء الأقوى بنسبة تكلفة حول الثلث. والادعاء يحتاج اختباراً مستقلاً، لكن الفكرة جذابة: توزيع العمل بين النماذج بدل الاعتماد على واحد.</p>
+      <a class="item-link" href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🧵</span><span class="item-meta">خبر 4 — ٠٤-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Meta توسّع الذاكرة الطويلة لبحث الإعلانات: سياق أكبر عبر سلسلة زمنية</h2>
+      <p class="item-summ">نشر فريق البحث في Meta تصميماً لبحث طويل الذاكرة يجمع سجل تفاعلات متربّحة عبر الزمن بدل معالجة كل جلسة منفردة. والاتجاه واضح في البرمجة أيضاً: جودة الإجابة تعتمد على ما يُحفظ وما يُقرأ، لا على حجم النافذة وحدها.</p>
+      <a class="item-link" href="https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/" target="_blank" rel="noopener">https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">💾</span><span class="item-meta">خبر 5 — ٠٧-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Guardians of the Token: توفير رموز Claude Code مع إبقاء الأسرار محلية</h2>
+      <p class="item-summ">أطلق مستخدم مفتوح المصدر أداة تختار ما يرسلها Claude Code إلى النموذج، فتخفّض الرموز الزائدة وتحبس الأسرار داخل الجهاز بدل إرسالها. وهذا يشرح اتجاهاً في أدوات الوكلاء: التوفير هنا ليس حذفاً للسياق، بل اختيار ما يصل فعلاً.</p>
+      <a class="item-link" href="https://github.com/tonylee2016/guardians_of_the_token" target="_blank" rel="noopener">https://github.com/tonylee2016/guardians_of_the_token</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🧩</span><span class="item-meta">خبر 6 — ٠٩-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">CoMemor: وكيل البرمجة يوقف إعادة تصحيح أخطاء المستودع نفسها</h2>
+      <p class="item-summ">أطلق مشروع مفتوح المصدر CoMemor آلية تسجّل أخطاء تصحيح الوكيل داخل المستودع، فلا يعيد محاولة الإصلاح نفسه مع كل جلسة جديدة. والفكرة بسيطة وعميلة: الذاكرة المفيدة هي ما يمنع تكرار العمل المضيع.</p>
+      <a class="item-link" href="https://comemor.tech/" target="_blank" rel="noopener">https://comemor.tech/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🗄️</span><span class="item-meta">خبر 7 — ٠٨-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Somnia: ذاكرة أولية محلية لوكلاء البرمجة تعمل على جهازك</h2>
+      <p class="item-summ">أطلق مشروع Somnia ذاكرة محلية لأولية وكلاء البرمجة، تُحفظ داخل البيئة بدل خدمة سحابية خارجية، وتقرأ الوكالة منها عند بدء مهامها. والمقصود تقليل الاعتماد على خدمة خارجية مع الحفاظ على سياق متاح بين الجلسات.</p>
+      <a class="item-link" href="https://github.com/Cliping2077/somnia" target="_blank" rel="noopener">https://github.com/Cliping2077/somnia</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">📱</span><span class="item-meta">خبر 8 — ٠٩-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Aipager: قيادة Claude Code من تليغرام مع أدوار وصلاحيات للفريق</h2>
+      <p class="item-summ">أداة مفتوحة المصدر Aipager تتيح تشغيل جلسات Claude Code وتتبعها من تليغرام، مع أدوار وصلاحيات تحدد من يبدأ وصفعة ومن يوقفها. وهذه قريب من الحاجة الفعلية في فرق صغيرة: الوكيل يعمل، لكن الاحتساب والحضور يحتاجان واجهة.</p>
+      <a class="item-link" href="https://github.com/dev-aly3n/aipager" target="_blank" rel="noopener">https://github.com/dev-aly3n/aipager</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">💰</span><span class="item-meta">خبر 9 — ٠٢-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">سعر رموز النماذج: أداة تعرض كل سعر مع الملخص والصفحة والتاريخ</h2>
+      <p class="item-summ">أنشأت أداة مجانية تعرض أسعار واجهات برمجة النماذج مع السطر الذي نُقل منه السعر والصفحة والتاريخ الذي قُرئ. والقيمة فيها القابلية للتحقق: يدرك المطور هل التسعيرة القديمة ما زالت سارية قبل أن يبنى عليه حاسبة تكلفة.</p>
+      <a class="item-link" href="https://aisignalhq.com/api-pricing/" target="_blank" rel="noopener">https://aisignalhq.com/api-pricing/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🏅</span><span class="item-meta">خبر 10 — ٠٩-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">MiniCPM5-15B: أداء على مستوى ميدالية IMO داخل جهازك</h2>
+      <p class="item-summ">نشرت OpenBMB نموذجاً MiniCPM5-15B-A2.5B يعلن أداءً على مستوى ميدالية مسابقة الرياضيات الدولية، ومصمَّم للعمل على أجهزة محدودة الموارد. والسؤال المهم ليس الرقم فقط، بل هل يصل بهذا الأداء على جهازك دون خدمة سحابية.</p>
+      <a class="item-link" href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B" target="_blank" rel="noopener">https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🤖</span><span class="item-meta">خبر 11 — ٠٩-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Hermes من Nous Research: وكيل ذكاء اصطناعي مجاني مفتوح المصدر بذاكرة ومهارات</h2>
+      <p class="item-summ">أعلنت Nous Research موقعها الرسمي لوكيل Hermes: مجاني ومفتوح المصدر، بذاكرة داخلية ومهارات قابلة للتعلّم، ومتوفر لماك ويندوز ولينكس. والحدث يضع المنافسة المفتوحة أمام وكلاء النماذج التجارية في مساحة الأداة لا فقط في النموذج.</p>
+      <a class="item-link" href="https://hermesagent.com" target="_blank" rel="noopener">https://hermesagent.com</a>
+    </article>
+  </div>
+  <footer class="note">
+    ⏰ آخر تحديث: ٠٩ ديسمبر ٢٠٢٦ بتوقيت مكة المكرمة. التحقق: كل التواريخ ضمن آخر ١٠ أيام (٢٩/١١ — ٠٩/١٢). الوضع الفاتح هو الافتراضي، والزر يبدّل إلى الداكن داخل الجلسة فقط. حقوق المحتوى متاحة للجميع.
+  </footer>
+</div>
+<script>
+  (function(){
+    var b=document.getElementById('tbtn');
+    var root=document.documentElement;
+    b.addEventListener('click',function(){
+      var dark=!root.classList.contains('dark');
+      root.classList.toggle('dark',dark);
+      b.textContent=dark?'🌙':'☀️';
+    });
+  })();
+</script>
+<script>
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
+</script>
+</body>
+</html>
