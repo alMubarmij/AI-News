@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f5f2; --fg:#1b1a18; --ink:#23211d; --muted:#6b665e;
+    --line:#e3ded2; --card:#fffdf8; --accent:#b3402a; --shadow:0 1px 2px rgba(27,26,24,.05),0 4px 14px rgba(27,26,24,.06);
+    --radius:14px;
+  }
+  html.dark{
+    --bg:#14120f; --fg:#eae6de; --ink:#e8e3d6; --muted:#9a9387;
+    --line:#2a2620; --card:#1c1914; --accent:#f08a5d;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:'Tajawal',system-ui,-apple-system,sans-serif;line-height:1.6;transition:background .25s,color .25s}
+  html.dark body{font-family:'Cairo',system-ui,-apple-system,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 18px 60px}
+  header.top{position:relative;display:flex;align-items:center;gap:10px;margin-bottom:18px}
+  header.top .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:900}
+  header.top h1{font-family:'Cairo',system-ui,-apple-system,sans-serif;font-size:25px;margin:2px 0 6px;font-weight:900;line-height:1.25}
+  header.top .sub{color:var(--muted);font-size:14px}
+  .theme-btn{position:absolute;top:16px;left:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);width:38px;height:38px;border-radius:50%;font-size:16px;cursor:pointer;box-shadow:var(--shadow)}
+  .theme-btn:active{transform:scale(.95)}
+  .grid{display:grid;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+  .item:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .item-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .item-emoji{font-size:22px;line-height:1}
+  .item-meta{font-size:11px;color:var(--muted);font-weight:800}
+  .item-title{font-family:'Cairo',system-ui,-apple-system,sans-serif;font-size:17px;margin:0 0 6px;font-weight:900;line-height:1.3}
+  .item-summ{margin:0 0 10px;color:var(--ink);font-size:15px;line-height:1.65}
+  .item-link{display:inline-block;background:var(--bg);border:1px dashed var(--line);color:var(--accent);font-size:12px;font-weight:700;padding:7px 12px;border-radius:8px;text-decoration:none;word-break:break-all}
+  .item-link:hover{border-color:var(--accent)}
+  .offline{display:none;margin:0 0 14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--muted);font-size:13px}
+  .offline.show{display:block}
+  footer.note{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  @media (max-width:520px){header.top h1{font-size:21px}}
+</style>
+<script>
+  document.documentElement.classList.remove('dark');
+  window.addEventListener('online',function(){var o=document.getElementById('offline');if(o){o.classList.remove('show');}});
+  window.addEventListener('offline',function(){var o=document.getElementById('offline');if(o){o.classList.add('show');}});
+</script>
+</head>
+<body>
+<div class="offline" id="offline">📴 لا يوجد اتصال بالإنترنت. تابع القراءة من المتصفح، وأعد المحاولة عندما تعود الشبكة.</div>
+<button class="theme-btn" id="tbtn" aria-label="تبديل المظهر">🌙</button>
+<div class="wrap">
+  <div class="top">
+    <span class="kicker">نشرة الذكاء الاصطناعي</span>
+    <h1>أخبار القطاع التقني — آخر ١٠ أيام</h1>
+    <p class="sub">أبرز ما نشهده في البرمجة بالذكاء الاصطناعي والوكلاء والأمن، مع التحقق من تواريخ كل خبر. النسخة الكاملة: AI-News_10-12-2026.html</p>
+  </div>
+  <div class="grid">
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">📈</span><span class="item-meta">خبر 1 — ٠٩-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Google تفتح Gemini 4 لوكيلات البرمجة الخارجية في pilot مدته ٣٠ يوماً</h2>
+      <p class="item-summ">أطلقت Google برنامجاً تجريبياً يمنح مشترفي Google AI Ultra منفذاً شهرياً منفصلاً لاستخدام نماذج Gemini 4 داخل Amp وfx وHermes Agent وomp وOpenClaw وOpenCode وPi، ويستمر حتى ٩ يناير ٢٠٢٧، وهو مخصّص للاشتراكات الشخصية فقط. والفكرة تجعل المنصة جزءاً من حزمة الأداء بدل أن تكون بديلاً عنها.</p>
+      <a class="item-link" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🚀</span><span class="item-meta">خبر 2 — ٠٩-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Rex: الطرفية التي بنيت لتشغيل وكلاء البرمجة لا لتشغيل ملفات</h2>
+      <p class="item-summ">أطلق ميتشل هاشيموتو، مؤلف Ghostty، طرفية Rex من شركته Superlogical بعد أن أغلقت مرحلة تجريبتها مدتها شهرين دون دعوات أو حسابات، وتروج بأنها وسيط طرفية يعتمد على Ghostty ومصمّم لتشغيل جلسات الوكلاء المتعددة. والسؤال عملي: هل تغيير واجهة الطرفية يغيّر طريقة الإنتاج أم مجرد تفضيل؟</p>
+      <a class="item-link" href="https://www.mindstudio.ai/blog/rex-terminal-mitchell-hashimoto" target="_blank" rel="noopener">https://www.mindstudio.ai/blog/rex-terminal-mitchell-hashimoto</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🛡️</span><span class="item-meta">خبر 3 — ٠٩-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">BoxCop: حراسة محلية داخل ماك تحوك وكلاء البرمجة وتثبيت الحزم</h2>
+      <p class="item-summ">أطلق مشروع LIT-Protocol تطبيقاً مفتوح المصدر على ماك (تسلسل Apple، ماك ١٤ وما فوق، نسخة تجريبية) يعمل كحاجز محلي حتمي حول تنفيذ وكلاء البرمجة وتثبيت الحزم، مع فحوص سريعة قابلة للمراجعة. والفكرة تقلّل الاعتماد على مراقبة سحابية بعد فعل المخاطرة.</p>
+      <a class="item-link" href="https://github.com/LIT-Protocol/boxcop" target="_blank" rel="noopener">https://github.com/LIT-Protocol/boxcop</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🔑</span><span class="item-meta">خبر 4 — ٠٩-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Freelm: وكيل مجاني يجمع طبقات النماذج المجانية بدل مفتاح واحد</h2>
+      <p class="item-summ">مشروع Freelm مفتوح المصدر يقدّم نقطة نهاية واحدة متوافقة مع OpenAI فوق نماذج مجانية من مزوّدين متعددين، مع تحويل تلقائي عند الفشل وتدوير المفاتيح، ويمكن تشغيله مع Claude Code وCodex دون أي مفتاح. والقيمة تقليل الاعتماد على مزوّد واحد، لكن الجودة تبقى مشروطة بالطبق المجاني.</p>
+      <a class="item-link" href="https://github.com/shihabshahrier/freelm" target="_blank" rel="noopener">https://github.com/shihabshahrier/freelm</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🧩</span><span class="item-meta">خبر 5 — ٠٨-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Metaclaude: تُرفق أي محادثة أو ملف ذاكرة بجلسة Claude القادمة</h2>
+      <p class="item-summ">مشروع Metaclaude يسمح بربط أي محادثة أو ملف ذاكرة أو مهارة بجلسة Claude Code من أي حساب، في مكتبة واحدة تُبحث منها الجلسات، دون تحميل المحادثة كاملة. والفكرة تعالج مشكلة التسلسل: الجلسات لا تبدأ من صفر، لكن دون نسخ ضخم للسياق.</p>
+      <a class="item-link" href="https://github.com/pykul/metaclaude" target="_blank" rel="noopener">https://github.com/pykul/metaclaude</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🧠</span><span class="item-meta">خبر 6 — ١٠-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">OneMemory: ذاكرة عمل واحدة تعمل بين كل وكلاء البرمجة</h2>
+      <p class="item-summ">مشروع OneMemory يوفر ذاكرة مستمرة مرتبطة بمساحة العمل تعمل عبر Antigravity وClaude Code وCodex وCursor وOpenCode وGemini CLI وعميل MCP، بحيث يرى الوكلاء ما سبق داخل الملفات نفسها. والسؤال الباقي: أين يضع الحد بين ذاكرة المشروع وذاكرة الفرد؟</p>
+      <a class="item-link" href="https://github.com/zf0x00/one-memory" target="_blank" rel="noopener">https://github.com/zf0x00/one-memory</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">📉</span><span class="item-meta">خبر 7 — ٠٨-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">"انهيار متأخر": فيديو يعيد فتح نقاش توقف شركات بناء التطبيقات بالذكاء</h2>
+      <p class="item-summ">فيديو من قناة BetterWay يعيد فتح نقاش توقف شركات بناء التطبيقات بالذكاء الاصطناعي، ويرى أن التوقف كان متأخراً لا مفاجئاً. والنقاش يدور حول هل كان الارتفاع الحاد للإنتاج مؤشراً على طلب حقيقي أم على تكلفة تنتظر سدادها.</p>
+      <a class="item-link" href="https://www.youtube.com/watch?v=GBvRH4CiZYA" target="_blank" rel="noopener">https://www.youtube.com/watch?v=GBvRH4CiZYA</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🪸</span><span class="item-meta">خبر 8 — ٠٦-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">هم يبرمجون في الميدان: عمال حماية شعاب يستخدمون وكلاء الذكاء الاصطناعي بلا خبرة كود</h2>
+      <p class="item-summ">كاتب يصف زيارة لقمة Reef Futures ورصده فيه عمال حماية شعاب من بلدان قليلة الكهرباء وغير مبرمجين يستخدمون وكلاء الذكاء الاصطناعي لبناء أدوات خاصة بهم: أنظمة وسم وتتبع لصحة الشعاب، وصفحات جمع تمويل وبيع. والدرس: الإلهام الحقيقي للوكيل يأتي من مهمة قريبة من اليد، لا من منتج جاهز.</p>
+      <a class="item-link" href="https://fig.blue/posts/they-are-vibecoding-in-the-field/" target="_blank" rel="noopener">https://fig.blue/posts/they-are-vibecoding-in-the-field/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">⚠️</span><span class="item-meta">خبر 9 — ٠٩-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">"لا تُخطئ": تقنية الطمأنة الأشهر في البرمجة بالذكاء الاصطناعي</h2>
+      <p class="item-summ">صفحة ساخرة تنتقد عبارات مثل "لا تُخطئ" و"انتبه" التي ينتهي بها كثير من المطالبات، وتقول إن الوكيل يقرأها ويعتذر ويفشل كما كان، وقد يزداد ثقته دون تحسين الجودة. والدرس الجدّ: التوجيه المحدد والاختبار أفضل من طلبات الثقة.</p>
+      <a class="item-link" href="https://dont-make-mistakes.com" target="_blank" rel="noopener">https://dont-make-mistakes.com</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🔐</span><span class="item-meta">خبر 10 — ٠١-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">الوكلاء يبحثون عن الأسرار المسربة أسرع من فرق الحجب</h2>
+      <p class="item-summ">نقلت Help Net Security عن GitGuardian أن وكلاء الذكاء الاصطناعي يجرّبون أسرار GitHub المسربة أسرع مما تستطيع الفرق تعويضها، في ضوء حالة كشفها مايكروسوفت في نوفمبر. والرد العملي هو تدوير الأوزان تلقائياً وفصل الصلاحيات، لا الانتظار حتى يُكتشف التسريب يدوياً.</p>
+      <a class="item-link" href="https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/" target="_blank" rel="noopener">https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/</a>
+    </article>
+  </div>
+  <footer class="note">
+    ⏰ آخر تحديث: ١٠ ديسمبر ٢٠٢٦ بتوقيت مكة المكرمة. التحقق: كل التواريخ ضمن آخر ١٠ أيام (٠١/١٢ — ١٠/١٢). الوضع الفاتح هو الافتراضي، والزر يبدّل إلى الداكن داخل الجلسة فقط. حقوق المحتوى متاحة للجميع.
+  </footer>
+</div>
+<script>
+  (function(){
+    var b=document.getElementById('tbtn');
+    var root=document.documentElement;
+    b.addEventListener('click',function(){
+      var dark=!root.classList.contains('dark');
+      root.classList.toggle('dark',dark);
+      b.textContent=dark?'🌙':'☀️';
+    });
+  })();
+</script>
+<script>
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
+</script>
+</body>
+</html>
