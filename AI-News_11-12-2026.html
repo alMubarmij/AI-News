@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f5f2; --fg:#1b1a18; --ink:#23211d; --muted:#6b665e;
+    --line:#e3ded2; --card:#fffdf8; --accent:#b3402a; --shadow:0 1px 2px rgba(27,26,24,.05),0 4px 14px rgba(27,26,24,.06);
+    --radius:14px;
+  }
+  html.dark{
+    --bg:#14120f; --fg:#eae6de; --ink:#e8e3d6; --muted:#9a9387;
+    --line:#2a2620; --card:#1c1914; --accent:#f08a5d;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:'Tajawal',system-ui,-apple-system,sans-serif;line-height:1.6;transition:background .25s,color .25s}
+  html.dark body{font-family:'Cairo',system-ui,-apple-system,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 18px 60px}
+  header.top{position:relative;display:flex;align-items:center;gap:10px;margin-bottom:18px}
+  header.top .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:900}
+  header.top h1{font-family:'Cairo',system-ui,-apple-system,sans-serif;font-size:25px;margin:2px 0 6px;font-weight:900;line-height:1.25}
+  header.top .sub{color:var(--muted);font-size:14px}
+  .theme-btn{position:absolute;top:16px;left:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);width:38px;height:38px;border-radius:50%;font-size:16px;cursor:pointer;box-shadow:var(--shadow)}
+  .theme-btn:active{transform:scale(.95)}
+  .grid{display:grid;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+  .item:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .item-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .item-emoji{font-size:22px;line-height:1}
+  .item-meta{font-size:11px;color:var(--muted);font-weight:800}
+  .item-title{font-family:'Cairo',system-ui,-apple-system,sans-serif;font-size:17px;margin:0 0 6px;font-weight:900;line-height:1.3}
+  .item-summ{margin:0 0 10px;color:var(--ink);font-size:15px;line-height:1.65}
+  .item-link{display:inline-block;background:var(--bg);border:1px dashed var(--line);color:var(--accent);font-size:12px;font-weight:700;padding:7px 12px;border-radius:8px;text-decoration:none;word-break:break-all}
+  .item-link:hover{border-color:var(--accent)}
+  .offline{display:none;margin:0 0 14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--muted);font-size:13px}
+  .offline.show{display:block}
+  footer.note{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  @media (max-width:520px){header.top h1{font-size:21px}}
+</style>
+<script>
+  document.documentElement.classList.remove('dark');
+  window.addEventListener('online',function(){var o=document.getElementById('offline');if(o){o.classList.remove('show');}});
+  window.addEventListener('offline',function(){var o=document.getElementById('offline');if(o){o.classList.add('show');}});
+</script>
+</head>
+<body>
+<div class="offline" id="offline">📴 لا يوجد اتصال بالإنترنت. تابع القراءة من المتصفح، وأعد المحاولة عندما تعود الشبكة.</div>
+<button class="theme-btn" id="tbtn" aria-label="تبديل المظهر">🌙</button>
+<div class="wrap">
+  <div class="top">
+    <span class="kicker">نشرة الذكاء الاصطناعي</span>
+    <h1>أخبار القطاع التقني — آخر ١٠ أيام</h1>
+    <p class="sub">أبرز ما نشهده في البرمجة بالذكاء الاصطناعي والوكلاء والأمن، مع التحقق من تواريخ كل خبر. النسخة الكاملة: AI-News_11-12-2026.html</p>
+  </div>
+  <div class="grid">
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🛡️</span><span class="item-meta">خبر 1 — ١١-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">الثقة الصفرية لا تكفي للأمن: كيف يفشل الوكلاء معاً</h2>
+      <p class="item-summ">تحليل من Checkpoint يرجّح أن نموذج "الثقة الصفرية" لا يكفي لوكلاء الذكاء الاصطناعي الذين يعبرون أدوات وخدمات متعددة، لأن خطأً واحداً قد ينتقل عبر سلسلة التنفيذ. والدرس تقييد الصلاحيات والمراقبة على كل خطوة لا على البداية فقط.</p>
+      <a class="item-link" href="https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/" target="_blank" rel="noopener">https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🔑</span><span class="item-meta">خبر 2 — ٠٩-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">مفاتيح API المشتركة تكشف وكلاء الذكاء الاصطناعي في ٦٩٪ من المؤسسات</h2>
+      <p class="item-summ">بحث VentureBeat وجد أن نحو ٦٩٪ من المؤسسات تعتمد مفاتيح API مشتركة بين وكلاء الذكاء الاصطناعي، ما يمنح مهاجراً وصولاً أوسع مما يبدو. والرد العملي هو فصل المفاتيح لكل وكيل وتدويرها تلقائياً بدل مفتاح مركزي.</p>
+      <a class="item-link" href="https://venturebeat.com/security/shared-api-keys-expose-ai-agent-fleets-venturebeat-research" target="_blank" rel="noopener">https://venturebeat.com/security/shared-api-keys-expose-ai-agent-fleets-venturebeat-research</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🧠</span><span class="item-meta">خبر 3 — ١٠-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">ربما لا تحتاج إلى وكيل: التقييمات وهندسة السياق والحِزم</h2>
+      <p class="item-summ">مقال في The Data Exchange يرى أن كثيراً من الحلول تُبنى كوكلاء بينما يمكن حلّها بتقييمات جيدة وهندسة سياق وحِزم تنفيذ بسيطة. والنقاش عملي: متى يستحق التعقيد فعلاً؟</p>
+      <a class="item-link" href="https://thedataexchange.media/louis-francois-bouchard-towards-ai-book/" target="_blank" rel="noopener">https://thedataexchange.media/louis-francois-bouchard-towards-ai-book/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🔧</span><span class="item-meta">خبر 4 — ١١-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">mote: وكيل صغير يجمع الروح والذاكرة والمهارات وGit وعميل MCP مصغّر</h2>
+      <p class="item-summ">مشروع mote مفتوح المصدر يقدّم وكيلاً خفيفاً يجمع شخصية وذاكرة ومهارات مع مستودع Git وعميل MCP صغير، كبديل أنسب للمهام التي لا تحتاج حزمة كاملة. والسؤال: هل البساطة سرعة أم ثبات؟</p>
+      <a class="item-link" href="https://github.com/slavingia/mote" target="_blank" rel="noopener">https://github.com/slavingia/mote</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🤖</span><span class="item-meta">خبر 5 — ١١-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">AutoSim: وكلاء الترميز يكتبون محاكاة فيزيائية قابلة للقراءة من البيانات</h2>
+      <p class="item-summ">أطلق Sakana AI AutoSim، حيث يكتب وكيل ترميز محاكاة فيزيائية قابلة للقراءة من البيانات بدلاً من الاعتماد على محركات مبرمجة يدوياً. والقيمة تسريع بناء النماذج الأولية، والسلب أن الجودة تبقى مرتبطة بجودة البيانات.</p>
+      <a class="item-link" href="https://pub.sakana.ai/autosim/" target="_blank" rel="noopener">https://pub.sakana.ai/autosim/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🔀</span><span class="item-meta">خبر 6 — ١٠-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Merrai: واجهة عامة للذكاء الاصطناعي بسياق قابل للتشغيل البيني</h2>
+      <p class="item-summ">Merrai منصة عامة تربط نماذج وأدوات بسياق مشترك قابل للنقل بين التطبيقات، بهدف تقليل الاعتماد على بيئة واحدة. والسؤال: ماذا يحدث للصلاحيات والخصوصية عندما يصبح السياق وسيطاً بين الأنظمة؟</p>
+      <a class="item-link" href="https://merrai.co/" target="_blank" rel="noopener">https://merrai.co/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">⚡</span><span class="item-meta">خبر 7 — ١٠-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Webrail: ترجمة المواقع إلى استدعاءات HTTP بأقل من ٠٫٢ ثانية للوكلاء</h2>
+      <p class="item-summ">Webrail يترجم صفحات الويب إلى استدعاءات HTTP سريعة (تُعلن سرعة ٠٫٢ ثانية) لتقليل تكلفة وأوقات وكلاء الذكاء الاصطناعي عند جمع المعلومات. والقيمة سرعة البحث، والمخاطر أن التحويل قد يفقد تفاصيل الصفحة.</p>
+      <a class="item-link" href="https://webrail.dev/" target="_blank" rel="noopener">https://webrail.dev/</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">📈</span><span class="item-meta">خبر 8 — ١٠-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">CNBC: "كتبت البرمجة بالارتجال تطبيق العائلة الذي لم أعرف أنني أحتاجه"</h2>
+      <p class="item-summ">مقال في عمود Make It يروي كاتباً كيف برمج تطبيق جدولة عائلية بالكامل بالكود المولّد بالذكاء الاصطناعي دون فريق برمجة. والدرس: الحاجة الحقيقية تحول المبتدئ إلى منتج، لكن التكلفة تنتقل غالباً إلى الصيانة.</p>
+      <a class="item-link" href="https://www.cnbc.com/make-it/2026/12/10/vibe-coding-family-scheduling-app.html" target="_blank" rel="noopener">https://www.cnbc.com/make-it/2026/12/10/vibe-coding-family-scheduling-app.html</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">⚠️</span><span class="item-meta">خبر 9 — ١٠-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">سطور المشاركة في أدوات البرمجة بالذكاء الاصطناعي تمنح مطوّرين GitHub عشوائياً الائتمان</h2>
+      <p class="item-summ">تغطية على Hacker News تناقش سطور "المشارك" (co-author) التي تضيفها أدوات البرمجة بالذكاء الاصطناعي إلى الالتزامات، فتسقط على مطوّرين أو حسابات GitHub عشوائية. والسؤال: من يتحمّل المسؤولية عند فشل الكود المولّد؟</p>
+      <a class="item-link" href="https://news.ycombinator.com/item?id=50837099" target="_blank" rel="noopener">https://news.ycombinator.com/item?id=50837099</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">💾</span><span class="item-meta">خبر 10 — ١١-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">Mirabase: Dropbox للوكلاء أصبح مفتوح المصدر</h2>
+      <p class="item-summ">أصبح Mirabase، خدمة التخزين المصمّمة للوكلاء، مفتوح المصدر، ما يتيح للفرق تخزين حالات الوكلاء وملفاتهم خارج المزوّد. والسؤال: كيف تُدار الحجوم والمزامنة عندما يتراوح الوكيل بين أجهزة؟</p>
+      <a class="item-link" href="https://github.com/mirabase/mirabase" target="_blank" rel="noopener">https://github.com/mirabase/mirabase</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🛡️</span><span class="item-meta">خبر 11 — ١١-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">BrapAI: حراسة للذاكرة والخطوات الحسّاسة في وكلاء بايثون</h2>
+      <p class="item-summ">مشروع BrapAI يضيف حراسة للذاكرة والخطوات الحسّاسة في وكلاء بايثون، بهدف منع تنفيذ أمر غير مرغوب بعد قراءة سياق مشوّش. والدرس: الحماية عند التنفيذ أهم من التحذير داخل النموذج.</p>
+      <a class="item-link" href="https://github.com/BrapAi/brapai" target="_blank" rel="noopener">https://github.com/BrapAi/brapai</a>
+    </article>
+    <article class="item">
+      <div class="item-head"><span class="item-emoji">🧰</span><span class="item-meta">خبر 12 — ٠٧-١٢-٢٠٢٦</span></div>
+      <h2 class="item-title">أدوات مجانية للوكلاء: تصويت ومزايا مختومة وفعاليات وقت</h2>
+      <p class="item-summ">صفحة agenticweb.tools تجمع أدوات مجانية للوكلاء مثل التصويت والمزايا المختومة وفعاليات وقت، فتسهل تجربة أنماط عمل جديدة دون تكلفة. والقيمة استكشاف سريع، والسلب أن الجودة تبقى متفاوتة بين الأدوات.</p>
+      <a class="item-link" href="https://agenticweb.tools/" target="_blank" rel="noopener">https://agenticweb.tools/</a>
+    </article>
+  </div>
+  <footer class="note">
+    ⏰ آخر تحديث: ١١ ديسمبر ٢٠٢٦ بتوقيت مكة المكرمة. التحقق: كل التواريخ ضمن آخر ١٠ أيام (٠٢/١٢ — ١١/١٢)، ولم تُكرّف أخبار النشرات السابقة. الوضع الفاتح هو الافتراضي، والزر يبدّل إلى الداكن داخل الجلسة فقط. حقوق المحتوى متاحة للجميع.
+  </footer>
+</div>
+<script>
+  (function(){
+    var b=document.getElementById('tbtn');
+    var root=document.documentElement;
+    b.addEventListener('click',function(){
+      var dark=!root.classList.contains('dark');
+      root.classList.toggle('dark',dark);
+      b.textContent=dark?'🌙':'☀️';
+    });
+  })();
+</script>
+<script>
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
+</script>
+</body>
+</html>
