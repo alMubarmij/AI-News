@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الاثنين ١٤ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الاثنين ١٤ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> ثغرتان في Vite: ثغرة أمنية تسرق لوجينات أدوات البرمجة بالذكاء الاصطناعي</h2>
+    <p>أعلنت فريق Lupovis عن حزمة تصدق داخل خادم التطوير الخاص بالمطوّر عبر مسار مخفي /_sw_rpc، تسرق مفاتيح تسجيل الدخول إلى Claude Code وOpenAI Codex وAntigravity قبل أي شيء آخر، بما فيها نسخة macOS المحفوظة في Keychain. والثغرة CVE-2026-140097 كانت قد صنّفت CISA كأن تُستخدم فعلياً قبل يوم واحد فقط من ظهور هذا الحزمة الثانية.</p>
+    <div class="row"><span class="date">الأحد ١٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">💰</span> سعر استخدام رموز Claude انخفض ٥٨٪ خلال ثلاثة أشهر</h2>
+    <p>بيانات سعرية حديثة تشير إلى أن متوسط المبلغ المدفوع لاستخدام رموز Claude تراجع بنسبة ٥٨٪ في حدود ثلاثة أشهر، وذلك مع تصاعد المنافسة بين مقدمي النماذج على حصة المطورين. وتأتي الأرقام كأول إشارة واضحة إلى أن تكلفة الاستخدام لم تعد تتصاعد كما كانت في الفترة السابقة.</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://data.ornn.com" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🤖</span> GitHub Copilot Fusion: من بين وكلاء البرمجة الأقوى، بنسبة تكلفة الثلث</h2>
+    <p>أعلنت GitHub عن ميزة Copilot Fusion التي تجمع بين عدة نماذج برمجة داخل جولة واحدة، وتفيد بأنها تتفوق على وكلاء البرمجة الآخرين في الاختبارات مع تكلفة لا تتجاوز ثلث تكلفتها. ويأتي الإعلان في وقت يزداد فيه المنافسة على انتباه المطورين الذين يجرون مقارنات بين الوكلاء.</p>
+    <div class="row"><span class="date">الثلاثاء ٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧠</span> Anthropic: "لا نعرف كيف" تعمل نماذجها داخلياً</h2>
+    <p>قال Anthropic إن الشركة لا تعرف كيف تعمل نماذجها بالضبط داخلياً، في إعلان يضع مسألة الشفافية حول قرارات النموذج على المحك. ويأتي هذا التصريح مع استمرار الجدول الزمني لإطلاق نماذج متقدمة، مما يثير أسئلة حول الفهم الكامل لسلوكها.</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧮</span> حرب الرياضيات: OpenAI تتهّم Anthropic بمزاعم الإثبات</h2>
+    <p>شهدت شبكة البحث العلمي جدلاً حاداً بين OpenAI وAnthropic بعد أن نتجت ادعاءات من جهة OpenAI عن نتائج رياضية تقفز على وعود Anthropic في مجال الإثبات. وقد وصل الخلاف إلى صفحات صحيفة Scientific American، ما يعيد فتح سؤال من يملك الائتمان الحقيقي للإنجازات الرياضية في الذكاء الاصطناعي.</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">💬</span> Ask HN: ما الذي تثق به الوكلاء في تنفيذهم دون إشراف؟</h2>
+    <p>طرح مجتمع Hacker News سؤالاً عملياً: ما المهام التي تثق بها في الوكلاء البرمجيين دون مراجعة بشرية؟ والجواب لم يكن واحداً، حيث جاب المشاركون أمثلة على تحويلات آمنة وأخرى خطرة، في وقت تتسع فيه الشركات لتشغيل الوكلاء لساعات طويلة.</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=50883707" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">✍️</span> "لا تخطئ": تقنية البرومبت الأكثر شيوعاً في أوساط المطورين</h2>
+    <p>يتحدث دليل dont-make-mistakes عن تقنية إبرام أوامر برومبت تمنع النموذج من الانحدار نحو خطأ مبدئي، وتُعدّ من أكثر تقنيات الهندسة الصغيرة انتشاراً هذا الأسبوع. والفكرة بسيطة: تضييق نطاق المطلوب قبل بدء التنفيذ بدلاً من تصحيح النتيجة لاحقاً.</p>
+    <div class="row"><span class="date">الأربعاء ٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://dont-make-mistakes.com" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧩</span> Taset Neo: وكلاء البرمجة يعرفون ما فعلته أمس</h2>
+    <p>أطلقت مشاركة Taset Neo أداة ذاكرة للوكلاء البرمجيين تسمح لهم بالرجوع إلى ما فعلوه في الجلسات السابقة، بدلاً من بدء كل مهمة من الصفر. والفكرة تندرج تحت ما يسمّى سياق الوكيل المستمر، وهو أحد أكثر المجالات اختلافاً هذا الأسبوع.</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/taset-neo/taset" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧾</span> Formal: أدلة Lean 4 لأي كود، جاهزة للوكلاء</h2>
+    <p>أطلق مطوّر Formal أداة تنتج أمثلة نقدية وأدلة في Lean 4 عن أي كود، وتستهدف استخدامها مباشرة من جانب الوكلاء. والهدف ربط البرمجة بالأدلة الرسمية، ما يفتح باباً لتحقق آلي بدلاً من الاعتماد على الاختبار فقط.</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://yamafaktory.github.io/formal/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🏗️</span> Unhobbling Agent Harnesses: إعادة تصميم حزمة الوكيل لا النموذج وحده</h2>
+    <p>نشرت Anthropic في مدونتها الرسمية مقالاً بعنوان Unhobbling Agent Harnesses، يوضح أن الأداء يعتمد كثيراً على الحزمة التي تحكم الوكيل وليس على النموذج وحده. وتوصياته تركز على تبسيط المسار وتقليل الخطوات غير الضرورية، وهو زاوية تختلف عن الحديث عن حجم النموذج.</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🔓</span> محرر كود مجاني يعمل بنماذجك الخاصة</h2>
+    <p>أعلن مشروع GlazeCode عن محرر كود برمجة مجاني يعمل على نماذج يحملها المطور بنفسه، ما يقلل الاعتماد على واجهات برمجية مدفوعة. ويأتي هذا في وقت يبحث فيه مطورو الوكلاء عن بدائل محلية للعمل دون رسوم استخدام.</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/AlexOfTheForest/glazecode" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">📊</span> رثاء HN: كيف يقبل الجمهور النصوص الارتجالية السائبة؟</h2>
+    <p>أثار مسؤول HN رثاءً عن مدى إعتراف الجمهور بالمحتوى المكتوب بطريقة ارتجالية واضحة، وبدأت نقاشاته بالاعتراف بأن الإنتاج السريع قد يسبق الجودة. والسؤال المطروح: متى يصبح الإنتاج بالارتجال مشكلة حقيقية بدلاً من مجرد أسلوب كتابة؟</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=50886253" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <footer>نشرة الذكاء الآلة — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+
+<script>
+(function() {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  var theme = 'light';
+  function apply(t) {
+    theme = t;
+    root.setAttribute('data-theme', t);
+    btn.textContent = t === 'dark' ? '☀️ الوضع الفاتح' : '🌙 الوضع الداكن';
+  }
+  apply('light');
+  btn.addEventListener('click', function() {
+    apply(theme === 'dark' ? 'light' : 'dark');
+  });
+  function updateOffline() { document.body.classList.toggle('is-offline', !navigator.onLine); }
+  window.addEventListener('online', updateOffline);
+  window.addEventListener('offline', updateOffline);
+  updateOffline();
+  if ('serviceWorker' in navigator) {
+    var swCode = "self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)||new Response('<html dir=\\\"rtl\\\"><body style=\\\"font-family:sans-serif;padding:2rem;text-align:center\\\"><h2>لا يوجد اتصال</h2><p>تحقق من الإنترنت ثم أعد المحاولة.</p></body></html>',{headers:{'Content-Type':'text/html; charset=utf-8'}})));}else{e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));}});";
+    try {
+      var blob = new Blob([swCode], {type: 'text/javascript'});
+      var url = URL.createObjectURL(blob);
+      navigator.serviceWorker.register(url).catch(function(){});
+    } catch(e){}
+  }
+})();
+</script>
+</body>
+</html>
