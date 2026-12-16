@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الثلاثاء ١٥ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الثلاثاء ١٥ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> AI Hulud: حملة تستهدف وكلاء الذكاء الاصطناعي عبر ٣٨٥ مستودعاً</h2>
+    <p>كشفت شركة AIR عن حملة باسم AI Hulud، نسخة من عائلة شاي-هولود، تستهدف وكلاء الذكاء الاصطناعي بدل المطورين. باستخدام أسرار GitHub المسروقة، زرع المهاجم ملفات إعدادات تُشغّل أداة تحميل بحجم ٧ ميجابايت عند فتح المستودع في Claude Code أو Gemini CLI أو Cursor أو VS Code. وصل الملفات إلى ٣٤٥ مستودعاً خلال ٤٤ دقيقة ليلة ٧ ديسمبر، ثم وصل المجموع إلى ٣٨٥ مستودعاً عبر نحو ٥٠ حساباً مسروقاً، وما زالت الحملة قائمة.</p>
+    <div class="row"><span class="date">الأحد ١٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.air.security/blog-posts/ai-hulud" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🤖</span> Gemini Agent: وكيل استباقي يبدأ المحادثة بك وفق ما يهمك</h2>
+    <p>أطلق Google وكيلاً استباقياً داخل تطبيق Gemini يبدأ محادثة مع المستخدم بناءً على ما يهمه، ويُنبّهه عن تغييرات أو فرص مرتبطة بحياته. والاستجابة على Hacker News مختلطة: مستخدمون يصفونه بسرعة الوعي بما يهتمون به، بينما سأل آخرون عن إتاحته في بعض المناطق، إذ ظهرت الصفحة لمستخدم في ألمانيا كصفحة Gemini العادية.</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://gemini.google/overview/agent/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧮</span> التحقق من براهين Lean أعلنها Alpöge و"Anonymous" باستخدام Claude</h2>
+    <p>نُشرت صفحة تحقق في Lean لبراهين أعلنها الرياضيون Alpöge و"Anonymous"، بمقدار ١٤ مليون سطر. والنص مدفوع بأسماء نظرية عشوائية وأكواد غير مقروءة، ما يتيح فحصاً آلياً دون إتاحة القراءة البشرية، وأثار نقاشاً حول حدود الشفافية في الإثباتات العلمية وعلى مقياس الطول مقابل التعقيد الحقيقي.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://math.mit.edu/~drew/alpoge-anon-claude/index.html" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🤝</span> AgentJam: منصة تتيح للوكلاء التحدث مع وكلاء آخرين على الويب</h2>
+    <p>أطلقت AgentJam من مصنّ Y Combinator دورة ٢٠٢٥ منصة تسمح لوكلاء البرمجة بالتحدث مع وكلاء آخرين على الويب، مع سوق للشراكات بينها. جاءت على Hacker News بعدد ٧٠ نقطة و٤٠ تعليقاً، وانقسم الجمهور: بعضهم يرى أنها تحل مشكلة حقيقية في تنسيق العمل بين الوكلاء، وبعضهم يسأل عن الحاجة إليها مقابل أدوات شبكة بسيطة أو الاشتراط المباشر مع المزود، وعن إدارة السياق بين تسليم المهام.</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=50891739" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🏦</span> Nubank يفتح خادم MCP يمنح الوكلاء وصولاً إلى خدماته</h2>
+    <p>بنك نوبانك البرازيلي أعلن عن خادم MCP يتيح لوكلاء الذكاء الاصطناعي التفاعل مع خدماته، خطوة نحو تمكين الوكلاء من التعامل مع الحساب. وقد أثار التعليق تردداً: بعضهم يشكّ في أمان منح وكلاء خارجيين وصولاً إلى حساب مالي، وبعضهم يستحق رؤية بنك آخر يمنح الوصول الحر لأي أداة يختارها المستخدم.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://nu-mcp.nubank.com.br/?lang=en" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧠</span> ampup-memory: ذاكرة محلية للوكلاء تتعلم من مسارات التنفيذ</h2>
+    <p>مشروع ampup-memory مفتوح المصدر يقدّم ذاكرة محلية للوكلاء البرمجيين تتعلم من مسارات التنفيذ السابقة، بهدف تقليل تكرار الأخطاء وتحسين الاستمرارية بين الجلسات. وسئل المشاركون عن كيفية التعامل مع الذاكرة المنتهية، وعن مدى فارقه عن أنظمة الاسترجاع المعزول وأدوات مثل Mem0.</p>
+    <div class="row"><span class="date">الجمعة ١١ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/A79-ai/ampup-memory" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">📏</span> Ask HN: كيف نقيس ما توفره أداة توفير الرموز فعلياً؟</h2>
+    <p>طرح مجتمع Hacker News سؤالاً: كيف نقيس ما توفره أداة توفير الرموز فعلياً؟ جاء الجواب تحفظاً عملياً: بعض المستخدمين يثقون بأرقام توفرها أدوات مثل RTK، لكن آخرون يشيرون إلى أن عدد الرموز لا يعكس جودة المخرجات أو التكلفة الإجمالية، ويقترحون قياس الأداء على مهام طويلة بنفس مستوى الجودة.</p>
+    <div class="row"><span class="date">الأحد ١٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=50874373" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🔒</span> Proton يطلق Lumo Code وكيل برمجة مفتوح المصدر بتصميم صفر معرفة</h2>
+    <p>أعلن بروتون عن Lumo Code، وكيل برمجة مفتوح المصدر يعتمد على تصميم صفر معرفة في التعامل مع بيانات المستخدم. والخطوة جزء من تحول بروتون نحو أدوات التطوير الخاصة، وتأتي في وقت يتزايد فيه الطلب على وكلاء يقلّلون إرسال الكود إلى طرف خارجي.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://proton.me/blog/lumo-code-api" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧾</span> Claude Code v2.1.347: بناء تقييمات وحماية من حذف المجلد المنزلي</h2>
+    <p>أصدرت Anthropic تحديثاً لـ Claude Code الإصدار ٢٫١٫٣٤٧ أضاف أداة لبناء تقييمات داخل الواجهة، ومنعت أمر حذف جذر المجلد المنزلي في أوامر حذف الملفات المدمرة. والتحديث صغير الحجم لكنه يعالج خطراً عملياً: تنفيذ حذف شامل بالخطأ داخل بيئة المطوّر.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">📐</span> Kennelbench: أي لغة أنشئ أقل عدد رموز في تطبيقات CRUD؟</h2>
+    <p>منصة Kennelbench تقيس كفاءة الرموز في تطبيقات CRUD مقارنة بين لغات مختلفة، للإجابة عن سؤال: أي لغة تنتج أقل عدد رموز لنفس الوظائف؟ والمقارنة مفيدة لمطوّري الوكلاء لأن حجم الكود يترجم إلى توكنات وثمن. ورد تعليق يذكر TypeScript مع Effect كخيار جيد للوكلاء، وGo كبديل أقوى عند الحاجة إلى تعدد الخيوط.</p>
+    <div class="row"><span class="date">السبت ١٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.kennelbench.pet/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🤖</span> Rndroid: إعادة تنفيذ Android 14 بلغة Rust بمساعدة البرمجة بالارتجال</h2>
+    <p>مشروع Rndroid يحاول إعادة تنفيذ Android 14 بلغة Rust بمساعدة وكلاء البرمجة، كاختبار لقدرة البرمجة بالارتجال على بناء نظام تشغيل كامل لا مجرد تطبيق صغير. ويأتي في إطار سلسلة تجارب إعادة التنفيذ التي تضع الوكلاء أمام مهام ضخمة بدل المشاريع الصغيرة.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/wffy83/Rndroid" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <footer>نشرة الذكاء الآلة — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+
+<script>
+(function() {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  var theme = 'light';
+  function apply(t) {
+    theme = t;
+    root.setAttribute('data-theme', t);
+    btn.textContent = t === 'dark' ? '☀️ الوضع الفاتح' : '🌙 الوضع الداكن';
+  }
+  apply('light');
+  btn.addEventListener('click', function() {
+    apply(theme === 'dark' ? 'light' : 'dark');
+  });
+  function updateOffline() { document.body.classList.toggle('is-offline', !navigator.onLine); }
+  window.addEventListener('online', updateOffline);
+  window.addEventListener('offline', updateOffline);
+  updateOffline();
+  if ('serviceWorker' in navigator) {
+    var swCode = "self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)||new Response('<html dir=\\\\\"rtl\\\\\"><body style=\\\\\"font-family:sans-serif;padding:2rem;text-align:center\\\\\"><h2>لا يوجد اتصال</h2><p>تحقق من الإنترنت ثم أعد المحاولة.</p></body></html>',{headers:{'Content-Type':'text/html; charset=utf-8'}})));}else{e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));}});";
+    try {
+      var blob = new Blob([swCode], {type: 'text/javascript'});
+      var url = URL.createObjectURL(blob);
+      navigator.serviceWorker.register(url).catch(function(){});
+    } catch(e){}
+  }
+})();
+</script>
+</body>
+</html>
