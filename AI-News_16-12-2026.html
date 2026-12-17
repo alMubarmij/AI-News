@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الأربعاء ١٦ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الأربعاء ١٦ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+  <div class="card">
+    <h2><span class="emoji">📊</span> Minimo: لوحة تحكم لجلسات وكلاء البرمجة في الطرفية</h2>
+    <p>أطلقت أداة Minimo لوحة تحكم سطرية تُظهر جلسات وكلاء البرمجة مثل Claude Code وOpenCode، مع الرمز المستهلك ومعدل الاستهلاك والتكلفة الجارية لكل جلسة. والهدف أن يراها المطوّر أثناء العمل لا بعد انتهائه، فيتحول المراقبة من لقطة لاحقة إلى مؤشرات تُقرأ أثناء التنفيذ.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/codebyNJ/minimo" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🔐</span> Meshy: رسائل مشفّرة بين مساحات عمل Claude Code</h2>
+    <p>مشروع Meshy مفتوح المصدر بُني بلغة Rust باستخدام بروتوكول Noise، وتيح رسائل مشفّرة بين مساحات عمل Claude Code من جهاز إلى آخر. والفكرة نقل السياق والتواصل بين الجلسات دون وسيط مركزي، فتصبح الفرق قادرة على تقاسم عمل الوكيل عبر عدة أجهزة.</p>
+    <div class="row"><span class="date">الأربعاء ١٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/ezbz/meshy" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🔍</span> ما تتركه وكلاء البرمجة في ٢٠ ألف مستودع</h2>
+    <p>فحص أمني موجّه إلى وكلاء البرمجة جرى على ٢٠ ألف مستودع شائع، فوجد ٤٬٦٣٨ مستودعاً تحمل ملفات أدوات الوكلاء: مهارات (Skills) وإعدادات مشتركة وسير عمل CI وتركيبات Dev Container. والدرس أن إعدادات الوكيل صارت جزءاً من رأس المال المشترك في الاستودع، ويصعب التأكد من مصدرها ومن محتواها.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://offleash-sec.github.io/offleash/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> المكوّن Superpowers قد يجعل وكلاء البرمجة أسوأ</h2>
+    <p>اختبر الدكتور راندال أوزن المكوّن Superpowers على ٤٢ مشكلة برمجية حقيقية، فوجد أن الوكيل حلّ أقلّ منها، واستغرق وقتاً أطول، وكلّف أكثر. والنتيجة أن إضافة المهارات والحيل إلى الوكيل ليست تحسيناً تلقائياً، بل قد تُرهق سياقه وتزيد الكلفة دون تحسين الجودة.</p>
+    <div class="row"><span class="date">السبت ١٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧠</span> Hindsight: ذاكرة مشتركة لثلاثة وكلاء</h2>
+    <p>وصف صفحة إعداد إصدار Hindsight ١٫٣٫٢ كذاكرة مشتركة لـ Claude Code وCodex وHermes، تُدار على خادم خاص مثل Proxmox أو جهاز Intel Mac، مع أزمنة للاستدلال وإعداد لكل وكيل. والفكرة أن السياق يبقى بين الجلسات بدل أن يبدأ من الصفر في كل أداة منفصلة.</p>
+    <div class="row"><span class="date">الأربعاء ١٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://kextcache.com/hindsight-ai-memory-setup-guide/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">💰</span> كلفة Claude Code: ما تنفقه الفرق فعلاً وكيف تضبطه</h2>
+    <p>يشرح المقال ما تنفقه الفرق على Claude Code في ٢٠٢٦، مع متوسط تكلفة لكل مطوّر نشرته Anthropic نفسها، وكيف تحدّ كل خطة من الاستخدام، وطرق التتبع والحد من الصرف. والفائدة عملية: تحويل الكلفة من رقم مفاجئ إلى مقياس يمكن مراقبته وتعديله.</p>
+    <div class="row"><span class="date">الأربعاء ١٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://unmeshed.io/blog/claude-code-cost" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">✍️</span> Tandem: محرر ماركداون يعمل مع Claude Code على الملفات نفسها</h2>
+    <p>Tandem محرر ماركداون للملفات الموجودة على القرص، تتيح لـ Claude Code أو Claude Desktop العمل على نفس الملفات مكانها مباشرة. والفكرة إبقاء المحرر والوكيل في نافذة عمل واحدة بدل نسخ النص ذهاباً وإياباً بين تطبيقين.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/bloknayrb/tandem" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">📣</span> Koi: بديل مفتوح المصدر لـ Profound وPeec AI</h2>
+    <p>Koi مشروع مفتوح المصدر يقع في موقع Profound وPeec AI في أدوات قياس ظهور العلامات التجارية في محركات البحث الذكية، ويمكن استضافته بنفسك. والفكرة إرجاع التحليلات إلى من يملك البيانات، مع إمكانية الاعتماد عليه دون اشتراك.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/koihq/koi" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🆓</span> Kado: واجهة LLM مجانية مدعومة بالإعلانات</h2>
+    <p>Kado خدمة تقدّم واجهة API لنماذج لغوية مجانية مدعومة بالإعلانات، مصمّمة لتطويرات التطبيقات الاستهلاكية. والخطوة تجعل بناء نموذج أولي ممكناً دون دفع فواتير رموز، مقابل قيود الإعلانات والاستخدام.</p>
+    <div class="row"><span class="date">السبت ١٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://kado.so" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> المطالبات الطويلة تتخطى حراسة محادثات النماذج</h2>
+    <p>بحث أمني يشير إلى أن المطالبات الطويلة تتخطى معظم حراسة محادثات نماذج اللغة. والنتيجة أن الحماية القائمة على طول الطلب أو فحص النص البسيط لا تكفي، ويبقى التحقق من النية والصلاحيات عند التنفيذ هو ما يحمي الأنظمة.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://salt.security/blog/the-rise-and-fall-of-guardrails" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧪</span> Manifest: شركة تعتمد التقييم قبل النشر</h2>
+    <p>Manifest شركة متخصصة في التطوير المبني على التقييمات (eval-driven development)، أي بناء النظام مع اختبارات تقيس سلوكه قبل نشره. والاتجاه يعالج فجوة شائعة: الوكيل يكتب كوداً يعمل محلياً لكن لا يُقاس أداؤه على مهام حقيقية.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.manifest.build" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <footer>نشرة الذكاء الآلة — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+
+<script>
+(function() {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  var theme = 'light';
+  function apply(t) {
+    theme = t;
+    root.setAttribute('data-theme', t);
+    btn.textContent = t === 'dark' ? '☀️ الوضع الفاتح' : '🌙 الوضع الداكن';
+  }
+  apply('light');
+  btn.addEventListener('click', function() {
+    apply(theme === 'dark' ? 'light' : 'dark');
+  });
+  function updateOffline() { document.body.classList.toggle('is-offline', !navigator.onLine); }
+  window.addEventListener('online', updateOffline);
+  window.addEventListener('offline', updateOffline);
+  updateOffline();
+  if ('serviceWorker' in navigator) {
+    var swCode = "self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)||new Response('<html dir=\\\\\\"rtl\\\\\\"><body style=\\\\\\"font-family:sans-serif;padding:2rem;text-align:center\\\\\\"><h2>لا يوجد اتصال</h2><p>تحقق من الإنترنت ثم أعد المحاولة.</p></body></html>',{headers:{'Content-Type':'text/html; charset=utf-8'}})));}else{e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));}});";
+    try {
+      var blob = new Blob([swCode], {type: 'text/javascript'});
+      var url = URL.createObjectURL(blob);
+      navigator.serviceWorker.register(url).catch(function(){});
+    } catch(e){}
+  }
+})();
+</script>
+</body>
+</html>
