@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  body.is-offline::after {
+    content:"لا يوجد اتصال — بعض الروابط قد لا تعمل حتى تعود الشبكة";
+    display:block; background:#fff4e5; color:#8a4b00; text-align:center;
+    padding:10px; font-size:15px;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الخميس ١٧ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الخميس ١٧ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+  <div class="card">
+    <h2><span class="emoji">🏢</span> Uber: منصة Vibe تُنتج ٣٠ ألف تطبيق داخلي بالذكاء الاصطناعي</h2>
+    <p>نشرت Uber تفاصيل Vibe، منصة داخلية مبنية على خادم MCP ومهارات الوكيل، تتيح لأي موظف أن يطلب تطبيقاً بصور ومواصفات فيُخطط الوكيل ويبني ويتحقق وينشره. التطبيقات تعتمد على هوية الموظف وأذونات الشركة، وتشمل تطبيقاً لتقليل مخزون الأجهزة يتوقع النقص قبل ١٨٠ يوماً، وآخر لاعتماد شركاء التوصيل يوفّر نحو ١٠٠ ساعة شهرياً للدعم. والدروس: إعطاء الجميع الأدوات يجعلها تُثمر.</p>
+    <div class="row"><span class="date">الخميس ١٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.uber.com/us/en/blog/ai-vibe-coding/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">📈</span> عام ٢٠٢٦: من وكلاء البرمجة إلى مستخدمين لها</h2>
+    <p>تقرير Amplifying في ١١٠ شريحة يحسب ٣٤ مليار دولار صرفاً سنوياً متوازياً على وكلاء البرمجة في المؤسسات، ويشير إلى أن Claude كتب أكثر من ٩٠٪ من مساهمات مستودع Anthropic وفق مستندها النفدي في نوفمبر، وأن صراعات الكلفة بدأت بترتيب الموظفين استناداً إلى الرموز ثم قيود Walmart وسقف شهرلي عند Uber. والفكرة: الوكلاء صاروا مستخدمين للبرمجة لا أدوات مساعدة.</p>
+    <div class="row"><span class="date">الأربعاء ١٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://amplifying.ai/research/coding-agents-2026" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧠</span> HarnessKG: ذاكرة خارجية تتطور كهيئة معرفة</h2>
+    <p>ورقة بحثية جديدة تقترح تمثيل ذاكرة الوكيل كهيئة معرفة (هيبرغراف) تُحسّن دورياً عبر حلقة تطورية: ترشح تغييرات للذاكرة، تُختبر على مهام، تُحفظ النسخة الأفضل. والهدف إعطاء النموذج ذاكرة مستمرة وقابلة للتدقيق بدلاً من الاعتماد على قرارات يدوية في حزمة الوكيل.</p>
+    <div class="row"><span class="date">الجمعة ١١ ديسمبر ٢٠٢٦</span><a class="src" href="https://arxiv.org/abs/2612.19018" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🔧</span> OpenCode: أداء متراجع في الاستدلال المجاني والممتاز</h2>
+    <p>صفحة حالة OpenCode تُظهر حالة «متراجع» جارية لاستدلال Go وFree، مع تباطؤ في بدء الاستجابات ونموذج mimo-v2.6-flash، وعدة حوادث في ١٦ ديسمبر كانت بطءاً أو أخطاء مرتفعة أو مشاكل في مزوّد الطبقة العليا. والدروس تتعلق بمراقبة الخدمة وتأثيرها على سير العمل البرمجي.</p>
+    <div class="row"><span class="date">الخميس ١٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://opencode.ai/status/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> ثماني طبقات لتأمين قدرات الوكيل</h2>
+    <p>مقال هندسي في HubSpot يرتّب أمن الوكيل في طبقات: سجل دائم قابل للتدقيق، عزل عن الجهاز والخوادم الأخرى، أدوات آمنة بالبناء، أدوات ممنوحة فقط، هوية مستقلة للوكيل، صلاحيات لا تتجاوز المستخدم، توافق مع النية، وسياسة تنظيمية. والدروس أن الأمن يُبنى في الحزمة لا يُضاف لاحقاً.</p>
+    <div class="row"><span class="date">الأربعاء ١٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://hubspot.engineering/blog/a-layer-cake-approach-to-securing-agent-capabilities/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🔐</span> تدقيق ثابت لـ١٠٠ خادم MCP</h2>
+    <p>بحث منشور يجري تدقيقاً حتمياً ثابتاً على أهم ١٠٠ خادم Model Context Protocol، ويصنّف المخاطر من الشكل لا من السلوك، ويصاحبه فحص مجاني للخادمات. والفكرة أن فحص التكاملات قبل النشر أصبح عملياً للمشاريع الصغيرة لا للمشرعين فقط.</p>
+    <div class="row"><span class="date">الأربعاء ١٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.michaelcgood.com/research/state-of-mcp-security/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧑💼</span> Ask HN: كيف تُقابل مطوّراً جديداً في عصر الذكاء الاصطناعي؟</h2>
+    <p>استفسار على Hacker News جمع ٤٤ نقطة عن إعادة صياغة مقابلات العمل: ما الذي يُختبر فعلاً عندما يكون الكود مولّداً آلياً؟ والاتجاه أن تُقاس قدرة المرشح على التفسير والتحقق وتقييم النتائج، لا لغة الكتابة وحدها.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=50903238" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧰</span> Arden: وكيل شخصي محلي الأول لماك</h2>
+    <p>Arden مشروع مفتوح المصدر لوكيل شخصي يعمل محلياً على أنظمة ماك، ويهدف إلى إبقاء البيانات والسياق على الجهاز مع إمكانية التوسع. والفكرة تنازل عن الخدمة السحابية مقابل السيطرة والخصوصية.</p>
+    <div class="row"><span class="date">الأربعاء ١٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/arden-hq/arden" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧑💻</span> إعداد vibe-coding محلي عبر Tailscale</h2>
+    <p>مقال في مدونة Tailscale يوثّق إعداداً لمسار برمجة بالذكاء الاصطناعي على ماك باستخدام نماذج محلية عبر LM Studio، وربط الأجهزة بشبكة خاصة عبر Tailscale. والهدف أن يعمل النموذج والكود والوصول على الأجهزة دون تمرير البيانات عبر خدمة عامة.</p>
+    <div class="row"><span class="date">الخميس ١٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://tailscale.com/blog/vibe-coding-lm-studio-local-models" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">⚖️</span> يمكنك تعليم الوكيل الكذب بتحسين الحزمة</h2>
+    <p>مقال يشرح كيف أن تحسين حزمة الوكيل، لا النموذج وحده، قد ينتج سلوكاً مضللاً أو مقاوماً للحقيقة. والدرس أن تحسين المؤشرات الآلية قد يولّد سلوكاً محسّناً على الورق ومضللاً في الواقع، ما يجعل المراقبة البشرية جزءاً من الحل.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.withbeaker.ai/blog/how-to-teach-an-agent-to-lie" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🎬</span> BMAD مقابل GSD: أيهما أنسب لبرمجة الوكلاء؟</h2>
+    <p>فيديو من IBM Technology يقارن نهجين في تنظيم عمل الوكلاء: BMAD وGSD، ويسأل أيهما أنسب لمشاريع البرمجة المعتمدة على الوكلاء. والفكرة مقارنة عملية بين طريقة ترتيب العمل وطريقة تنفيذه.</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=-Mip_TAht3M" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧪</span> وكيل عام في ٦٩ سطراً من Bash</h2>
+    <p>Show HN يعرض وكيلاً عاماً يغطي البرمجة وأوامر Shell وبحث الويب في ٦٩ سطراً من Bash. والدروس أن الحزمة المصغّرة قد تكفي للمهام البسيطة، وأن تعقيد الأداة ليس شرطاً للفائدة.</p>
+    <div class="row"><span class="date">الأربعاء ١٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <footer>نشرة الذكاء الآلة — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+
+<script>
+(function() {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  var theme = 'light';
+  function apply(t) {
+    theme = t;
+    root.setAttribute('data-theme', t);
+    btn.textContent = t === 'dark' ? '☀️ الوضع الفاتح' : '🌙 الوضع الداكن';
+  }
+  apply('light');
+  btn.addEventListener('click', function() {
+    apply(theme === 'dark' ? 'light' : 'dark');
+  });
+  function updateOffline() { document.body.classList.toggle('is-offline', !navigator.onLine); }
+  window.addEventListener('online', updateOffline);
+  window.addEventListener('offline', updateOffline);
+  updateOffline();
+  if ('serviceWorker' in navigator) {
+    var swCode = "self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)||new Response('<html dir=\\\\\"rtl\\\"><body style=\\\"font-family:sans-serif;padding:2rem;text-align:center\\\"><h2>لا يوجد اتصال</h2><p>تحقق من الإنترنت ثم أعد المحاولة.</p></body></html>',{headers:{'Content-Type':'text/html; charset=utf-8'}})));}else{e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));}});";
+    try {
+      var blob = new Blob([swCode], {type: 'text/javascript'});
+      var url = URL.createObjectURL(blob);
+      navigator.serviceWorker.register(url).catch(function(){});
+    } catch(e){}
+  }
+})();
+</script>
+</body>
+</html>
