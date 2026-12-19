@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  body.is-offline::after {
+    content:"لا يوجد اتصال — بعض الروابط قد لا تعمل حتى تعود الشبكة";
+    display:block; background:#fff4e5; color:#8a4b00; text-align:center;
+    padding:10px; font-size:15px;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الجمعة ١٨ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الجمعة ١٨ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+
+  <div class="card">
+    <h2>🟣 Mistral 5 Nano و Flash: نماذج مفتوحة بفعالية عالية وحجم وتكلفة أقل</h2>
+    <p>أعلنت Mistral عن Mistral 5 Nano و Flash، نموذجين مفتوحين من سلسلة Mistral 5 طوّرتها مع NVIDIA، بهدف أداء على مستوى أمامي بحجم وتكلفة أقل بكثير، مع قوة في الدفاع السيبراني ورفض قوي للمهام الضارة. والدروس أن الكفاءة صارت معياراً منافساً لقيادة النماذج، لا مجرد خيار للميزانية.</p>
+    <div class="row"><span class="date">الخميس ١٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>⚡ Goodbye Electron: OpenCode ينتقل إلى Rust على Rune</h2>
+    <p>إصدار OpenCode 2.6.0 يُخرج تطبيقه المكتبي من Electron ويعيد بناء سطح المكتب والويب على Rust داخل Rune، مع إمكانية التشغيل في المتصفح نفسه. الوعود تشمل سرعة تصل إلى ١٠٠ ضعف، واستهلاك ٤٠ ميغابايت في المعالج و٩٠ في المعالج الرسومي، وحجم مثبّت أصغر بنسبة ٤٠٪، وترحيل تلقائي من 2.5.1. والدروس أن إعادة كتابة الطبقة الأساسية قد تمنح ميزة تجربة أكبر من إضافة ميزات.</p>
+    <div class="row"><span class="date">الخميس ١٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://opencode.ai/changelog/v2.6.0" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧠 Claude Conjectures: مئات الفرضيات البيولوجية على عمود الأبحاث</h2>
+    <p>عمل فريق البيولوجيا الجزيئية في Anthropic مع فرق وكلاء Claude لشهرين على بيانات جينومية عامة، فأنتج عشرات الآلاف من الاكتشافات المرشحة، ثم رُفضت إلى مئات مُنتقاة في كتالوج مفتوح يوضّح الأدلة لكل فرضية، مع برنامج منح يصل إلى ١٠٠ مليون دولار لمتابعتها. ومن بينها فرضيات حول أكواد جينية تُقرأ بثمانية حروف بدلاً من ثلاثة. والدروس أن النموذج يولّد مرشحين، والإنسان يقرر ما يستحق الاختبار.</p>
+    <div class="row"><span class="date">الخميس ١٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🚗 openpilot 1.0: عقد من التعلم بالترابط من القيادة البشرية</h2>
+    <p>بعد عقد من إطلاق openpilot 0.1، أطلقت comma.ai الإصدار 1.0 الذي يجمع القيادة والفرملة وتوجيه المركبة في نموذج واحد يتعلم بالترابط من ١٠ ملايين دقيقة قيادة بشرية. يدعم ٣٣٥ سيارة من ٢٦ علامة، وبلغ ٦٤ ألف نجمة على GitHub و٤٢٠ مليون ميل مسفو، وأضف كشف النوم دائماً حتى عند عدم نشاط النظام. والدروس أن التعلم من الملاحظة البشرية يتجنب قواعد صريحة غير مكتملة.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://blog.comma.ai/openpilot1.0/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>📈 DeepSeek V4.1 Flash 1214: المركز الرابع في اختبار Go الحقيقي</h2>
+    <p>اختبرت Requesty النموذج على ١٢٩ مهمة حقيقية لتطوير Go، فحل ١١٣ منها (٨٧.٦٪)، فُرد بامتياز للمركز الرابع من ٣٦ نموذجاً مع Claude Sonnet 5.5 وGPT-6 Astra، بتكلفة إجمالية ١٤٫٨٦ دولار أو ٠٫١٣ دولار لكل مهمة مُحلّة. واكتسب ١٥ نقطة عن 1017 بتكلفة مماثلة، بينما يدفع الثلاثة الأعلى ٧٫٧ إلى ٣٠ ضعفاً لكل مهمة. والدروس أن القدرة والسعر يجب أن يُقاسا معاً على مهام حقيقية.</p>
+    <div class="row"><span class="date">الأربعاء ١٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>☁️ Google تعسّر مشروع GCP كاملاً بتهمة انتهاك شروط Gemini</h2>
+    <p>مؤسسان في ريجا يعلنان أن Google أوقف مشروع Google Cloud كاملاً بتهمة استخدام Gemini بما يُشك في انتهاك المادة ١٧ من شروط الاستخدام الخاصة بالخدمات الذكية الاصطناعية، دون تحديد الاستخدام، وأوقف المشروع مع كل ما فيه. وأُعاد بعد ساعتين من مشاركة الخبر على Hacker News بعد رد من Google. والدروس أن غموض الشروط قد يوقف مشروعاً كاملاً قبل أن يُشرح الاتهام.</p>
+    <div class="row"><span class="date">الخميس ١٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://canarics.com/blog/google-suspended-our-gcp-project" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧲 Voyage AI ilogs: ضغط بلا خسارة أسرع ٢٦ ضعفاً</h2>
+    <p>بنى فريق Voyage AI ilogs، الذي يُوحّد نموذجاً صغيراً ومحرّك ضغط في عملية واحدة عبر تقنيات مثل تدريع النموذج والفك التوقّعي. النتيجة تسريع ٢٦ ضعفاً وضغط أفضل بنسبة ١٫٤ مقارنةً بأقوى خط أساس (paq8px-8) على سجلات الوكلاء وويكيبيديا، مع التحقق من عدم فقدان البيانات على لينكس وماك. والدروس أن الضغط يستفيد من النماذج حين يُصمَّم مع المحرّك لا بمعزل عنه.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🛡️ Allstate: هجمات شبه مستمرة عبر أدوات الذكاء الاصطناعي</h2>
+    <p>حصة على Hacker News بـ ٥٥٠ نقطة تتعلق بشركة Allstate، ويُتهّم فيها بأنها تعرّضت لهجمات شبه مستمرة عبر أدوات الذكاء الاصطناعي، وظهرت صفحتها الرسمية بحالة «تحديث الموقع جارٍ» مع تعذّر الوصول إلى بعض الخدمات. والدروس أن الهجوم الآلي لا يحتاج إلى اختراق حساس ليُزعج خدمات مالية كبيرة.</p>
+    <div class="row"><span class="date">الأربعاء ١٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.allstate.com/serviceupdate" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>💬 Ask HN: «أنا منهار» و«قلق الذكاء الاصطناعي» — حصانة المطورين</h2>
+    <p>جمع سؤال «أنا منهار» على Hacker News ١١٧١ نقطة و٦٦١ تعليقاً، وصف مطوّراً متلهفاً من إمكانات الوكلاء لكنه لم يشبه هذا الشعور بالنهيار بالأمس، مع شعور بأن الإنتاج صار أسهل لكن الوصول إلى الجمهور أصعب. وثّق سؤال «كيف تتعامل مع قلق الذكاء الاصطناعي» ٦٨٣ نقطة و٧٧٠ تعليقاً بين أمل تحفيز الأضرار الاقتصادية وخوف من زوال الوظائف. والردود تجمعت حول أن الإرهاق علاقة بين المدفوع والمكتسب، وعلى فصل العمل عن الهوية.</p>
+    <div class="row"><span class="date">الثلاثاء ٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=50808749" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>📊 Lies, Damned Lies, and AI Benchmarks: اقرأ المسارات لا الدرجات</h2>
+    <p>يحلّ Hamel Husain وAntaripa Saha أخطاء شائعة في اختبارات الذكاء الاصطناعي: برومبت يخالف ما يقيسه الاختبار، ومُقيّم يرفض إجابة صحيحة بسبب كلمة مفتاحية أو يلغي عمل الوكيل، أو يُصدر حكماً بالرمز التنفذي لمهمة مستحيلة، أو يُخترق الوكيل بمفتاح الإجابة، أو تختلف درجات ملفات متطابقة، أو يُبقى خطأ معروفاً لإنقاذ اختبارات مخفية، أو يُخلط بين انتهاء المهلة والخروج المتعمّد، أو يُخفي تفاوتاً كاملاً بتكرار ثلاث محاولات. والخبرة أن فحص المسارات ضروري قبل الاعتماد على درجة.</p>
+    <div class="row"><span class="date">الخميس ١٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://hamel.dev/blog/posts/benchmarks/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🐹 Go Contributions in the LLM Era: العطاء أرخص والقيمة في «لماذا»</h2>
+    <p>يرى فريق Go أن الأنظمة القادرة على توليد كود أصبحت أقوى منذ أوائل 2026، فضاعف عدد قوائم التغييرات (CLs) في المشروع خلال ثلاثة أشهر مقابل السنة نفسها، وتضاعف المساهمات «العادية» بينما انخفض معدل قبولها إلى ٣٠٪. والفكرة أن حاجز الدخول انهار، فقيمة المساهمة انتقلت من «ماذا» إلى «لماذا»، والاجتهاد البشري أهم من أي وقت. والدروس أن المشروع المفتوح يحتاج فلاتر للجودة لا للكم.</p>
+    <div class="row"><span class="date">الاثنين ١٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://go.dev/blog/llm-era" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <footer>نشرة يومية مستقلة — المحتوى من مصادر مفتوحة خلال آخر ١٠ أيام.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+<script>
+  function tgl() {
+    var b = document.documentElement;
+    var d = b.getAttribute("data-theme") === "dark";
+    b.setAttribute("data-theme", d ? "light" : "dark");
+    document.getElementById("themeBtn").textContent = d ? "☀️ الوضع الفاتح" : "🌙 الوضع الداكن";
+  }
+  document.getElementById("themeBtn").addEventListener("click", tgl);
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      try { navigator.serviceWorker.register("sw-1812.js").catch(function () {}); } catch (e) {}
+    });
+  }
+  function showBanner(t) {
+    var b = document.body;
+    if (t) b.classList.add("is-offline"); else b.classList.remove("is-offline");
+  }
+  window.addEventListener("offline", function () { showBanner(true); });
+  window.addEventListener("online", function () { showBanner(false); });
+  window.addEventListener("error", function (e) {
+    if (!navigator.onLine) showBanner(true);
+  });
+</script>
+</body>
+</html>
