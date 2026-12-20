@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  body.is-offline::after {
+    content:"لا يوجد اتصال — بعض الروابط قد لا تعمل حتى تعود الشبكة";
+    display:block; background:#fff4e5; color:#8a4b00; text-align:center;
+    padding:10px; font-size:15px;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:6px }
+  .brand { font-family:"Cairo",sans-serif; font-weight:900; font-size:26px; letter-spacing:-.2px }
+  #themeBtn {
+    font-family:inherit; font-size:15px; color:var(--text); background:var(--chip);
+    border:1px solid var(--line); border-radius:999px; padding:8px 14px; cursor:pointer;
+  }
+  .meta { color:var(--muted); font-size:16px; margin:0 0 22px; padding-bottom:18px; border-bottom:1px solid var(--line) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:22px 22px 18px; margin:0 0 18px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-size:24px; line-height:1.5; margin:0 0 12px;
+    font-weight:800;
+  }
+  .card p { margin:0 0 14px; font-size:20px; line-height:1.9 }
+  .row { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap }
+  .date { color:var(--muted); font-size:15px }
+  .src { color:var(--accent); text-decoration:none; font-size:15px; font-weight:700 }
+  .src:hover { text-decoration:underline }
+  footer { color:var(--muted); font-size:15px; text-align:center; margin-top:28px; line-height:1.9 }
+  @media (max-width:520px) {
+    body { font-size:18px }
+    .card h2 { font-size:21px }
+    .card p { font-size:18px }
+    .wrap { padding:20px 14px 60px }
+  }
+</style>
+</head>
+<body data-theme="light">
+<div class="wrap">
+  <header class="top">
+    <div class="brand">نشرة الذكاء الآلية</div>
+    <button id="themeBtn" type="button">🌙 الوضع الداكن</button>
+  </header>
+  <div class="meta">السبت ١٩ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</div>
+
+  <div class="card">
+    <h2>🧑💻 Whiteboard: مراجعة طلب سحب من عشرة آلاف سطر كـ RFC تفاعلي</h2>
+    <p>منصة Whiteboard تحوّل طلبات السحب إلى وثائق تصميم بصرية تفاعلية: يمكنك النقر على مخطط أو رسم لتنزيله إلى الفرق الكودي، وقراءة مسار الوكيل والأدلة المرتبطة بكل قرار، ثم التعليق والموافقة سطراً بسطر. يعتمد على فرق دلالي مكتوبة بلغة Rust لتجميد الأجزاء غير المتغيّرة وعرض ما يهم فقط، ويتكامل مع GitHub App وCLI وMCP. والدروس أن المراجعة الجديرة ليست قراءة خطوة بخطوة بل التحقق من القرار وحلفه.</p>
+    <div class="row"><span class="date">الخميس ١٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://whiteboard.build/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🤝 Paperplan: موافقة الفريق على خطة الوكيل قبل أن يكتب أي كود</h2>
+    <p>paperplan يجمع خطط وكلاء Claude Code وCursor وCodex في Slack أو البريد الإلكتروني أو الويب، فينتظر رد الفريق، ثم يبني ما تم الموافقة عليه تحديداً. تظهر الخطة مع الخطوات والملفات والتغييرات، ويمكن طلب تعديلها أو رفضها، والوكيل لا ينتقل إلى التنفيذ قبل الموافقة. التسعير مجاني لشخص واحد، و12 دولار للشخص شهرياً للفرق مع تجربة ١٤ يوماً دون بطاقة. والدروس أن الموافقة على الخطة قبل التنفيذ تقلّل الأضرار المترتبة على قرار خاطئ.</p>
+    <div class="row"><span class="date">الخميس ١٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://paperplan.ai" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🛡️ LiteLLM: ترويسة واحدة باختلاف الحروف قد تفتح أسطول وكلاء الذكاء الاصطناعي</h2>
+    <p>بحث أمني يوضح أن استغلالاً واحداً عبر ترويسة مكتوبة باختلاف حالة الحروف يمكن أن يمنح مهاجماً وصولاً إلى مفاتيح API وبيانات البيئة داخل LiteLLM، ومنها السيطرة على كل وكلاء المؤسسة التي تعتمد على هذه البوابة. لا يحتاج الهجوم إلى ثغرة معقدة في كل خدمة، بل إلى خدمة وسيطة تجمع مفاتيح النماذج. والدروس أن تجميع المفاتيح في نقطة واحدة يجعل اختراقها اختراقاً لكل المشاريع المرفقة بها.</p>
+    <div class="row"><span class="date">الخميس ١٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.vero.security/blog/litellm-api-key-to-rce-on-every-coding-agent" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🔐 خوادم MCP: ست حالات يجلد فيها الخادم عنواناً يحدده غيره</h2>
+    <p>يوثّق بحث Cognivators ست حالات لثغرة تحقّق الطلب الجانب إلى السيرفر (SSRF) في خوادم MCP، منها خادم بيانات gov.fr في فرنسا الذي كان يجلب عنواناً من حقل سجل مفتوح يضيفه أي مُسجّل، فيوجّهه إلى عنوان بيانات الحالة السحابية 169.254.169.254 لقراءة بيانات داخلية. الثغرة CVE-2026-142159 وُصلت إلى الإصدار 1.0.0. والدروس أن العنوان لا يأتي دائماً من النموذج، والتحقق من النص وحدها لا يكفي أمام التحويلات والاستعلامات المتعددة.</p>
+    <div class="row"><span class="date">الخميس ١٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.cognivators.com/research/mcp-server-ssrf" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>⚡ CDX Fold: ضغط كاش الذاكرة يخفض ذروة الـ Metal بنسبة ٤٤٪ على أجهزة Apple</h2>
+    <p>CDX Fold v2.10.0 أداة مجانية تضغط كاش KV والجداول الكبيرة ٣٫٥ إلى ٣٫٩ أضعاف، وتخفض ذروة ذاكرة Metal بنسبة ٤٤٫١٪ على معالجات Apple Silicon (M1 إلى M5) وأجهزة Mac وGPU المحلية، مع بروكسي مرفق لـ Ollama وLM Studio. الهدف إزالة عنق زجاجة التبديل على macOS عند تشغيل نماذج محلية ثقيلة. والدروس أن ضغط الذاكرة قد يعطي سرعة أكبر من ترقية المعالج.</p>
+    <div class="row"><span class="date">الجمعة ١٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://cdxengine.com/fold_en" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🖥️ GCPU: نظام تشغيل يعمل داخل كارت NVIDIA ويشغّل Bash وPython في الـ VRAM</h2>
+    <p>فريق مفتوح المصدر بنى GCPU نظام تشغيل يعمل داخل كارت NVIDIA ويشغّل Bash وGit وPython في ذاكرة الكارت مباشرة، بدل الجولات المتكررة بين المعالج والكارت، ويدّعي أن صناديق العزل أسرع ١٣٠ مرة من التشغيل على المعالج. الفكرة أن جزءاً كبيراً من زمن وكلاء البرمجة هو انتقال البيانات لا الحساب. والدروس أن على كارت واحد قد تكون البنية والبيانات أهم من حجم النموذج.</p>
+    <div class="row"><span class="date">الخميس ١٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>📱 Sidekick Pro: مساعد AGI يردّ على الهاتف ويرتّب البريد</h2>
+    <p>يُقدّم Show HN Sidekick Pro، مساعد AGI يستجيب لهاتفك ويرتّب بريدك، بغرض أن يتولى الرسائل وتصنيفها دون أن يُستدعى المستخدم في كل مرة. الهدف أن يكون المساعد قادراً على العمل عبر قنوات التواصل لا فقط داخل نافذة محادثة. والدروس أن انتقال المساعد من الشاشة إلى الهاتف والبريد يجعل مسألة الصلاحيات واضحة: ما يُرسل، وما يُحذف، وما يحتاج موافقة.</p>
+    <div class="row"><span class="date">الخميس ١٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://sidekickpro.com/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>⌨️ Sudoer: محرر Vim يعتمد على أوكلاء واجهة سطر الأوامر</h2>
+    <p>Sudoer محرر مبني على Vim حول أوكلاء واجهة سطر الأوامر، بمنطق Actors لتدفق المهام بين الوكيل والمحرر. الهدف أن يبقى المطور في حلقة التحكم بينما يعمل الوكيل على الملفات والأوامر داخل نفس السياق. والدروس أن دمج الوكيل مع محرر مألوف قد يكون أسهل من بناء واجهة جديدة من الصفر.</p>
+    <div class="row"><span class="date">الخميس ١٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://coderats.llc/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🔄 Muxlio: تنسيق متين يخلط أوامر الوكلاء مع shell</h2>
+    <p>Muxlio منصة تنسيق متين تخلط أوامر وكلاء البرمجة مع أوامر shell في تدفقات قابلة للتعويض، بحيث لا تضيع العمل عند الفشل أو إعادة التشغيل. الهدف أن يصبح تشغيل الوكلاء عملياً مثل سكربت موثوق لا تجربة عشوائية. والدروس أن التعويض والخطأ الواضح هما ما يفرقان بين نموذج تجريبي وأداة تُستخدم يومياً.</p>
+    <div class="row"><span class="date">الخميس ١٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/Muxlio/muxlio" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <footer>نشرة يومية مستقلة — المحتوى من مصادر مفتوحة خلال آخر ١٠ أيام.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+<script>
+  function tgl() {
+    var b = document.documentElement;
+    var d = b.getAttribute("data-theme") === "dark";
+    b.setAttribute("data-theme", d ? "light" : "dark");
+    document.getElementById("themeBtn").textContent = d ? "☀️ الوضع الفاتح" : "🌙 الوضع الداكن";
+  }
+  document.getElementById("themeBtn").addEventListener("click", tgl);
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      try { navigator.serviceWorker.register("sw.js").catch(function () {}); } catch (e) {}
+    });
+  }
+  function showBanner(t) {
+    var b = document.body;
+    if (t) b.classList.add("is-offline"); else b.classList.remove("is-offline");
+  }
+  window.addEventListener("offline", function () { showBanner(true); });
+  window.addEventListener("online", function () { showBanner(false); });
+  window.addEventListener("error", function (e) {
+    if (!navigator.onLine) showBanner(true);
+  });
+</script>
+</body>
+</html>
