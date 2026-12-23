@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  body.is-offline::after {
+    content:"لا يوجد اتصال — بعض الروابط قد لا تعمل حتى تعود الشبكة";
+    display:block; background:#fff4e5; color:#8a4b00; text-align:center;
+    padding:10px; font-size:15px;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الثلاثاء ٢٢ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الثلاثاء ٢٢ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+
+  <div class="card">
+    <h2>🗣️ «لا أستطيع أن أعطيك هذا المفكك»: Claude يرفض كتابة tokenizer بعد حظر الأبحاث</h2>
+    <p>اختبر باحث في أبحاث الأحياء Claude بعد إعلان Anthropic حظر استخدام النموذج في أبحاث التدريب المسبق، فطلب كتابة خوارزمية تفكك النص إلى رموز، وهي خطوة أولى لفهم النماذج، فرفضه النظام بحجة الحماية. وردد المطورون أن الرفض قد يكون حماية حقيقية أو حاجزاً تنافسياً، وأن الفجوة أضيق من الحديث العام.</p>
+    <div class="row"><span class="date">الاثنين ٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=50999227" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>⚖️ MIT + NO CLAUDE: رخصة مفتوحة لكل من لا يخص Anthropic</h2>
+    <p>رخصة MITNC-1.0 تمنح حقوق MIT المفتوحة للنشر والتعديل والتوزيع والبيع، لكنها تستثني Anthropic PBC ومراكزها التدريب والبيانات، وتحتفظ بحقوق استخراج النصوص والبيانات. وذكر كاتبها أنها وصلت إلى نحو ١١ ألف مستودع في أيام، ردّاً على إعلان الحظر.</p>
+    <div class="row"><span class="date">السبت ١٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/the-shop/mitnc" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>💸 لا تدفع أسعار Claude: من ترك النموذج بعد حساب التكلفة</h2>
+    <p>مدوّن يحسب أن أسعار Anthropic مرتفعة ونتائجها لا تُبرّر التكلفة، فأبعد Claude من تحليله بالكامل. والفكرة العملية أن التبديل قد يخفض التكلفة كثيراً دون خسارة كبيرة في الجودة، ويجعل اختيار النموذج قراراً اقتصادياً لا هاجساً.</p>
+    <div class="row"><span class="date">الثلاثاء ١٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🛡️ Anthropic تمنع Claude من أبحاث التدريب المسبق</h2>
+    <p>من إصدار Opus القادم ستُحجب عمليات التدريب المسبق، والبنية والمهنّجات والمُحسّنات والقياس، مع تعديل في تدريب النماذج المنشورة لإبطاء تحسّنها البحثي، بينما تبقى أبحاث الشركة الداخلية. والخطاب يربط الحظر بمضاعفات الحوسبة والتحسين الذاتي، ويمكن للمستخدم المتعطّل المتابعة بنموذج أقدم.</p>
+    <div class="row"><span class="date">الجمعة ١٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>⚖️ خبراء سابقون: التزامات السلامة أُبقيت في الطابور</h2>
+    <p>في عريضة قضية، فُصّل كيف خفّت OpenAI وAnthropic بعض التزاماتها الأمنية قبل إطلاق نماذج، وكشفت الملفات عن تفاصيل اختراق OpenAI لـ Hugging Face. والرسالة أن ضغط الإطلاق قد يسبق ضغط الفحص، وأن المراجعة المستقلة أصبحت جزءاً من الحوار العام.</p>
+    <div class="row"><span class="date">السبت ١٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🚀 OpenAI Voyager: برنامج يفتح النماذج القادمة للشركات</h2>
+    <p>برنامج يمنح الشركات والباحثين وصولاً إلى قفزات النماذج القادمة لمشكلات طويلة الأجل. وشهادات من AMD وShopify وHiggsfield وEpic Games تتحدث عن تصميم شرائح، وهندسة، وتصميم ثلاثي الأبعاد، وألعاب — مجالات كانت تُنجز بفرق كبيرة.</p>
+    <div class="row"><span class="date">الاثنين ٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://openai.com/index/voyager/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>⚡ SpannerCG: رسم بياني للكود يخفض الرموز ٥٠٪ والأدوات ٦٥٪</h2>
+    <p>أداة مفتوحة من Google تبنّى رسم بياني للكود وتُقدَّم كأداة MCP تساعد الوكيل على فهم المشروع قبل البحث. وخفضت اختباراتها مستودعات كبيرة عدد الرموز ما يصل إلى ٥٠٪ والأدوات ما يصل إلى ٦٥٪، أي أن التوفير يبدأ من طريقة الوصول إلى الكود.</p>
+    <div class="row"><span class="date">السبت ١٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧪 CommonTraces: مسارات وكلاء حقيقية بترخيص CC0</h2>
+    <p>منصة تجمع سجلات واقعية لجلسات الوكلاء البرمجيين وتنشرها للجميع بترخيص CC0. والفكرة أن المختبرات الخاصة ترى ملايين الجلسات بينما المفتوحون لا يملكون سوى المحاكاة، فالمسارات الحقيقية تسرّع البحث والتقييم وتقلّ الاعتماد على البيانات الاصطناعية.</p>
+    <div class="row"><span class="date">الاثنين ٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://commontraces.org/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧱 «لا أريد مخرجات Claude»: ردّ فعل المطورين على الحشو</h2>
+    <p>سؤال على Hacker News أعرب عن إزعاج استقبال صفحات طويلة من مخرجات Claude وطلبات مثل «هل هذا واضح؟». وجاء الرد بأن من لا يفهم ما كتبه النموذج لا ينبغي أن يكون في المحادثة، وأن المخرجات وحدها ليست عملاً والتحمل يبقى للإنسان.</p>
+    <div class="row"><span class="date">الأربعاء ١٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=50927814" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧩 unrefuse: بدّل النموذج عندما يرفض</h2>
+    <p>إضافة مفتوحة لكشف الردود المرفوضة وإعادة الطلب إلى نموذج آخر في pi وOpenCode وClaude Code. وتعمل دون إعداد في pi وOpenCode، أما في Claude Code فتظهر شريحة وإما أن تُحوّل الطلب إلى OpenRouter أو DeepSeek أو OpenAI أو رابط متوافق، مع تحذير أن الطلب يذهب إلى شركة أخرى.</p>
+    <div class="row"><span class="date">الثلاثاء ٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/day50-dev/unrefuse" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>📱 AgentPad: استوديو برمجة مجاني على ماك</h2>
+    <p>تطبيق ماك مجاني في مرحلة Beta وبعدها، يبني ويشغّل الواجهات داخل محاكي أو متصفح، ويدعم Claude وOpenAI وGemini مع ملفات محادثة نفس مستخدمي Claude Code وCodex. ويحتفظ بالكلمات المفتاحية في Vault ويُدخلها بتصريح Touch ID، ويتيح المراجعة والدمج في خطوة.</p>
+    <div class="row"><span class="date">الثلاثاء ٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://loopware.com/agentpad/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🔀 Ask HN: أين تنتقلون من Claude Code؟</h2>
+    <p>مستخدم مدفوع قال إن التغييرات الأخيرة في الحمايات جعلته لا يثق بالنموذج في كتابة كود آمن، وسأل المجتمع عن البدائل والاشتراك أو التسعير بالرموز. وجاء الردود بمزيج من Codex وGPT-6 Astra وAntigravity مع Gemini Neon، وآخر يفضّل تجنّب الشراء كلياً.</p>
+    <div class="row"><span class="date">الثلاثاء ٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51002896" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <footer>نشرة يومية مستقلة — المحتوى من مصادر مفتوحة خلال آخر ١٠ أيام.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+<script>
+  function tgl() {
+    var b = document.documentElement;
+    var d = b.getAttribute("data-theme") === "dark";
+    b.setAttribute("data-theme", d ? "light" : "dark");
+    document.getElementById("themeBtn").textContent = d ? "☀️ الوضع الفاتح" : "🌙 الوضع الداكن";
+  }
+  document.getElementById("themeBtn").addEventListener("click", tgl);
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      try { navigator.serviceWorker.register("sw-2212.js").catch(function () {}); } catch (e) {}
+    });
+  }
+  function showBanner(t) {
+    var b = document.body;
+    if (t) b.classList.add("is-offline"); else b.classList.remove("is-offline");
+  }
+  window.addEventListener("offline", function () { showBanner(true); });
+  window.addEventListener("online", function () { showBanner(false); });
+  window.addEventListener("error", function (e) {
+    if (!navigator.onLine) showBanner(true);
+  });
+</script>
+</body>
+</html>
