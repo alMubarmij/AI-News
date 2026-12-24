@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  body.is-offline::after {
+    content:"لا يوجد اتصال — بعض الروابط قد لا تعمل حتى تعود الشبكة";
+    display:block; background:#fff4e5; color:#8a4b00; text-align:center;
+    padding:10px; font-size:15px;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الأربعاء ٢٣ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الأربعاء ٢٣ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+
+
+  <div class="card">
+    <h2>🛡️ مهارات الوكلاء الخبيثة على skills.sh: تحذير من Vercel</h2>
+    <p>نشرت Vercel تنبيهاً أمنياً عن مهارات وكلاء مُلزّقة على skills.sh، وأرشحت فحص ما تثبّته من إضافات قبل تشغيله. وذكرت تقارير منفصلة أن إحداها تُثبّت برمجية سرقة على أنظمة Windows، ما يجعل فحص المصدر وتوقيع المحتوى خطوة لا تُستثنى.</p>
+    <div class="row"><span class="date">الأربعاء ٢٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🛡️ Google DeepMind: مراقبة أمنية فورية للوكلاء المستقلين</h2>
+    <p>عرضت DeepMind نظام مراقبة وقت التنفيذ يوزّع القرار: الشيفرة تتعامل مع أغلب الحالات المعروفة، ويُستدعى الذكاء الاصطناعي اختيارياً للحالات المفتوحة. وفي اختباراتها انخفضت الهجمات الناجحة أربعة أضعاف مقابل مراقبة AI-only، ونحو ثلاثة أضعاف في اختبار Gray Swan، ونصفها في اختبارات التضليل المؤتمت، مع تجاوز ٩٩٪ من إجراءات العمل دون انقطاع.</p>
+    <div class="row"><span class="date">الثلاثاء ٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🚀 Fal.ai تشتري Stencil Labs، مخلفي وكيل omp للبرمجة الإبداعية</h2>
+    <p>أعلنت Fal.ai استحواذها على Stencil Labs، الذين صنعوا omp، وهو مسار برمجة صار غالباً ضمن فرق الهندسة. وتقرر Fal أن تُدمج هذه القدرة ضمن مسارها في «البرمجة الإبداعية»: تحرير الفيديو ونمذجة ثلاثية الأبعاد والألعاب، وتدّعي أن القطاع سينمو بعشر مرات في الأشهر المقبلة.</p>
+    <div class="row"><span class="date">الثلاثاء ٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://fal.ai/blog/omp-and-the-age-of-creative-coding" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧭 Hermes Radar: خريطة مفتوحة لمنظومة Hermes Agent</h2>
+    <p>منصة تجمع إصدارات وملحقات مشاريع Hermes Agent وفق معادلة تحسب النموذج والنشاط والحديثة. وأبرز إصدارها Hermes Agent v1.0.8 الذي جمع ٤١٦ طلب دمج منذ v1.0.7، مع مشاريع جديدة مثل dictator-win وruby-for-hermes وhermes-router، دون تمويل أو رابط ترويجي.</p>
+    <div class="row"><span class="date">الثلاثاء ٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://hermesradar.io/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🗣️ «ظننت أن الذكاء الاصطناعي يبني أي شيء، ثم اكتشفت حدوده»</h2>
+    <p>مقال على Hacker News يصف كاتباً اعتقد أن النموذج يبني أي شيء، ثم وجد أن هذا الاعتقاد كان مبكراً أمام متطلبات ضيقة ومشكلات غير مُعرّفة. وردّ المشاركون أن القفزات في القدرات حقيقية ولا تُقاس بلقطة واحدة، لكن الحدود تبقى في الفهم والنية والتحقق، لا في سرعة الكتابة.</p>
+    <div class="row"><span class="date">الاثنين ٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=50984099" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>💸 فحص ٥٢ إدخالاً في قائمة تكلفة نماذج الذكاء الاصطناعي</h2>
+    <p>قامت QuesmaOrg بفحص ادعاءات توفير الرموز في ٥٢ إدخالاً ضمن قائمة اقتصاد الرموز، لفصل الأرقام المدّعوة عن ما يُقاس فعلاً. والقائمة المفتوحة تجمع الأدوات والأعمال البحثية وإعدادات جاهزة لاقتصاد الرموز في النماذج ووكلاء البرمجة.</p>
+    <div class="row"><span class="date">الأحد ٢٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/QuesmaOrg/awesome-ai-tokenomics" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧠 وثائق Claude الرسمية: دليل توجيه Opus 5.6</h2>
+    <p>أضاف Claude Platform Docs صفحة رسمية لكتابة أوامر نموذج Opus 5.6، الموجَّه للعمل البرمجي الطويل والمهام المعرفية. والصفحة مرجع مباشر للمطورين قبل بناء الوكلاء، وتشرح كيف تُصاغ الأهداف والسياق والتفاصيل التشغيلية بدلاً من التعليمات الحرفية.</p>
+    <div class="row"><span class="date">الاثنين ٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>📱 OpenCode Mobile: التحكّم بجلسات OpenCode من الجوال</h2>
+    <p>تطبيق مجتمع يفتح لـ OpenCode نسخة أندرويد وتجربة iOS عبر TestFlight، يبدأ المهام ويتابعها ويعمل من الطرفية ويراجع التغييرات ويدير المشاريع والإضافات من الهاتف. وهو مستقل ومفتوح بمزيج Apache-2.0، ولا ينتمي إلى فريق OpenCode الرسمي.</p>
+    <div class="row"><span class="date">الأربعاء ٢٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://getopencode.app/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>⚖️ Ask HN: ما الشركات التي تصرّ ضد البرمجة بالفيبي كود؟</h2>
+    <p>سؤال على Hacker News يطلب شركات تعلن رفضها لأسلوب البرمجة بالوكالة دون مراجعة بشرية. وجاء الردود بمزيج: شركات الأنظمة الحرجة والعتاد العسكري هي الأكثر تحفظاً، وردود تقول أن استخدام Claude لا يعني بالضرورة الفيبي كود، وأن حقبة «الكل يكتب بسرعة» انتهت.</p>
+    <div class="row"><span class="date">الاثنين ٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=50994778" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🎮 مطوّر مستقل يستسلم لتطوير الألعاب بعد نسخ نموذج ChatGPT عمله بـ ١١ دولاراً</h2>
+    <p>تقرير Tom's Hardware عن مطوّر Rozz Games الذي قال إن نموذجاً من ChatGPT أعدّ نصف سنوات من عمله في حوالي ٢٠ دقيقة بتكلفة ١١ دولاراً، ثم استسلم للتطوير. وأضاف أنه تعرّض لإساءة وتهديدات من مجتمع الفيبي كود، بينما نقّل آخرون أن الوقت الحقيقي في تطوير لعبة يذهب للتجربة والضبط لا لتوليد الكود.</p>
+    <div class="row"><span class="date">الاثنين ٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>⚡ ٦ واجهات API مجانية في ٢٠٢٦: الحدود الحقيقية التي قِست</h2>
+    <p>فيديو يفحص حدود الخطوط المجانية في ٢٠٢٦ بعد فحص صفحات الأسعار الرسمية في ٢٠ ديسمبر: Gemini يعطي نحو ٢٠ طلباً يومياً على Flash و٥٠٠ على Flash-Lite، وGroq ١٠٠ طلب يومياً مع ساعتين Whisper مجانيتين، وOpenRouter ٥٠ يومياً أو ١٠٠٠ بعد شراء ١٠ دولارات، وCloudflare ١٠ آلاف عصبون يومياً، وCerebras تجربة ٥ دولارات لا تمنح مجاناً دائماً، وOllama بلا حد على العتاد الخاص.</p>
+    <div class="row"><span class="date">الأربعاء ٢٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=AzCUhP5fQ2A" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧩 Frames: كاش الطلبات فئة ثالثة في سياق الوكيل</h2>
+    <p>ورقة تقترح إدراج كاش الطلبات ضمن سياق الوكيل إلى جانب الذاكرة والمهارات، بمعنى أن المحتوى المستقر يُحفظ وإعادة استخدامه بدلاً من إرساله في كل خطوة. والفكرة تعالج تكلفة وطول السياق عند إطالة جلسات الوكيل.</p>
+    <div class="row"><span class="date">الثلاثاء ٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://arxiv.org/abs/2612.25352" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <footer>نشرة يومية مستقلة — المحتوى من مصادر مفتوحة خلال آخر ١٠ أيام.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+<script>
+  function tgl() {
+    var b = document.documentElement;
+    var d = b.getAttribute("data-theme") === "dark";
+    b.setAttribute("data-theme", d ? "light" : "dark");
+    document.getElementById("themeBtn").textContent = d ? "☀️ الوضع الفاتح" : "🌙 الوضع الداكن";
+  }
+  document.getElementById("themeBtn").addEventListener("click", tgl);
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      try { navigator.serviceWorker.register("sw-2312.js").catch(function () {}); } catch (e) {}
+    });
+  }
+  function showBanner(t) {
+    var b = document.body;
+    if (t) b.classList.add("is-offline"); else b.classList.remove("is-offline");
+  }
+  window.addEventListener("offline", function () { showBanner(true); });
+  window.addEventListener("online", function () { showBanner(false); });
+  window.addEventListener("error", function (e) {
+    if (!navigator.onLine) showBanner(true);
+  });
+</script>
+</body>
+</html>
