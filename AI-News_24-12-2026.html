@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الخميس ٢٤ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الخميس ٢٤ ديسمبر ٢٠٢٦ — نُشِر هذا الخبر بتوقيت مكة المكرمة</p>
+
+  <div class="card">
+    <h2><span class="emoji">🧭</span> مارتن فاولر: المحركات تميل بسرعة والفرملة لم تُبنَ بعد</h2>
+    <p>أضاف فاولر ملاحظات من مؤتمر Future of Software Development في ريشكيش، ومقارنة رياضية بين وكلاء البرمجة الحاليين وسيارات الفورمولا ١ في الستينيات: محركات قوية جداً وثيقة الأمان تأخرت. يوصي بالحذر والتنظيم بينما يبقى متشككاً في أي تنظيم مفاجئ.</p>
+    <div class="row"><span class="date">٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://martinfowler.com/fragments/2026-12-21.html" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧠</span> Ask HN: كيف تحافظ على عقلك سليماً أثناء البرمجة بالوكالات؟</h2>
+    <p>منتدى Hacker News جمع ٣٣ رداً عن فقدان التتابع بين الجلسات، وحلقات مثل ملف handoff.md يُكتب على القرص، وخطة أهداف أسبوعية، وورق تثبت به الأفكار. أكثر التعليقات حدة: الوكيل لا يذكر ما فعلته أمس، فيسقط المطور بين ملخصات ومحادثات لإعادة بناء الصورة.</p>
+    <div class="row"><span class="date">٢٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51028081" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">💸</span> عمل واحد بتكلفة خمسة أضعاف: كيف تُكسر ذاكرة الكاش في وكلاء البرمجة</h2>
+    <p>فريق InfraAI &amp; LDOS بنى أداة HOpt متعددة الوكلاء لفحص أربعة وكلاء، فوجد ١١ مشكلة تُفقد إعادة استخدام كاش KV، وخفّضت التكلفة حتى ٨٠٪ على أحمال الاختبار. الدرس: اختيار صغير في بناء السياق يحرس الميزانية.</p>
+    <div class="row"><span class="date">٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://ut-infraai.github.io/2026/12/22/hopt/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> توقيع آزور للوثائق عطّل إصدارات osquery مفتوحة المصدر لشهرين</h2>
+    <p>قال متخذو osquery إن اشتراط التوقيع عبر Azure Artifact Signing منع الإصدارات المفتوحة لشهرين، فيما ردّ مجتمع الحماية بانتقاد صمت مايكروسوفت. القصة تُظهر كيف يصبح الغلاف الأمني نفسه عقبة على المشروع المفتوح.</p>
+    <div class="row"><span class="date">٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51012217" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🔐</span> حساب GitHub واحد سرق مفاتيح CI من Gemini CLI وSupabase وست مشاريع أخرى</h2>
+    <p>بحسب SafeDep، استخدم حساب massimotest2028 طلبات سحب في تسع مشاريع بين ١٨ و١٩ ديسمبر، فنفّذ كوداً خبيثاً في CI. في Gemini CLI نُشرت مفتاح واجهة برمجة كملف عام، وفي Genesis تسربت تفاصيل مستودع خاص وأسماء أسرار البناء.</p>
+    <div class="row"><span class="date">١٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧰</span> Bento: محرر وعدة وكلاء في نافذة واحدة، مكتوب بلغة Go</h2>
+    <p>أداة Bento من فريق Threedots Labs (مؤلفو Watermill) تجمع محرر برمجة وتعدد وكلاء Claude Code وCodex وOpenCode في نافذة نظامية، مجانية ومفتوحة المصدر دون حساب، ومستقلة على macOS وLinux مع إصدار ويندوز قريباً.</p>
+    <div class="row"><span class="date">٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://bento.threedots.tech/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🔁</span> unrefuse: إضافة تنقل الطلب تلقائياً عند رفض النموذج</h2>
+    <p>إضافة unrefuse لـ Pi وClaude Code وOpenCode تنقل الطلب إلى نموذج أو وكيل بديل عند مواجهة رفض، مع خيار تأكيد صريح قبل الانتقال. المشروع تجاوز ٨٣ نجمة في GitHub خلال أيام، ويردّ على مشكلة حقيقية في تدفق العمل.</p>
+    <div class="row"><span class="date">٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/day50-dev/unrefuse" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">💻</span> Tell HN: انتهيت من مقدمي خدمات النماذج</h2>
+    <p>نقاش على Hacker News حول مغادرة مقدمي الخدمات، وردّ بارز يقترح وحدة Strix Halo بذاكرة ١٢٨ جيجابايت وتكلفة نحو ٣ آلاف دولار لتشغيل نسخة ٨ بت من Qwen4 محلياً، مع تحكّم كامل وأداء يتحسن كل أسبوعين.</p>
+    <div class="row"><span class="date">٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51014101" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🎁</span> ChatGPT وCodex يشتركان الآن في مصدر استهلاك واحد</h2>
+    <p>أعلنت OpenAI توحيد سقف الاستخدام بين ChatGPT وWork وCodex على خطط Plus وPro وBusiness، مع بقاء محادثات Instant غير مقيّدة حتى بلوغ السقف. التوحيد متاح على الويب والجوال وسطح المكتب، ومثّل خطوة نحو واجهة واحدة بين المنتجات.</p>
+    <div class="row"><span class="date">٢٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🎬</span> فيديو يوتيوب: DeepSeek V4.1 Flash مجانياً بالكامل داخل OpenCode دون مفتاح API</h2>
+    <p>مقطع لDamian Malliaros يعرض تشغيل نموذج DeepSeek V4.1 Flash بلا أي مفتاح داخل OpenCode، مع شرط كيف تُوصَف النماذج المجانية والإعدادات المطلوبة. الموضوع يناسب من يريد تجربة وكيل برمجة دون رصيد.</p>
+    <div class="row"><span class="date">٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=Ap4WGOxOC0c" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🎬</span> يوتيوب: مفاتيح API مجانية لـ DeepSeek وGPT وClaude وGemini في ٢٠٢٦</h2>
+    <p>قائمة من قناة AI Stack تجمع خيارات مفاتيح مجانية لأهم المقدمين، مع حدود الاستخدام وفروقات التغطية بين النماذج. المخرجات عملية للمطورين الذي يبني تجربة سريعة على حصة مجانية قبل الاشتراك.</p>
+    <div class="row"><span class="date">٢٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=ZRahk5srCgM" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <footer>نشرة الذكاء الآلة — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+
+<script>
+(function() {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  function apply(theme) {
+    root.setAttribute('data-theme', theme);
+    btn.textContent = theme === 'dark' ? '☀️ الوضع الفاتح' : '🌙 الوضع الداكن';
+  }
+  apply('light');
+  btn.addEventListener('click', function() {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+  });
+  function updateOffline() { document.body.classList.toggle('is-offline', !navigator.onLine); }
+  window.addEventListener('online', updateOffline);
+  window.addEventListener('offline', updateOffline);
+  updateOffline();
+  if ('serviceWorker' in navigator) {
+    var swCode = "self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)||new Response('<html dir=\\\"rtl\\\"><body style=\\\"font-family:sans-serif;padding:2rem;text-align:center\\\"><h2>لا يوجد اتصال</h2><p>تحقق من الإنترنت ثم أعد المحاولة.</p></body></html>',{headers:{'Content-Type':'text/html; charset=utf-8'}})));}else{e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));}});";
+    try {
+      var blob = new Blob([swCode], {type: 'text/javascript'});
+      var url = URL.createObjectURL(blob);
+      navigator.serviceWorker.register(url).catch(function(){});
+    } catch(e){}
+  }
+})();
+</script>
+</body>
+</html>
