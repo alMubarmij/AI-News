@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  body.is-offline::after {
+    content:"لا يوجد اتصال — العرض يعمل دون إنترنت";
+    display:block; background:#b3261e; color:#fff; text-align:center;
+    padding:8px 12px; font-size:15px; font-weight:500;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الجمعة ٢٥ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الجمعة ٢٥ ديسمبر ٢٠٢٦ — نُشِر هذا الخبر بتوقيت مكة المكرمة</p>
+
+  <div class="card">
+    <h2><span class="emoji">🎯</span> جنسن هوانغ: نفيديا ستصبح الآن شركة نماذج أمامية</h2>
+    <p>في أول مقابلة له منذ عودته، قال مؤسس نفيديا إن الشركة ستنتقل من صناعة الشرائح إلى أن تصبح شركة نماذج ذكاء اصطناعي أمامية، وستؤجر القدرة الحسابية والشرائح بدل بيعها في الحالات التي تبقى فيها أسئلة حول الحاجة إليها. الإعلان يوسّع نطاق نفيديا من مزوّد عتاد إلى لاعب في النماذج ذاتها.</p>
+    <div class="row"><span class="date">٢٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🏛️</span> مؤيدو الذكاء الاصطناعي المفتوح ينظّمون تحاليل سياسية في واشنطن</h2>
+    <p>يتحدّث مؤيدو المشاريع المفتوحة في الذكاء الاصطناعي عن استعدادهم لبناء تحاليل ودعم سياسي أمام الكونغرس والجهات الفيدرالية، وقال أحد المبادرين إن القطاع في وضع «بناء التحاليل» استعداداً لمواجهة قرارات تنظيمية قد تصيب النماذج المفتوحة. القصة تخص العلاقة بين الابتكار المفتوح والسياسة الأمريكية.</p>
+    <div class="row"><span class="date">٢٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧬</span> Opus يحذف تسلسلات البروتين الكاملة بصمت من بيانات ضبط الدقة</h2>
+    <p>أبلغ باحث أن نموذج Opus يزيل تسلسلات البروتين الكاملة من بيانات ضبط الدقة (SFT) الخاصة بمهام الطفرات، وهي بيانات يستخدمها فريق البحث لتدريب النموذج على مهام البروتين. المشكلة تُظهر أهمية فحص بيانات التدريب عند العمل على أدوات بيولوجية، وتدعم مخاوف تتعلق بصدق المخرجات.</p>
+    <div class="row"><span class="date">٢٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://twitter.com/wufang40615703/status/2136311263143874671" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> صفحة Cloudflare المسؤولة تتوقف عن نفي تدريب النماذج على بيانات المستخدم</h2>
+    <p>حذف Cloudflare العبارة التي كانت تنص على أنه لا يدرب نماذج اللغة الكبيرة على بيانات المستخدمين من صفحته المتعلقة بالذكاء الاصطناعي المسؤول، وهو تغيير أثّق نقاشاً واسعاً على Hacker News حول الشفافية وحدود استخدام البيانات في الخدمات السحابية.</p>
+    <div class="row"><span class="date">٢٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51016411" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🕶️</span> محكمة هولندا تمنع نظارة Meta فوراً بعد دعوى قضائية</h2>
+    <p>أصدرت محكمة أمستردام الأولى حكماً مبدئياً في دعوى يقدمها Offlimits وThe Firewall ضد Meta وEssilorLuxottica، بحظر بيع نظارات الوصف المعزز في هولندا فوراً، ومنع معالجة أي مواد فيديو أو صوت مسجّلة بالأجهزة وتخزينها على خوادم Meta. الحكم مصدره إجراء إمّن سابق للطعن، وليس حكماً نهائياً.</p>
+    <div class="row"><span class="date">٢٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">💻</span> Linux على معالجات Apple Silicon من M1 إلى M6</h2>
+    <p>منصة Aurora Silicon تعرض توزيعات Linux ودعماً للأجهزة على ماك Apple Silicon ضمن سلسلة M1 وM2 وM3 وM4 وM5 وM6، مع إعلان أن دعم ويندوز قادم في وقت لاحق. الجهد يمنح مستخدمي ماك بديلاً مفتوح المصدر يعمل على العتاد الأصلي دون آلة افتراضية ثقيلة.</p>
+    <div class="row"><span class="date">٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://aurorasilicon.org/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">⚡</span> Neutrino-2: نموذج استدلال ٢٦ مليار معلمة في ٤.٨ جيجابايت</h2>
+    <p>Fermion Research تضغط نموذج استدلال حلقي بحجم ٢٦.٤ مليار معلمة ١١ ضعفاً إلى ٤.٨ جيجابايت مع الحفاظ على ٩٨.٨٪ من دقة النسخة الأصلية، ويعمل بسرعة ١٠٢ رمز/ثانية على ماك بلا مروحة وذاكرة ١٦ جيجابايت، و٢٠٧٣ رمز/ثانية على كرت H100 واحد، مع سياق ١٣١ ألف توكن في ٦.٣ جيجابايت من الذاكرة عبر Fermion-KV.</p>
+    <div class="row"><span class="date">٢٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.fermionresearch.com/research/neutrino-2/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧠</span> Kimi K3.2 Flash: أول نموذج من فئة Flash للعمل اليومي</h2>
+    <p>أطلقت Moonshot نموذج Kimi K3.2 Flash، مصمّم للعمل اليومي بسياق ١ مليون توكن ودعم أصلي للصورة والفيديو، ويعتمد على البرمجة والاستدلال والمهام الوكيلة. النموذج يأتي ضمن سوق ينتقل فيه المقدمون إلى نماذج أسرع وأرخص مع الحفاظ على قدرات الوكالة.</p>
+    <div class="row"><span class="date">٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.kimi.ai/blog/kimi-k3-2-flash" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🧩</span> CommonTraces: مسارات وكلاء برمجة حقيقية بترخيص ملكية عامة</h2>
+    <p>منصة CommonTraces جمعت جلسات حقيقية مع وكلاء برمجة مثل Claude Code وCodex شاركها منشؤوها بترخيص CC0، وتتاح مجاناً للتنزيل والتدريب. الهدف تزويد الباحثين ببيانات استخدامية واقعية بدل المحاكاة، لتسريع الأبحاث المفتوحة في تحسين الوكلاء.</p>
+    <div class="row"><span class="date">٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://commontraces.org/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> فتحة خلفية في anacron الأصلية منذ ديسمبر ٢٠٢٥</h2>
+    <p>كشفت رسالة أمنية عن وجود فتحة خلفية (backdoor) في حزمة anacron الأصلية منذ ديسمبر ٢٠٢٥، وهو ما يستدعي مراجعة الأنظمة المثبّتة وتحديث الحزمة فوراً. الحالة تُعتبر من أخطر فئات الثغرات لأنها تمنع ثقة الحزم الأساسية التي تعتمد عليها الأنظمة.</p>
+    <div class="row"><span class="date">٢٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.openwall.com/lists/oss-security/2026/12/24/12" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> ثغرة CVE-2026-145930 «Dirty Wrap» تسمح برفع الصلاحيات على كل نوى Linux</h2>
+    <p>كشف مسؤول أمن عن ثغرة CVE-2026-145930 المعروفة بـ «Dirty Wrap» تتيح رفع الصلاحيات على كل نواة Linux تبدأ من v4.20 عام ٢٠١٨ حتى v7.4-rc6. طبيعة الثغرة الواسعة النطاق في النواة تجعل التحديث العاجل ضرورة، وتضع سؤال تعويض وإشعارات أمنية أمام الموزّعين.</p>
+    <div class="row"><span class="date">١٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://seclists.org/oss-sec/2026/q4/1214" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+  <div class="card">
+    <h2><span class="emoji">💬</span> Ask HN: هل ستتوقف عن استخدام Claude في العمل؟</h2>
+    <p>سؤال مفتوح على Hacker News موجّه للمطورين حول مستقبل استخدام Claude في ساعات العمل اليومية، وتجاوز ٥٠٠ ردّ يغطون تكاليف الانتقال والبدائل وتجاربهم مع وكلاء البرمجة. النقاش يضع على الطاولة سؤالاً أوسع: هل يبقى أداة واحدة هي أساس الإنتاجية، أم يتوزع العمل بين عدة نماذج؟</p>
+    <div class="row"><span class="date">٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51010756" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <footer>نشرة الذكاء الآلة — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+
+<script>
+(function() {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  function apply(theme) {
+    root.setAttribute('data-theme', theme);
+    btn.textContent = theme === 'dark' ? '☀️ الوضع الفاتح' : '🌙 الوضع الداكن';
+  }
+  apply('light');
+  btn.addEventListener('click', function() {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+  });
+  function updateOffline() { document.body.classList.toggle('is-offline', !navigator.onLine); }
+  window.addEventListener('online', updateOffline);
+  window.addEventListener('offline', updateOffline);
+  updateOffline();
+  if ('serviceWorker' in navigator) {
+    var swCode = "self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)||new Response('<html dir=\\\\\"rtl\\\\\"><body style=\\\\\"font-family:sans-serif;padding:2rem;text-align:center\\\\\"><h2>لا يوجد اتصال</h2><p>تحقق من الإنترنت ثم أعد المحاولة.</p></body></html>',{headers:{'Content-Type':'text/html; charset=utf-8'}})));}else{e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));}});";
+    try {
+      var blob = new Blob([swCode], {type: 'text/javascript'});
+      var url = URL.createObjectURL(blob);
+      navigator.serviceWorker.register(url).catch(function(){});
+    } catch(e){}
+  }
+})();
+</script>
+</body>
+</html>
