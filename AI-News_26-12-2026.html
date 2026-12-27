@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  body.is-offline::after {
+    content:"لا يوجد اتصال — العرض يعمل دون إنترنت";
+    display:block; background:#b3261e; color:#fff; text-align:center;
+    padding:8px 12px; font-size:15px; font-weight:500;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ السبت ٢٦ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">السبت ٢٦ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+
+  <div class="card">
+    <h2>🏆 «Claude Opus 5.6» يتصدّر لوحة الأبحاث بنحو نصف تكلفة المهمة</h2>
+    <p>أصدرت Anthropic Opus 5.6 وSonnet 5.6، وضرب Opus 5.6 بدرجة ٦٥ في فهرس Artificial Analysis، أي ٣ نقاط فوق Fable 5.2 و١٠ فوق Opus 5.5، بنحو أقل من نصف تكلفة المهمة. وحقّقت أعلى نتائج في Terminal-Bench 4.1 (٧٣٪) وFrontierCode-AA 2.0 (٥١٪).</p>
+    <div class="row"><span class="date">الاثنين ٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🚨 حاسّب صيني يبلغ ٢٦ عاماً اخترق ٩ بنوك كورية جنوبية بـ Claude Code</h2>
+    <p>وقال تقارير إن الحاسب استخدم Claude Code ووكيل أمن ARTEX للتسلل إلى حتى تسعة بنوك في أكتوبر، فانكشفت بيانات ٦٨ ألف شخص، مع أرقام دخل وحدود قروض شخصية. والسؤال الأول في التحقيق هو كيف وصل الأداة إلى الشبكات المالية.</p>
+    <div class="row"><span class="date">السبت ٢٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.ibtimes.sg/26-year-old-hacker-uses-claude-code-artex-breach-9-south-korean-banks-exposing-68000-peoples-98076" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🔑 هل تمنح وكيلك صلاحيات Keychain على ماك؟</h2>
+    <p>سؤال على Hacker News كشف كيف أن منح أمر `security` صلاحية دائمة يجعل أي برنامج مخترق عبر سلسلة التوريد يقرأ مفاتيح، بينما اقترح بعض المطورين تخزين كلمات المرور في مستودع مشفّر منفصل وعزل الوكيل في صندوق عازل بقيم وهمية.</p>
+    <div class="row"><span class="date">الجمعة ٢٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51050610" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🛡️ أدوات أمان للوكلاء: إجراءات ضيقة في ميكروفيمات تُتجاهل</h2>
+    <p>مقال في causaLens Labs يرفض فكرة مفاتيح الاحتياط الواسعة، ويرفض كذلك بروكسي الأسرار كحل نهائي، ويقترح إعطاء الوكيل إجراءات ضيقة فقط داخل ميكروفيمات قابلة للتخلص، بحيث لا يستطيع تعديل قاعدة بيانات يعمل عليها إلا عند الحاجة.</p>
+    <div class="row"><span class="date">الجمعة ٢٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://computronium.causalens.com/blog/actions-not-keys" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🌪️ هل تقود حماية الذكاء الاصطناعي إلى مستقبل ديستوبيا؟</h2>
+    <p>سؤال «Ask HN» جمع ٥٣٧ نقطة و٤٤٢ تعليقاً، وطرح فيه كاتبه أن الذكاء الاصطناعي سيصبح الواجهة كلها، وأن حماية النماذج قد تُثبّت تركّز القوة في أدوات قليلة. والجمهور انقسم بين الحماس لواجهة موحّدة والقلق من فقدان الاختيار.</p>
+    <div class="row"><span class="date">الأربعاء ٢٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51020354" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>📱 Devin ينتقل إلى iPhone وiPad</h2>
+    <p>Cognition، المملوكة لحساب ٧٨ مليار دولار، تتيح للمطورين بدء جلسة برمجة من الهاتف، وتنبيههم عند حاجة انتباهه، ثم مراجعة الطلب الدمجي ودمجه دون إغلاق الحاسوب. والإطلاق يوسّع من يطوّر الأكواد إلى من يحركون الجلسة من أي مكان.</p>
+    <div class="row"><span class="date">الثلاثاء ٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧮 ماذا تفعل بالرموز المتبقية قبل إعادة ضبط الاشتراك؟</h2>
+    <p>سؤال على Hacker News طرحه مستخدم لديه رموز كثيرة قبل نهاية دورة الاشتراك، واقترح وكلاء متكرّرة لتدقيق الملاحظات، ومراجعة المشاريع للأخطاء، وفحص الكود الميت، وتحديث التوثيق. والردود أضافت أدوات لمراجعة إعدادات الخطاف وتفريغ الإعدادات القديمة.</p>
+    <div class="row"><span class="date">الجمعة ٢٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51053043" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🗂️ Atrain: حفظ محادثات الوكيل مع الكود في مستودع Git</h2>
+    <p>أداة مفتوحة تفحص جلسات Pi وPiG وOpenCode وClaude Code وAntigravity وCodex، وتجمع المحادثات المرتبطة بالمشروع، وتُغلق وتُدفع إلى Git LFS مع الكود، فتصبح الأفكار والمخارج قابلة للاسترجاع مع الشيفرة.</p>
+    <div class="row"><span class="date">الجمعة ٢٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51047992" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🐦 Ravens: ابدأ في ذكاء وانتهِ في آخر</h2>
+    <p>أداة مجانية بلا تسجيل تسمح لمحرر مثل Claude Code أو Codex أو Muse بإرسال «غرقة» تحتوي الملخص الكامل للعمل، ثم تُكملها نموذج آخر على أي جهاز بكلمة واحدة، دون نسخ ولصق أو شرح مرتّب.</p>
+    <div class="row"><span class="date">الجمعة ٢٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://ravens.run/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>⚡ الذكاء الاصطناعي يسرّع الهجمات الإلكترونية، والأسلوب قديم</h2>
+    <p>تقرير يوضح أن الحوادث تتضاعف لكنها تعتمد على أخطاء قديمة كالبريد الاحتيالي وكلمات المرور الضعيفة، لا على تقنيات معقدة؛ وقال مدير أمني لمؤسسة AI Security إن الهجمات «لم تكن معقّدة، بل سريعة ومتباعدة».</p>
+    <div class="row"><span class="date">الجمعة ٢٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51052163" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧪 Scuro: محرّك MicroVM خفيف لأمان الوكلاء</h2>
+    <p>مشروع مفتوح يقدّم محرّك MicroVM مخصصاً لبيئات Linux، مع عزل تشغيلية للأعمال غير الموثوقة. والفكرة أن تشغيل الوكيل في عزل شبكي ونظامي يقلّل أثر أي تحكّم خبيث، ويوفّر البدء مقارنة بالآلات الافتراضية الكاملة.</p>
+    <div class="row"><span class="date">السبت ٢٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/frizzoot/Scuro" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🔑 فيديو: مئات الملايين من الرموز و٥ ملايين رصيد يومي</h2>
+    <p>مقطع يشرح كيف تحصل على مفاتيح مجانية لنماذج DeepSeek وGPT وClaude وGemini، مع أرقام رصيد يومي وهامش استخدام. والفيديو يوضح أن الكثير من هذه العروض مؤقتة أو مرتبطة بحساب تجريبي، وأن الحدود الحقيقية تظهر عند الاستخدام المتكرّر.</p>
+    <div class="row"><span class="date">الجمعة ٢٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=W5GqSZr-dqw" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <footer>نشرة يومية مستقلة — المحتوى من مصادر مفتوحة خلال آخر ١٠ أيام.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+<script>
+  function tgl() {
+    var b = document.documentElement;
+    var d = b.getAttribute("data-theme") === "dark";
+    b.setAttribute("data-theme", d ? "light" : "dark");
+    document.getElementById("themeBtn").textContent = d ? "☀️ الوضع الفاتح" : "🌙 الوضع الداكن";
+  }
+  document.getElementById("themeBtn").addEventListener("click", tgl);
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      try { navigator.serviceWorker.register("sw-2612.js").catch(function () {}); } catch (e) {}
+    });
+  }
+  function showBanner(t) {
+    var b = document.body;
+    if (t) b.classList.add("is-offline"); else b.classList.remove("is-offline");
+  }
+  window.addEventListener("offline", function () { showBanner(true); });
+  window.addEventListener("online", function () { showBanner(false); });
+  window.addEventListener("error", function (e) {
+    if (!navigator.onLine) showBanner(true);
+  });
+</script>
+</body>
+</html>
