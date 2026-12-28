@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  body.is-offline::after {
+    content:"لا يوجد اتصال — العرض يعمل دون إنترنت";
+    display:block; background:#b3261e; color:#fff; text-align:center;
+    padding:8px 12px; font-size:15px; font-weight:500;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الأحد ٢٧ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الأحد ٢٧ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+  <div class="card">
+    <h2><span class="emoji">🎮</span> StartScreen: ألعاب الويب المبنية بالذكاء الاصطناعي تُشارَك من المتصفح</h2>
+    <p>منصة تتيح تشغيل ومشاركة ألعاب الويب والتطبيقات التفاعلية والعالم ثلاثي الأبعاد، وصُمّمت حول مشاركة الألعاب التي يبنيها المطورون بالبرمجة بالذكاء الاصطناعي. الفكرة أن اللعبة تُنجَز في المتصفح وتُنشر برابط، دون خطوة بناء منفصلة.</p>
+    <div class="row"><span class="date">الأحد ٢٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://startscreen.gg/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🛠️</span> Coevon: فهم مشروع كبير وتحديد ما يُترك للنموذج</h2>
+    <p>أداة Rust محلية تسمح لمن لا يبرمج بفهم ما يفعله المشروع، وتقييد ما يُترك للنموذج تعديله، ثم إخراج تقرير بلغة واضحة لكل تغيير. تُنتج خريطة استطلاع بلا استدلال لغوي، وتعتمد تحليلاً ثابتاً وتعمل سطر أوامر أولاً مع MCP اختياري.</p>
+    <div class="row"><span class="date">الأحد ٢٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/rockpunkgod/coevon" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🔑</span> برمجة بالذكاء الاصطناعي تستغرق عشر دقائق، وإعداد المفاتيح تستغرق ساعات</h2>
+    <p>وكيل البرمجة يبني تطبيقاً يعمل في أقل من عشرة دقائق، بينما يتحول التسجيل في بوابات المطوّرين ومصادقة OAuth وإعداد المفاتيح إلى عنق الزجاجة الحقيقي. كتب الكاتب ٢٧ سرراًً مخزناً في ٢٣ خدمة، واثنان فقط منهما لنماذج ذكاء اصطناعي، والباقي بوابات بحث مجانية وبنية تحتية مملوكة.</p>
+    <div class="row"><span class="date">السبت ٢٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.petervijeh.com/projects/agent-api-keys" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🧠</span> Ask HN: كيف يشعر المطورون بالبرمجة بالذكاء الاصطناعي؟</h2>
+    <p>سؤال مفتوح على Hacker News طلب من المطورين وصف مشاعرهم نحو الأداة، وجمع ردوداً عن الفارق بين سرعة الإنتاج وجودة ما يُقدَّم للمراجعة. والنقاش يعيد إلى الطاولة سؤالاً بسيطاً: متى يصبح الإسراع في البناء خسارة لا مكسباً؟</p>
+    <div class="row"><span class="date">السبت ٢٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51055455" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">📊</span> OpenCode: إعداد اختبارات التقييم في صندوق TypeScript</h2>
+    <p>دليل عملي يوضح كيف تُبنى اختبارات تقييم للنماذج باستخدام OpenCode وAx داخل صندوق TypeScript، ليقيس السلوك قبل النشر. الخطوة تُخرج تقييم النموذج من التجارب التفتيشية العشوائية إلى نظام قابل للتكرار.</p>
+    <div class="row"><span class="date">السبت ٢٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://vikramsg.github.io/evals-setting-it-up/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🧩</span> سياق الهندسة: درسٌ من تجربة تقصير التجربة المجانية</h2>
+    <p>وصف Dagster تجربته لتقليل التجربة المجانية من ٣٠ إلى ١٤ يوماً، وقال Claude ظلّ يصرح بـ٣٠. يربط المقال الدرس بالاسترجاع المعزول وهندسة السياق وبأداة Dagster، ويوضح كيف تؤثر تفاصيل ما يُقدَّم للنموذج في سلوكه.</p>
+    <div class="row"><span class="date">الخميس ٢٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://dagster.io/blog/context-engineering-for-ai-agents" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🧠</span> Hermes Radar: خريطة لما ينتشر حول نظام Hermes</h2>
+    <p>صفحة تجمع الإصدارات والإضافات والعملاء وحالات الاستخدام التي تخرج حول نظام Hermes Agent، وترتّبها حسب قوة الإشارة. الهدف أن يعرف المتابعون ما يحرك النظام وأي جزء ينتقل من مجرد ذكرى إلى أداة عملية.</p>
+    <div class="row"><span class="date">الاثنين ٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://hermesradar.io/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">✍️</span> «هندسة المطالبة ماتت، لكن ما زال Claude يحاول»</h2>
+    <p>مقال يعدّل نصاً شهيداً على أن النماذج أصبحت تمتلك حكماً أفضل، وأن التفويض أهم من إدارة الخطوات واحدة واحدة. الفكرة العملية أن المطالبة الطويلة تتحول إلى توزيع عمل بين الخطوات والوكيل.</p>
+    <div class="row"><span class="date">الاثنين ٢٢ ديسمبر ٢٠٢٦</span><a class="src" href="https://blog.exe.dev/prompt-engineering-is-dead" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> مراقبة أمنية فورية للوكلاء المستقلين</h2>
+    <p>ينشر Google DeepMind نهجاً للمراقبة الأمنية في الزمن الحقيقي للوكلاء المستقلين، يوجّه الكشف عن المخاطر أثناء تنفيذ المهام بدلاً من الاعتماد على التدقيق بعد الانتهاء. السؤال: كيف تُراجَع قرارات الوكيل أثناء عمله دون إيقافه؟</p>
+    <div class="row"><span class="date">الاثنين ٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">💰</span> مطوّر مستقل يترك تطوير الألعاب بعد نسخة بـ ١١ دولاراً</h2>
+    <p>مقال في Tom's Hardware يحكي موقف مطوّر مستقل ترك تطوير الألعاب بعد أن أنشأت نسخة من لعبه بتكلفة نحو ١١ دولاراً في ٢٠ دقيقة، نسخة من عمل تراكمته على نصف عقد. وأعلن الطرفان عن ابتزاز وتهديدات من مجتمع البرمجة بالذكاء الاصطناعي، ما يجعل السؤال عن قيمة العمل التراكمي ألمياً لا نظرياً.</p>
+    <div class="row"><span class="date">الاثنين ٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=50996510" target="_blank" rel="noopener">المصدر ↗</a></div>
+  </div>
+
+  <footer>نشرة يومية مستقلة — المحتوى من مصادر مفتوحة خلال آخر ١٠ أيام.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+<script>
+(function() {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  function apply(theme) {
+    root.setAttribute('data-theme', theme);
+    btn.textContent = theme === 'dark' ? '☀️ الوضع الفاتح' : '🌙 الوضع الداكن';
+  }
+  apply('light');
+  btn.addEventListener('click', function() {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+  });
+  function updateOffline() { document.body.classList.toggle('is-offline', !navigator.onLine); }
+  window.addEventListener('online', updateOffline);
+  window.addEventListener('offline', updateOffline);
+  updateOffline();
+  if ('serviceWorker' in navigator) {
+    var swCode = "self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)||new Response('<html dir=\\\\\"rtl\\\\\"><body style=\\\\\"font-family:sans-serif;padding:2rem;text-align:center\\\\\"><h2>لا يوجد اتصال</h2><p>تحقق من الإنترنت ثم أعد المحاولة.</p></body></html>',{headers:{'Content-Type':'text/html; charset=utf-8'}})));}else{e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));}});";
+    try {
+      var blob = new Blob([swCode], {type: 'text/javascript'});
+      var url = URL.createObjectURL(blob);
+      navigator.serviceWorker.register(url).catch(function(){});
+    } catch(e){}
+  }
+})();
+</script>
+</body>
+</html>
