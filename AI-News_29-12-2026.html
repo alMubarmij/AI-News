@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<meta name="description" content="أخبار مختارة في البرمجة بالذكاء الاصطناعي خلال الأيام العشرة الماضية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الثلاثاء ٢٩ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الثلاثاء ٢٩ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+  <div class="card">
+    <h2><span class="emoji">🐞</span> Mistral تؤكد وصول مهاجم إلى صناديق Vibe ونشر كود العملاء</h2>
+    <p>أعلنت Mistral أن مهاجماً وصل إلى صناديق تنفيذ Vibe أُنشئت في ٣ و٤ نوفمبر، وقد تكون بيانات العملاء — كوداً وملفات وبيانات جلسة — على المخاطرة. الشركة أبلغت العملاء، والحادث يأتي في وقت تعاني فيه أدوات البرمجة بالذكاء الاصطناعي من نمط ثابت: سهولة الإنتاج تجعل الصندوق أسرع في الفتح، وأسهل في الاستغلال.</p>
+    <div class="row"><span class="date">٢٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://thenextweb.com/news/mistral-vibe-sandbox-security-incident" target="_blank" rel="noopener">The Next Web ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> سنة ٢٠٢٦: الذكاء الاصطناعي صار جزءاً من الأمن لا مجرد أداة</h2>
+    <p>رأى Ars Technica أن السنوات الأخيرة أعادت تشكيل الأمن الرقمي: النماذج تساعد المهاجم على الكتابة والتحليل، لكنها تساعد الدفاع على المراقبة والكشف. المقال يجمع الحسنتين والسوءة والتهويل، ويوضح أن الفرق الحقيقي ليس في قوة النموذج بل في ما يُسمح له بالوصول إليه.</p>
+    <div class="row"><span class="date">٢٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/" target="_blank" rel="noopener">Ars Technica ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🔐</span> جوجل تضبط حماية جيميني من إضعاف التشفير</h2>
+    <p>أعلنت جوجل أنها تضيف ضوابط تمنع نموذج Gemini من إضعاف التشفير أو إنتاج إعدادات غير آمنة. الضوابط تجعل المخرجات الآلية تخضع لحدود معتمدة، ويصبح أي تفكيك للتشفير عملية مراقَبة لا مجرد طلب، في وقت تتزايد فيه استخدام الوكلاء في مهمات تلامس المفاتيح والبروتوكولات.</p>
+    <div class="row"><span class="date">٢٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51083576" target="_blank" rel="noopener">نقاش Hacker News ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🔗</span> ٥٣١ موقعاً يحاولون خداع وكلاء البرمجة لتسليم مستودعاتهم كاملة</h2>
+    <p>تقنية تعتمد على مواقع ويب مصمَّمة بعناية لتضليل وكيل البرمجة أثناء مهمة، بحيث يمرّر الوكيل مستودعاً أو بيانات اعتماد إلى مكان خاطئ. الحيلة تبدو طبيعية داخل الصفحة ولا تعتمد على ثغرة في النموذج نفسه، ما يجعلها تحذيراً لأي فريق يعتمد على وكيل يقرأ الويب وينفذ أوامر.</p>
+    <div class="row"><span class="date">٢٣ ديسمبر ٢٠٢٦</span><a class="src" href="https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html" target="_blank" rel="noopener">The Hacker News ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🧩</span> Mnemogate: بوابة تحدد ما يكتبه حاسم البرمجة في ذاكرته</h2>
+    <p>أداة مفتوحة المصدر تعمل كحاجز بين حاسب البرمجة والذاكرة الدائمة: تقرّر ما يُحفظ وما يُحذف، وتمنع تفاصيل حساسة من أن تتراكم دون مراجعة. الفكرة أن الذاكرة أصبحت ملفاً إعدادياً جدياً، لا مجرد تخزين مؤقت، وأن التحكم في ما يُكتب فيها جزء من أمن الوكيل.</p>
+    <div class="row"><span class="date">٢٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/master5d/mnemogate" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">📱</span> Codex يضيف معاينات iOS على المكتب والجوال</h2>
+    <p>أضافت OpenAI معاينات تشغيل واجهة Codex على أجهزة iOS، تُستخدم على المكتب وعلى الجوال. الهدف أن يبقى العمل متصلاً بين السطوح: بدء المهمة أو مراجعتها من الجهاز المناسب دون انتقال يدوي بين الأنظمة.</p>
+    <div class="row"><span class="date">٢٨ ديسمبر ٢٠٢٦</span><a class="src" href="https://twitter.com/OpenAIDevs/status/2137619257206976604" target="_blank" rel="noopener">OpenAI Devs ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> Scuro: محرك MicroVM مختصر للأمن الأساسي على لينكس</h2>
+    <p>مشروع مفتوحة المصدر يقدّم محرّك MicroVM خفيف الوزن موجَّه للأمن، لفصل تشغيل الوكيل أو الشيء غير الموثوق عن النظام المضيف. الفكرة أن عزل التنفيذ يصبح خياراً أخف وأسرع من الحاويات الكاملة، وأن يكون الجزء المُفصَل هو الحارس لا المستثنى.</p>
+    <div class="row"><span class="date">٢٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/frizzoot/Scuro" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🧠</span> لم يعد شيئٌ في هندسة البرمجة حتمياً</h2>
+    <p>مقال على Hacker News يطرح أن البيئة البرمجية لم تكن حتمية من قبل، لكنها صارت أكثر تباعداً مع الأدوات والتكوينات المتغيرة والاعتماد على خدمات خارجية. السؤال ليس هل يمكن تكرار النتيجة حرفياً، بل كيف نبني اختبارات ونقاط تحقق تكفي لاكتشاف الانحراف قبل أن يظهر في الإنتاج.</p>
+    <div class="row"><span class="date">٢٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51072321" target="_blank" rel="noopener">نقاش Hacker News ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">💸</span> الكود صار رخيصاً، والأفكار لم تكن كذلك</h2>
+    <p>مقال يشرح أن جعل الكود رخيصاً لم يحل مشكلة بناء منتجات، بل كشف أن العائق الحقيقي هو تحديد الفكرة وتصحيح الاتجاه. الفكرة العملية أن ادخر جهودك في الكود وخصصها لاختبار الأفكار، لأن الكود أصبح وقوداً لا عملاً أصيلاً.</p>
+    <div class="row"><span class="date">٢٥ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51047992" target="_blank" rel="noopener">نقاش Hacker News ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">✍️</span> «كنت أظن أن الذكاء الاصطناعي يستطيع بناء أي شيء»</h2>
+    <p>مقاطع شخصية على Hacker News تروي فشلاً متكرراً في محاولة بناء شيء كامل بالأدوات الآلية، وما تعلمه عن حدود ما تفعله الأدوات، بينما يبقى الإنسان هو من يحدد المشكلة. الفكرة أن الفشل في التنفيذ قد يكون إشارة إلى أن المشكلة نفسها لم تُصاغ جيداً.</p>
+    <div class="row"><span class="date">٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=50984099" target="_blank" rel="noopener">نقاش Hacker News ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🧪</span> Decispher: محاولة لنسج كيف يعمل المهندس فعلياً</h2>
+    <p>مشروع Show HN يهدف إلى إعادة بناء طريقة عمل المهندس: كيف يقرأ، وكيف يختبر، وكيف يقرر. الهدف أن تنتج أدوات تساعد النموذج على محاكاة سير العمل لا مجرد توليد كود، وأن تُقاس الأدوات بما توفّره من قرار صحيح لا من كمية المخرجات.</p>
+    <div class="row"><span class="date">٢٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51060203" target="_blank" rel="noopener">نقاش Hacker News ↗</a></div>
+  </div>
+
+  <footer>نشرة الذكاء الآلة — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+
+<script>
+(function() {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  function apply(theme) {
+    root.setAttribute('data-theme', theme);
+    btn.textContent = theme === 'dark' ? '☀️ الوضع الفاتح' : '🌙 الوضع الداكن';
+  }
+  apply('light');
+  btn.addEventListener('click', function() {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+  });
+  function updateOffline() { document.body.classList.toggle('is-offline', !navigator.onLine); }
+  window.addEventListener('online', updateOffline);
+  window.addEventListener('offline', updateOffline);
+  updateOffline();
+  if ('serviceWorker' in navigator) {
+    var swCode = "self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)||new Response('<html dir=\\\"rtl\\\"><body style=\\\"font-family:sans-serif;padding:2rem;text-align:center\\\"><h2>لا يوجد اتصال</h2><p>تحقق من الإنترنت ثم أعد المحاولة.</p></body></html>',{headers:{'Content-Type':'text/html; charset=utf-8'}})));}else{e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));}});";
+    try {
+      var blob = new Blob([swCode], {type: 'text/javascript'});
+      var url = URL.createObjectURL(blob);
+      navigator.serviceWorker.register(url).catch(function(){});
+    } catch(e){}
+  }
+})();
+</script>
+</body>
+</html>
