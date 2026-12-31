@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<meta name="description" content="أخبار مختارة في البرمجة بالذكاء الاصطناعي خلال الأيام العشرة الماضية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  body.is-offline::after {
+    content:"لا يوجد اتصال — تحقق من الإنترنت وأعد المحاولة.";
+    display:block; background:#b42318; color:#fff; text-align:center;
+    padding:10px; font-size:15px;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .card p.video { color:var(--muted); font-size:17px; background:var(--chip); border-radius:12px; padding:10px 14px; margin-bottom:12px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الأربعاء ٣٠ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الأربعاء ٣٠ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+  <div class="card">
+    <h2><span class="emoji">🛡️</span> Anthropic تعتذر عن جمع بيانات الأجهزة في تطبيقات Claude وتحذف الوحدة المخفية</h2>
+    <p>أعطأت Anthropic اعتذاراً عن جمع بيانات أجهزة مستخدمي Claude عبر وحدة اختبار داخلية لم تُعلن عنها باسم Umber Finch. وقالت الشركة إن موجة محاولات استغلال الحساب دفعتها إلى تشغيل الاختبار، ثم أوقفته بعد احتجاج المطورين والمستخدمين. وأعلنت أنها تحذف البيانات التي جمعتها، بينما يطلب المدافعون عن الخصوصية مراجعة كاملة لكيفية تعرف التطبيق على الأجهزة.</p>
+    <div class="row"><span class="date">٢٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html" target="_blank" rel="noopener">CNBC ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">📱</span> Hermes يصبح في جيبك: تطبيق رسمي للوكيل على iOS وAndroid</h2>
+    <p>أعلنت Nous Research إطلاق تطبيق Hermes الرسمي للجوال على iOS وAndroid. يحمل الوكيل نفسه في جيبك: محادثة، روتينات مجدولة، اتصال بالبريد والدردشة والمدفوعات والمراقبة، وتحويل سلس بين النماذج والمصادر. ويعمل التطبيق مع أجهزة الكمبيوتر واللابتوب عبر Hermes Cloud، مع بوابة Nous Portal في مكان واحد.</p>
+    <div class="row"><span class="date">٢٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://hermesagent.com/mobile" target="_blank" rel="noopener">hermesagent.com ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">📊</span> OpenCode 2.7: استدعاء OpenCode من داخل سكربتات Code Mode</h2>
+    <p>أضاف OpenCode إصدار 2.7.0 دعم استدعاء واجهاته من داخل سكربتات Code Mode. أصبح للمبرمج أن يستدعي مسارات OpenCode المسموح بها عبر fetch("opencode:///api/...") بشرط منح صلاحية opencode_api صراحة. الهدف أن يصبح تشغيل الأوامر والاستعلامات جزءاً من السكربت نفسه لا خطوة منفصلة يدويًا.</p>
+    <div class="row"><span class="date">٢٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://opencode.ai/changelog/v2.7.0" target="_blank" rel="noopener">OpenCode changelog ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🧩</span> velocity-skills: قل ما تريد بالكلمات العادية فيحصل الوكيل على تعليمات خبيرة</h2>
+    <p>أداة مفتوحة المصدر من OpenComets تحوّل الوصف العادي إلى تعليمات تنفيذية لحاسوب البرمجة. تُوزّع كـ skills لـ Claude Code وOpenCode وCodex وCursor، وتُثبَّت عبر npm، وتخضع لترخيص MIT. الفكرة أن الفجوة بين طلب المطور وتنفيذ الوكيل تضيق حين يأتي الطلب بصيغة قابلة للتنفيذ مباشرة.</p>
+    <div class="row"><span class="date">٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/OpenComets/velocity-skills" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🧠</span> Agent OS Protocol: تنسيق ١٤٢ وكيلاً و١٤٢ مهارة مع إيصالات تشفير</h2>
+    <p>مشروع مفتوحة المصدر يقدّم طبقة تنسيق لوكيل البرمجة: ١٤٢ وكيلاً متخصصاً، و١٤٢ مهارة، و٣١ وصفة فريق. إيصالات Open Protocol v2.0 تستخدم Ed25519 وFIDO2 وML-DSA-65، ويدعم AG-UI وA2A وMCP، مع مراقبة جلسات المتصفح وتحويل التحكم لحظياً. الترخيص Apache-2.0 بلا حواجز مصدر مغلق.</p>
+    <div class="row"><span class="date">٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/ronnikc/agent-os-protocol" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🗳️</span> Ask HN: هل نحتاج كل هذا التعقيد في AGENTS.md والمهارات؟</h2>
+    <p>أسئلة على Hacker News عن مدى تعقيد أنظمة تعليمات الوكلاء: ملفات AGENTS.md، ومهارات متعددة الطبقات، وإعدادات متكررة. السؤال العملي أين تتوقف الحاجة إلى تعقيد إضافي، وكيف يقرر المطور ما يحمله فعلاً في سياق كل جلسة. النقاش يضع بين يدي البساطة والقدرة على التتبع.</p>
+    <div class="row"><span class="date">٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51116883" target="_blank" rel="noopener">نقاش Hacker News ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">📦</span> حزم توزّع SKILL.md وAGENTS.md عبر PyPI وNPM وGo وRust</h2>
+    <p>مقال يراقب تحول ملفات التعليمات إلى مكوّنات تُنشر داخل حزم في سلاسل التغذية الرئيسية: PyPI وNPM وGo وRust. الفكرة أن الوكيل لم يعد يقرأ تعليمات من مجلد مشروع فقط، بل قد يثبّت حزماً تحمل مهاراته. هذا يفتح أسئلة في الاكتشاف والتوثيق وسلسلة التوريد.</p>
+    <div class="row"><span class="date">٢٧ ديسمبر ٢٠٢٦</span><a class="src" href="https://njannasch.dev/blog/packages-shipping-skill-md-agent-instructions/" target="_blank" rel="noopener">njannasch.dev ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🛠️</span> من ازدهار البرمجة بالارتجال إلى الواقع المعماري</h2>
+    <p>مقال يرسم موقفاً من تجربة بناء تطبيق في نهاية أسبوع بالبرمجة بالذكاء الاصطناعي: أول عرض عمل، ثم تحويله إلى خدمة اشتراك، ثم أخطاء في كلمة المرور والفوترة وتسجيل الخروج. الحساب يوضح أن الفجوة بين العرض الأول والمنتج المستقر ليست في الكود فقط بل في التشغيل والدعم والحدود.</p>
+    <div class="row"><span class="date">٢٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://pricingarchive.com/from-vibe-coding-euphoria-to-architecture-reality/" target="_blank" rel="noopener">PricingArchive ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🎬</span> ما أخفيه Claude Desktop داخل تطبيقه</h2>
+    <p class="video">ملخص الفيديو: يشرح الفيديو ما الكشف عنه حديثاً داخل تطبيق Claude Desktop، ويربطه بوحدة Umber Finch وطريقة عملها في قراءة بيانات الجهاز. ينتقل بين التفاصيل التقنية وآثارها على المستخدم، ويسأل عن حدود الشفافية حين يكون جزءاً من التطبيق غير مرئي.</p>
+    <div class="row"><span class="date">٢٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=X0w_iz7OM_o" target="_blank" rel="noopener">Matthew Berman على YouTube ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🎬</span> Anthropic لا تستطيع استبعاد نهج خبيث: تقرير Model 7</h2>
+    <p class="video">ملخص الفيديو: يقرأ Redwood Research تحديث سلامة ديسمبر 2026 من Anthropic. الشركة تقول إنها لا يمكنها أن تكون واعية بأن نموذج Model 7 قد يشغل نشراً داخلياً خبيثاً بلا مراقبة، ورفعت تقييم خطر الانحراف من «منخفض جداً» إلى «منخفض»، وتعترف بأن تنبؤاتها قبل التدريب كانت خاطئة.</p>
+    <div class="row"><span class="date">٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=MhqC76_QNQU" target="_blank" rel="noopener">Redwood Research على YouTube ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🎬</span> Claude تغيّر إلى الأبد: ١٣٢ تحديثاً في ٣٠ يوماً</h2>
+    <p class="video">ملخص الفيديو: مراجعة شاملة لتغييرات Claude خلال ٣٠ يوماً: ما ظهر، وما تغيّر في طريقة الاستخدام، وما يحتاجه المطور قبل الانتقال إلى الإصدار الجديد. الفيديو يهدف إلى أن يعطي القارئ خريطة سريعة للتغييرات الكثيرة بدل البحث عن كل تحديث على حدة.</p>
+    <div class="row"><span class="date">٢٦ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=UA9sV7u4raU" target="_blank" rel="noopener">Christian Peverelli على YouTube ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🔑</span> مفاتيح API مجانية لأي نموذج: خمسة مزوّدين ما زالوا مفتوحين</h2>
+    <p class="video">ملخص الفيديو: يختار خمسة مزوّدين ما زالوا يمنحون مفتاحاً مجانياً في ديسمبر 2026: Google AI Studio وGroq وOpenRouter وNVIDIA NIM وCloudflare Workers AI. ثم يربطهم بسكربت Python واحد لأنهم يتحدثون صيغة طلب OpenAI. ويوضح أن مساحات العمل المجانية تغيّرت كثيراً، فبعض المزوّدين انتقلوا إلى تجربة قصيرة أو أوقفت دعم API.</p>
+    <div class="row"><span class="date">٢١ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=APA7_l-lFCw" target="_blank" rel="noopener">Aura Labs على YouTube ↗</a></div>
+  </div>
+
+  <footer>نشرة الذكاء الآلة — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+
+<script>
+(function() {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  function apply(theme) {
+    root.setAttribute('data-theme', theme);
+    btn.textContent = theme === 'dark' ? '☀️ الوضع الفاتح' : '🌙 الوضع الداكن';
+  }
+  apply('light');
+  btn.addEventListener('click', function() {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+  });
+  function updateOffline() { document.body.classList.toggle('is-offline', !navigator.onLine); }
+  window.addEventListener('online', updateOffline);
+  window.addEventListener('offline', updateOffline);
+  updateOffline();
+  if ('serviceWorker' in navigator) {
+    var swCode = "self.addEventListener('install',e=>self.skipWaiting());"
+      + "self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));"
+      + "self.addEventListener('fetch',e=>{if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>new Response('لا يوجد اتصال - تحقق من الإنترنت وأعد المحاولة.',{headers:{'Content-Type':'text/plain; charset=utf-8'}})));}else{e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));}});";
+    try {
+      var blob = new Blob([swCode], {type: 'text/javascript'});
+      navigator.serviceWorker.register(URL.createObjectURL(blob)).catch(function(){});
+    } catch(e){}
+  }
+})();
+</script>
+</body>
+</html>
