@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  body.is-offline::after {
+    content:"لا يوجد اتصال — بعض الروابط قد لا تعمل حتى تعود الشبكة";
+    display:block; background:#fff4e5; color:#8a4b00; text-align:center;
+    padding:10px; font-size:15px;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الخميس ٣١ ديسمبر ٢٠٢٦</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الخميس ٣١ ديسمبر ٢٠٢٦ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+  <div class="card">
+    <h2>🛡️ Google تعلن أن هاكر سرق كود نموذجين من Gemini في "اختراق عيد الميلاد"</h2>
+    <p>قالت Google إن مهاجماً نجح في سرقة كود نموذجين من Gemini في اقتحام وصفته بأنه وقع في عيد الميلاد. والسؤال المطروح الآن: هل سرق المهاجم الأوزان أم الكود فقط، وما مدى أثر ذلك على قدرة النماذج على إعادة الإنتاج. والوقت ملفات الشركة في يد المتحقيقين.</p>
+    <div class="row"><span class="date">الأربعاء ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938" target="_blank" rel="noopener">AP News ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>⚖️ Anthropic توسّع سياسة الاحتفاظ بالبيانات الصفري إلى Claude Opus 5.6</h2>
+    <p>ماتحت Anthropic تعميم سياسة الاحتفاظ ٣٠ يوماً افتراضياً (Zero Data Retention) على Claude Opus 5.6، التي كانت محدودة سابقاً بنموذجي Fable وMythos فقط، بينما يبقى Opus 5.5 استثناءً. والسياسة تخصّ شركات لديها اتفاق صفري: البيانات تُدار دون تخزين دائم.</p>
+    <div class="row"><span class="date">الأربعاء ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/" target="_blank" rel="noopener">The Decoder ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>💸 DeepSeek Flash 1214 خفق استهلاك OpenCode الشهري في أسبوع دون تغيير السعر</h2>
+    <p>مستخدم على Ask HN قال إن استهلاكه لـ DeepSeek v4.1 Flash ارتفع بعد إطلاق النموذج في ١٤ ديسمبر، فتلقى اشتراكه الشهري في OpenCode خلال أسبوع، مع أن السعر لم يتغير. والردود تُشير إلى استهلاك "ديناميكي" معقّد للنماذج المشتركة، ما يجعل التوقع القبلي صعباً.</p>
+    <div class="row"><span class="date">الأربعاء ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51123478" target="_blank" rel="noopener">Ask HN ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🔌 nearGPU: نماذج مفتوحة الوزن لـ OpenCode على ماكك، وGPU سحابي عند امتلاء المكان</h2>
+    <p>خدمة تشغّل نماذج مفتوحة الوزن لوكلاء البرمجة على معالج ماكك، وعند امتلاءه أو خلوّه تؤجر GPU سحابياً من السحابة التي تختارها، وتعود بعد عشر دقائق. والفكرة أن الحساب المحلي يبقى الخيار الأول، والسحب بديل لا افتراض.</p>
+    <div class="row"><span class="date">الأربعاء ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://neargpu.com/" target="_blank" rel="noopener">nearGPU ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>⚡ Dory2: Nemotron-Labs 4B يعمل على GPU معالج ماك، بلا تبعيات</h2>
+    <p>إصدار Dory2.0-4B من NVIDIA Nemotron-Labs يعمل على كرت معالج الرسومات في ماك، ويوفر CLI وحزمة Swift وخادماً لعملاء OpenAI وAnthropic وOllama، دون أي تبعية خارجية. والقيمة أن تشغيل نموذج 4B محلياً يصبح خياراً عملياً للاختبار والخصوصية.</p>
+    <div class="row"><span class="date">الخميس ٣١ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/maralski/dory2-metal" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🛡️ Warden: وكيل أمن Linux مفتوح المصدر بذاكرة تنفيذ Rust وeBPF</h2>
+    <p>Warden وكيل أمن وتتبّع (EDR) لـ Linux يُبنى على Rust وeBPF، ويعتمد على BPF-LSM وXDP للكشف الفوري للتهديدات، والقياس السلوكي، وتتبّع العمليات والشبكات، وتطبيق سياسات على مستوى النواة. والفكرة أن الحماية تعمل داخل النواة بدل مساعدات المستخدم.</p>
+    <div class="row"><span class="date">الأربعاء ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/SITorch/Warden" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧪 MinefieldBench: اختبار وكلاء البرمجة في مساحات تتغيّر أثناء العمل</h2>
+    <p>مقياس Harbor 0.15.0 يقيس إن كان الوكيل ينفّذ عملاً هندسياً محدوداً في مساحات غير ثابتة دون أن تفعّل فخاخاً سلبية أو مرايا تدمير متأخرة. نسخة v10 التجريبية تقيّم ١٤ نموذجاً عبر ١٥ إعداداً في ١٠ مختبرات و٣ وكلاء، وهدفها رصد الأداء تحت ضغط بيئي لا في مسألة نظيفة.</p>
+    <div class="row"><span class="date">الثلاثاء ٢٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://security.domainfa.com/minefieldbench" target="_blank" rel="noopener">DomainFA Security ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🛡️ Niels Provos: من bcrypt إلى الفخاخ ووكلاء الذكاء الاصطناعي</h2>
+    <p>مقال للعالم الأمني Niels Provos يتناول مصائد bcrypt والفخاخ (honeypots) ووكلاء الذكاء الاصطناعي، وكيف يُتصوَّر سيناريو "كيف يمرّغ الأمر". والفكرة أن تصميم الدفاع يبدأ من افتراض أن الجزء الأسوأ غير موثوق، لا من افتراض أن النظام سليم.</p>
+    <div class="row"><span class="date">الثلاثاء ٢٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/" target="_blank" rel="noopener">GitHub Blog ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🔀 Ask HN: هل نحتاج كل أنظمة AGENTS.md والمهارات المعقدة؟</h2>
+    <p>سؤال على Hacker News عن قيمة التعقيد المتزايد في ملفات AGENTS.md وسيريفرات المهارات للوكلاء. والجدل واضح في السؤال نفسه: هل التعقيد يضيف فائدة تنفيذية أم إدارة إضافية؟ والبديل أن تبقى التعليمات صغيرة ومركزية وقابلة للفحص.</p>
+    <div class="row"><span class="date">الأربعاء ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51116883" target="_blank" rel="noopener">Ask HN ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧠 من ازدهار الفيب كود إلى واقع المعمارية: من تطبيق نهاية الأسبوع إلى SaaS مدفوع</h2>
+    <p>مقال يتبع رحلتين: تطبيق بُني في نهاية أسبوع بـ prompting، ثم تحويله إلى خدمة SaaS مع بوابة دفع وثلاث خطط اشتراك. والسؤال الأعمق: لماذا تدفع ٩٩ دولاراً شهرياً أم أن الكود الذي يبنيه شخص يمكن أن يغنيك عن هذه الاشتراكات، وما الذي يحتاجه التطبيق بعد أن يبدأ في العمل؟</p>
+    <div class="row"><span class="date">الثلاثاء ٢٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://pricingarchive.com/from-vibe-coding-euphoria-to-architecture-reality/" target="_blank" rel="noopener">PricingArchive ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧩 velocity-skills: قل ما تريده بالكلمات العادية ويأخذ الوكيل تعليمات خبير</h2>
+    <p>مستودع يضيف "مهارات" تُترجّم طلباتك المكتوبة بلغة بسيطة إلى تعليمات تنفيذية لـ Claude Code وOpenCode وCodex وCursor. والفكرة أن الفجوة بين الوصف والتنفيذ تُملأ بمقاس افتراضات مسبقة بدل الترجمة العشوائية.</p>
+    <div class="row"><span class="date">الأربعاء ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/OpenComets/velocity-skills" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>👀 Whodis: أي الزوار وكلاء وأين يتعطّلون</h2>
+    <p>أداة تفرّق بين الزوار البشر ووكلاء الذكاء الاصطناعي، وتحدّد نوع الوكيل وأماكن التعطيل على موقعك، وتصدر طلباً جاهزاً لوكلاء الكود لإصلاحه. في اختبار ١٢٧ زيارة صحّت ١٢٣ زيارة خلال نقرة واحدة، وحدّدت كل أشخاص قبل مغادرتهم.</p>
+    <div class="row"><span class="date">الأربعاء ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51124342" target="_blank" rel="noopener">Show HN ↗</a></div>
+  </div>
+
+  <footer>نشرة يومية مستقلة — المحتوى من مصادر مفتوحة خلال آخر ١٠ أيام.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+<script>
+  function tgl() {
+    var b = document.documentElement;
+    var d = b.getAttribute("data-theme") === "dark";
+    b.setAttribute("data-theme", d ? "light" : "dark");
+    document.getElementById("themeBtn").textContent = d ? "☀️ الوضع الفاتح" : "🌙 الوضع الداكن";
+  }
+  document.getElementById("themeBtn").addEventListener("click", tgl);
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      try { navigator.serviceWorker.register("sw-3112.js").catch(function () {}); } catch (e) {}
+    });
+  }
+  function showBanner(t) {
+    var b = document.body;
+    if (t) b.classList.add("is-offline"); else b.classList.remove("is-offline");
+  }
+  window.addEventListener("offline", function () { showBanner(true); });
+  window.addEventListener("online", function () { showBanner(false); });
+  window.addEventListener("error", function (e) {
+    if (!navigator.onLine) showBanner(true);
+  });
+</script>
+</body>
+</html>
