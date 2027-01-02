@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 النشرة التقنية اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --text:#12141a; --muted:#5b6172;
+    --line:#e3e6ef; --accent:#1f6feb; --chip:#eef3ff; --shadow:0 2px 14px rgba(20,25,45,.07);
+  }
+  html[data-theme="dark"] {
+    --bg:#0d1017; --card:#161b25; --text:#e8ecf5; --muted:#9aa3b8;
+    --line:#242c3b; --accent:#6ea8ff; --chip:#1b2740; --shadow:0 2px 18px rgba(0,0,0,.45);
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:19px; line-height:1.85; -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  body.is-offline::after {
+    content:"لا يوجد اتصال — بعض الروابط قد لا تعمل حتى تعود الشبكة";
+    display:block; background:#fff4e5; color:#8a4b00; text-align:center;
+    padding:10px; font-size:15px;
+  }
+  .wrap { max-width:840px; margin:0 auto; padding:26px 18px 70px }
+  header.top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:26px }
+  .brand { display:flex; flex-direction:column; gap:2px }
+  .brand h1 { font-family:"Cairo",sans-serif; font-weight:900; font-size:27px; margin:0; letter-spacing:-.3px }
+  .brand .sub { color:var(--muted); font-size:15px; font-weight:500 }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px }
+  #themeBtn {
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--text);
+    border-radius:12px; padding:9px 14px; font-family:"Cairo",sans-serif; font-size:14px;
+    font-weight:700; cursor:pointer; box-shadow:var(--shadow);
+  }
+  #themeBtn:hover { border-color:var(--accent); color:var(--accent) }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow);
+  }
+  .card h2 {
+    font-family:"Cairo",sans-serif; font-weight:700; font-size:21px; line-height:1.55;
+    margin:0 0 10px; letter-spacing:-.2px;
+  }
+  .card p { margin:0 0 12px; color:var(--text); font-size:18px }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:6px }
+  .date {
+    background:var(--chip); color:var(--accent); border-radius:999px;
+    padding:3px 12px; font-size:14px; font-weight:700; font-family:"Cairo",sans-serif;
+  }
+  a.src {
+    color:var(--accent); text-decoration:none; font-weight:700; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  a.src:hover { border-bottom-color:var(--accent) }
+  footer { margin-top:34px; color:var(--muted); font-size:15px; text-align:center; line-height:1.9 }
+  @media (max-width:560px) {
+    body{font-size:18px} .wrap{padding:20px 14px 60px} .brand h1{font-size:23px}
+    .card{padding:17px 17px} .card h2{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>نشرة الذكاء الآلة</h1>
+      <div class="sub">ـ الجمعة ١ يناير ٢٠٢٧</div>
+    </div>
+    <button id="themeBtn">🌙 الوضع الداكن</button>
+  </header>
+  <p class="meta">الجمعة ١ يناير ٢٠٢٧ — أخبار مختارة من مصادرها الأصلية خلال الأيام العشرة الماضية، بتوقيت مكة المكرمة</p>
+
+  <div class="card">
+    <h2>💰 أسعار Gemini Flash تضاعف في ١ يناير: أزمة "تضخم" داخل أرصدة المجاني</h2>
+    <p>أعلنت Google أن أسعار Gemini Flash API ستتضاعف اعتباراً من ١ يناير ٢٠٢٧، في خطوة تُسمّيها الجماعة "تضخم ٢٠٢٦" المبكر. والفارق أن الأسعار كانت مرتبطة بأسعار إدخال متغيّرة، ما يجعل الميزانية الشهرية للوكلاء غير قابلة للتنبؤ. والبديل المطروح: تجميد الطلب أو تقليل الاستدعاءات قبل بداية السنة.</p>
+    <div class="row"><span class="date">الخميس ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://news.ycombinator.com/item?id=51130664" target="_blank" rel="noopener">Hacker News ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🎟️ AgentHire: مهارات تُشترى لكل نداء بالعملة الرقمية USDC عبر x402</h2>
+    <p>منصة تتيح لنموذج الوكيل شراء "مهارات" جاهزة (١١٩ مهارة) بنداء واحد عبر بروتوكول x402، والدفع يتم بعملة رقمية USDC. والفكرة أن الوكيل لا يحتاج حساباً بريداً أو اشتراكاً، بل فقط محفظة وسعة دفع. والسؤال الأعمق: من يضع أسعار المهارات، ومن يراقب الاستخدام؟</p>
+    <div class="row"><span class="date">الجمعة ١ يناير ٢٠٢٧</span><a class="src" href="https://agenthire.cc" target="_blank" rel="noopener">AgentHire ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🛡️ Delvy: بوابة محلية لـ MCP تحكم سلامة الاختبارات قبل دمج طلبات الوكلاء</h2>
+    <p>أداة محلية تعمل كبوابة (gate) بين الوكيل والـ MCP، فتفحص ما يغيّره الوكيل في الكود والاختبارات قبل أن يُدمج في الـ PR. والفكرة أن إدارة الوكيل لا تكتمل إلا بعد فهم ما أغلق وما فتحه، لا بعد قراءة الرسالة فقط. والاختبارات تصبح بوابة لا حكماً.</p>
+    <div class="row"><span class="date">الجمعة ١ يناير ٢٠٢٧</span><a class="src" href="https://github.com/anshghone44-dotcom/Delvy-demo" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧩 Helios ADE: كل وكلاء البرمجة في محادثة واحدة عبر الأجهزة</h2>
+    <p>بيئة تطوير متكاملة تجمع Claude Code وCodex وأدوات أخرى في محادثة واحدة، تعمل عبر الأجهزة وتوحيد السياق بينها. والفكرة أن الوكلاء يحتاجون إلى غرفة مشتركة لا عدة نوافذ منفصلة، حتى يقرأ كل واحد ما فعله غيره. والنتيجة أن تبدأ المهمة مرة بدل تكرارها.</p>
+    <div class="row"><span class="date">الخميس ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/viditvidit/helios-ade" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🧠 ZeroLattice: نموذج 95B موزّع ينتج 333 رمزاً/ثانية وسياق 2M على كرت واحد</h2>
+    <p>نموذج MoE بحجم 95 مليار معلم يعمل على كرت RTX 5090 واحد بسرعة 333 رمزاً/ثانية وسياق 2 مليون رمز. والقيمة التقنية أن التوزيع والتراكيب تُحسّن الاستدلال دون خادم مخصص. والسؤال: هل السرعة حقيقية تحت الحمل، أم في سيناريو محايد؟</p>
+    <div class="row"><span class="date">الخميس ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/EncodexLabs/ZeroLattice" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🖊️ Artisan Editor: تطبيق واحد لـ Claude وCodex وGemini وOpenCode</h2>
+    <p>تطبيق سطح مكتب يجمع عدة وكلاء برمجة في واجهة واحدة، مع إدارة المهام والاقتباس والمراجعة. والفكرة أن الإدارة المعقدة للوكائل تحتاج واجهة بسيطة، لا ملفات إعدادات منفصلة لكل نموذج. والسؤال: من ينسّق التنفيذ بين الوكلاء في نفس الوقت؟</p>
+    <div class="row"><span class="date">الخميس ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/artisanstreet/editor" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🗺️ Maiar: بيئة تشبه خريطة الذهنية لعمل متعدد الوكلاء</h2>
+    <p>بيئة عمل تعرض المهام والوكائل في خريطة مرتبطة بدل قائمة خطية، لتتبع من ينجز ماذا ومتى. والفكرة أن التعقيد الحقيقي للوكلاء متعددين في الروابط لا في عدد النماذج. والهدف رصد الاعتماديات قبل أن تتحول إلى تعارض.</p>
+    <div class="row"><span class="date">الخميس ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://github.com/freetonik/maiar" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🏢 Google Labs تحاول تحويل Gemini إلى منتجات تُباع مثل الهواتف</h2>
+    <p>موقع Bloomberg يوثّق فريقاً في Google Labs يسعى لتحويل Gemini إلى منتجات استهلاكية بيعارية مثل الهواتف، لا مجرد نموذج في المتجر. والفكرة أن المنافسة على الوكلاء ستمر عبر تجربة الاستخدام لا عبر قدرات المزيج. والسؤال: هل تبيع Google واجهة أم نموذجاً؟</p>
+    <div class="row"><span class="date">الثلاثاء ٢٩ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products" target="_blank" rel="noopener">Bloomberg ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🛡️ Igotchu: تدقيق أمني وSEO موثّق للوكلاء البرمجيين قبل النشر</h2>
+    <p>أداة تحكم بوابات الدفاع والأمان وتحسين محركات البحث لمواقع الويب، وتُبنى لتُستخدم داخل سير عمل وكلاء البرمجة. والفكرة أن التدقيق يحتاج أدلة قابلة للتحقق لا تقارن نصياً، فلا يُعتمد على تصنيف نموذج واحد. والنتيجة قرار مبني على ملفات وأدلة.</p>
+    <div class="row"><span class="date">الخميس ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://abhijeeth12.github.io/igotchu/" target="_blank" rel="noopener">Igotchu ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🔍 SilentDiff: قيّد ما غيّره الوكيل فعلاً وقارنه بما طلبته</h2>
+    <p>أداة تحكم بالفرق بين ما طلبه المستخدم وما فعله الوكيل في المستودع، وتقدّم تقريراً قبل الدمج. والفكرة أن المخاطرة ليست في الأخطاء الصغيرة بل في التوسّع غير المطلوب. والهدف أن يعرف المطوّر نطاق التغيير قبل أن يرى الكود فقط.</p>
+    <div class="row"><span class="date">الجمعة ١ يناير ٢٠٢٧</span><a class="src" href="https://cozec.github.io/silentdiff/" target="_blank" rel="noopener">SilentDiff ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>💳 ٣٠ مليون رمز مجاني + ٥ ملايين رخصة يومية عبر مفتاح API واحد</h2>
+    <p>فيديو يروّض مفتاح API يمنح ٣٠ مليون رمز مجانية و٥ ملايين رخصة يومية عبر خدمة واحدة. والفكرة أن التوفير الحقيقي يظهر في تكرار الاستدعاء لا في الحد الأولي. والسؤال: ما شروط التجديد وماذا يحدث عند نفاد الحصة؟</p>
+    <div class="row"><span class="date">الخميس ٢٤ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=wC4zJ33vbdo" target="_blank" rel="noopener">YouTube ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>🎥 IBM Technology: المهارات لا الوكلاء، كيف تُقسّم عمل وكلاء البرمجة؟</h2>
+    <p>مقطع من IBM Technology يشرح تقسيم العمل بين "المهارات" والوكلاء الفرعيين داخل نظام برمجة ذكي. والفكرة أن كل مهمة لا تحتاج وكيلاً مستقلاً، بل مساراً واضحاً للتنفيذ. والسؤال: من يصمّم هذا التقسيم، ومن يخالفه؟</p>
+    <div class="row"><span class="date">الخميس ٣٠ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.youtube.com/watch?v=Ui3NfHhkhZI" target="_blank" rel="noopener">YouTube ↗</a></div>
+  </div>
+
+  <div class="card">
+    <h2>💻 "ارجع إلى Win32": محترم من Microsoft يقول إن C# قتل تطوير تطبيقات Windows</h2>
+    <p>مقال يذكر محترماً من Microsoft يرى أن C# "قتل" تطوير تطبيقات Windows، ويقترح العودة إلى واجهات Win32 القديمة في عصر وكلاء الذكاء الاصطناعي. والفكرة أن التجربة والمكتبات القديمة قد تعود صالحة حين يكتب الوكلاء الكود بسرعة. والسؤال: هل المشكلة في اللغة أم في البيئة؟</p>
+    <div class="row"><span class="date">الخميس ٣١ ديسمبر ٢٠٢٦</span><a class="src" href="https://www.windowslatest.com/2026/12/30/go-back-to-win32-an-ex-microsoft-exec-says-c-really-killed-windows-app-development-and-in-the-age-of-ai-coding-agents-the-old-api-can-do-it-all/" target="_blank" rel="noopener">Windows Latest ↗</a></div>
+  </div>
+
+  <footer>نشرة يومية مستقلة — المحتوى من مصادر مفتوحة خلال آخر ١٠ أيام.<br>حقوق المحتوى متاحة للجميع.</footer>
+</div>
+<script>
+  function tgl() {
+    var b = document.documentElement;
+    var d = b.getAttribute("data-theme") === "dark";
+    b.setAttribute("data-theme", d ? "light" : "dark");
+    document.getElementById("themeBtn").textContent = d ? "☀️ الوضع الفاتح" : "🌙 الوضع الداكن";
+  }
+  document.getElementById("themeBtn").addEventListener("click", tgl);
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      try { navigator.serviceWorker.register("sw-0101.js").catch(function () {}); } catch (e) {}
+    });
+  }
+  function showBanner(t) {
+    var b = document.body;
+    if (t) b.classList.add("is-offline"); else b.classList.remove("is-offline");
+  }
+  window.addEventListener("offline", function () { showBanner(true); });
+  window.addEventListener("online", function () { showBanner(false); });
+  window.addEventListener("error", function (e) {
+    if (!navigator.onLine) showBanner(true);
+  });
+</script>
+</body>
+</html>
